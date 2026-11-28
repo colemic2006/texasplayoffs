@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T23:40+00:00",
-    "games": 656,
+    "updated": "2026-11-28T23:54+00:00",
+    "games": 658,
     "played": 614,
     "assigned": 618,
     "weeks": {
@@ -20,7 +20,7 @@
         "assigned": 88
       },
       "4": {
-        "games": 40,
+        "games": 42,
         "assigned": 2
       },
       "5": {
@@ -15073,6 +15073,19 @@
     },
     {
       "year": 2026,
+      "classification": "5A D1",
+      "week": 4,
+      "round": "Quarterfinals",
+      "chapter": null,
+      "team1": "Amarillo High",
+      "score1": null,
+      "team2": "Denton Ryan",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/amarillo-vs-ryan-denton/12-3-2026/?c=1447efc1-b1f3-480d-bffe-3b313a18c9e2"
+    },
+    {
+      "year": 2026,
       "classification": "5A D2",
       "week": 4,
       "round": "Quarterfinals",
@@ -15209,6 +15222,19 @@
       "score2": null,
       "winner": null,
       "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-3-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271"
+    },
+    {
+      "year": 2026,
+      "classification": "6A D1",
+      "week": 4,
+      "round": "Quarterfinals",
+      "chapter": null,
+      "team1": "Waxahachie",
+      "score1": null,
+      "team2": "Duncanville",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/duncanville-panthers-and-pantherettes-vs-waxahachie/12-3-2026/?c=1e47677a-9d90-4119-a965-866791b6046c"
     },
     {
       "year": 2026,
