@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T17:53+00:00",
+    "updated": "2026-11-28T19:28+00:00",
     "games": 652,
     "played": 607,
     "assigned": 617,
@@ -14974,7 +14974,7 @@
       "city": "Hutto",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-wimberley/12-3-2026/?c=4fb0f506-b552-4274-9227-0ed8c59c27f1"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-wimberley/12-4-2026/?c=4fb0f506-b552-4274-9227-0ed8c59c27f1"
     },
     {
       "year": 2026,
@@ -15154,6 +15154,14 @@
       "team2": "Dripping Springs",
       "score2": null,
       "winner": null,
+      "site": "Burger Stadium, Austin",
+      "lat": 30.23064,
+      "lng": -97.80864,
+      "stadium": "Burger Stadium",
+      "map_link": "https://goo.gl/maps/mau3jqhnG9jNcbuS6",
+      "city": "Austin",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/dripping-springs-vs-westlake-austin/12-3-2026/?c=4109e9f8-0dd6-46f9-af42-fafbb1d9b937"
     },
     {

@@ -5655,6 +5655,18 @@
   "stadium": "Burger Stadium",
   "stadium_id": 2
  },
+ "Burger Stadium, Austin || Austin Westlake v Dripping Springs": {
+  "address": "3200 Jones Rd, Austin, Texas 78745",
+  "city": "Austin",
+  "how": "stadium (map link)",
+  "lat": 30.23064,
+  "lng": -97.80864,
+  "map_link": "https://goo.gl/maps/mau3jqhnG9jNcbuS6",
+  "rules": 10,
+  "site": "Burger Stadium, Austin",
+  "stadium": "Burger Stadium",
+  "stadium_id": 2
+ },
  "Burkburnett || Muenster v Wellington": {
   "address": "830 W. Kramer Rd, Burkburnett, Texas 76354",
   "city": "Burkburnett",
