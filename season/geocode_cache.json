@@ -21460,6 +21460,18 @@
   "stadium": "Mesquite Memorial Stadium",
   "stadium_id": 279
  },
+ "Memorial Stadium, Mesquite || Gunter v Atlanta": {
+  "address": "2411 W. Scyene Rd., Mesquite, Texas 75149",
+  "city": "Mesquite",
+  "how": "stadium (map link)",
+  "lat": 32.76396,
+  "lng": -96.63454,
+  "map_link": "https://goo.gl/maps/ok5pezoVBGQYri9G6",
+  "rules": 10,
+  "site": "Memorial Stadium, Mesquite",
+  "stadium": "Mesquite Memorial Stadium",
+  "stadium_id": 279
+ },
  "Memorial Stadium, Terrell || Terrell v Dallas Samuell": {
   "address": "1300 W. Moore, Terrell, Texas 75160",
   "city": "Terrell",
@@ -21471,6 +21483,18 @@
   "site": "Memorial Stadium, Terrell",
   "stadium": "Terrell Memorial Stadium",
   "stadium_id": 298
+ },
+ "Memorial Stadium, Victoria || Bremond v La Villa": {
+  "address": "",
+  "city": "Victoria",
+  "how": "coordinates confirmed by hand",
+  "lat": 28.82518,
+  "lng": -96.97605,
+  "map_link": "",
+  "rules": 10,
+  "site": "Memorial Stadium, Victoria",
+  "stadium": "Memorial Stadium",
+  "stadium_id": null
  },
  "Memorial Stadium, Victoria || CC Tuloso-Midway v Bay City": {
   "address": "",
@@ -23882,6 +23906,18 @@
   "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
   "rules": 10,
   "site": "Newsom Stadium",
+  "stadium": "Vernon Newsom Stadium",
+  "stadium_id": 392
+ },
+ "Newsom Stadium, Mansfield || South Oak Cliff v Mansfield Timberview": {
+  "address": "3700 East Broad St, Mansfield, Texas 76063",
+  "city": "Mansfield",
+  "how": "stadium (map link)",
+  "lat": 32.57654,
+  "lng": -97.07702,
+  "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
+  "rules": 10,
+  "site": "Newsom Stadium, Mansfield",
   "stadium": "Vernon Newsom Stadium",
   "stadium_id": 392
  },

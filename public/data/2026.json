@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T22:03+00:00",
+    "updated": "2026-11-28T22:24+00:00",
     "games": 653,
     "played": 608,
     "assigned": 618,
@@ -14638,6 +14638,13 @@
       "team2": "La Villa",
       "score2": null,
       "winner": null,
+      "site": "Memorial Stadium, Victoria",
+      "lat": 28.82518,
+      "lng": -96.97605,
+      "stadium": "Memorial Stadium",
+      "city": "Victoria",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-la-villa/12-3-2026/?c=29fa5612-f212-42aa-af07-56e4e4ba8447"
     },
     {
@@ -14775,6 +14782,18 @@
       "team2": "Atlanta",
       "score2": null,
       "winner": null,
+      "site": "Memorial Stadium, Mesquite",
+      "lat": 32.76396,
+      "lng": -96.63454,
+      "venue": [
+        32.76383,
+        -96.63472
+      ],
+      "stadium": "Mesquite Memorial Stadium",
+      "map_link": "https://goo.gl/maps/ok5pezoVBGQYri9G6",
+      "city": "Mesquite",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/atlanta-vs-gunter/12-3-2026/?c=bd7026e4-efb2-4711-b963-e4bef19cacf8"
     },
     {
@@ -15092,6 +15111,14 @@
       "team2": "Mansfield Timberview",
       "score2": null,
       "winner": null,
+      "site": "Newsom Stadium, Mansfield",
+      "lat": 32.57654,
+      "lng": -97.07702,
+      "stadium": "Vernon Newsom Stadium",
+      "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
+      "city": "Mansfield",
+      "date": "2026-12-04",
+      "time": "7:30 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/mansfield-timberview-arlington-vs-south-oak-cliff-dallas/12-3-2026/?c=b80c9093-a745-4c4d-aff3-fca4b12f3ed0"
     },
     {
