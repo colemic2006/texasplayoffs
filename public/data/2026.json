@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T22:54+00:00",
-    "games": 653,
-    "played": 608,
+    "updated": "2026-11-28T23:10+00:00",
+    "games": 654,
+    "played": 611,
     "assigned": 618,
     "weeks": {
       "1": {
@@ -20,7 +20,7 @@
         "assigned": 88
       },
       "4": {
-        "games": 37,
+        "games": 38,
         "assigned": 2
       },
       "5": {
@@ -14258,10 +14258,10 @@
       "round": "Regionals",
       "chapter": "TYL",
       "team1": "Waxahachie",
-      "score1": null,
+      "score1": 30,
       "team2": "Klein",
-      "score2": null,
-      "winner": null,
+      "score2": 22,
+      "winner": "Waxahachie",
       "site": "Waco ISD Stadium, Waco",
       "lat": 31.50814,
       "lng": -97.15987,
@@ -14300,10 +14300,10 @@
       "round": "Regionals",
       "chapter": "FTW",
       "team1": "Arlington Martin",
-      "score1": null,
+      "score1": 24,
       "team2": "Lewisville",
-      "score2": null,
-      "winner": null,
+      "score2": 52,
+      "winner": "Lewisville",
       "site": "Mustang-Panther Stadium, Grapevine",
       "lat": 32.92058,
       "lng": -97.11303,
@@ -14472,10 +14472,10 @@
       "round": "Regionals",
       "chapter": "SAT",
       "team1": "Longview",
-      "score1": null,
+      "score1": 17,
       "team2": "Spring Westfield",
-      "score2": null,
-      "winner": null,
+      "score2": 20,
+      "winner": "Spring Westfield",
       "site": "Randall Reed Stadium, New Caney",
       "lat": 30.13568,
       "lng": -95.23305,
@@ -15240,6 +15240,19 @@
       "date": "2026-12-04",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-southlake-carroll/12-4-2026/?c=f6a70f50-cd61-4e9f-b6c3-d0c485c6d588"
+    },
+    {
+      "year": 2026,
+      "classification": "6A D2",
+      "week": 4,
+      "round": "Quarterfinals",
+      "chapter": null,
+      "team1": "North Crowley",
+      "score1": null,
+      "team2": "Spring Westfield",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/12-3-2026/?c=241e5f37-199d-4f46-9b73-072577eaaa1f"
     }
   ]
 }
