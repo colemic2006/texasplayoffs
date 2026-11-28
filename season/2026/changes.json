@@ -790,5 +790,16 @@
   "new": "La Vega 21, Wimberley 35",
   "at": "2026-11-28T16:17+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "1A D2",
+  "week": 3,
+  "team1": "Strawn",
+  "team2": "Zephyr",
+  "field": "score",
+  "old": "Strawn 0, Zephyr 69",
+  "new": "Strawn 46, Zephyr 25",
+  "at": "2026-11-28T19:44+00:00",
+  "status": "changed"
  }
 ]

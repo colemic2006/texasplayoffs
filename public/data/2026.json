@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T19:28+00:00",
+    "updated": "2026-11-28T19:44+00:00",
     "games": 652,
     "played": 607,
     "assigned": 617,
@@ -12775,10 +12775,10 @@
       "round": "Quarterfinals",
       "chapter": "SAT",
       "team1": "Strawn",
-      "score1": 0,
+      "score1": 46,
       "team2": "Zephyr",
-      "score2": 69,
-      "winner": "Zephyr",
+      "score2": 25,
+      "winner": "Strawn",
       "site": "Bob and Norma Cervetto Stadium, Dublin, TX",
       "lat": 32.0867,
       "lng": -98.3215,
@@ -14795,7 +14795,7 @@
       "city": "Vernon",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/canadian-vs-jacksboro/12-3-2026/?c=7d94f29f-4e9e-4797-845a-202ae83fe2ae"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/canadian-vs-jacksboro/12-4-2026/?c=7d94f29f-4e9e-4797-845a-202ae83fe2ae"
     },
     {
       "year": 2026,
