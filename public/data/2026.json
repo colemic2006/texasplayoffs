@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T16:17+00:00",
+    "updated": "2026-11-28T16:31+00:00",
     "games": 652,
     "played": 607,
     "assigned": 616,
@@ -14999,6 +14999,12 @@
       "team2": "Pflugerville Weiss",
       "score2": null,
       "winner": null,
+      "site": "Cy-Fair FCU Stadium, Cypress",
+      "lat": 29.90587,
+      "lng": -95.68868,
+      "stadium": "Cy Fair FCU Stadium",
+      "map_link": "https://goo.gl/maps/wcVPi2Ck2BR2",
+      "city": "Cypress",
       "date": "2026-12-04",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/la-porte-vs-weiss-pflugerville/12-4-2026/?c=0bc3b63a-3acf-4ffa-9f69-67b75b285e6c"
@@ -15153,6 +15159,8 @@
       "team2": "Southlake Carroll",
       "score2": null,
       "winner": null,
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-southlake-carroll/12-4-2026/?c=f6a70f50-cd61-4e9f-b6c3-d0c485c6d588"
     }
   ]
