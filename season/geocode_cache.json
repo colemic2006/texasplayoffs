@@ -2806,6 +2806,18 @@
   "stadium": "Anthony Field at Wildcat Stadium",
   "stadium_id": 1062
  },
+ "Anthony Field, Abilene || Graham v Brock": {
+  "address": "2225 Oliver Jackson Boulevard, Abilene, Texas 79602",
+  "city": "Abilene",
+  "how": "stadium (map link)",
+  "lat": 32.4733,
+  "lng": -99.70905,
+  "map_link": "https://goo.gl/maps/BmRi2NZMvheTgJtJ9",
+  "rules": 10,
+  "site": "Anthony Field, Abilene",
+  "stadium": "Anthony Field at Wildcat Stadium",
+  "stadium_id": 1062
+ },
  "Anthony Field, Abilene || Lubbock Liberty v Brock": {
   "address": "2225 Oliver Jackson Boulevard, Abilene, Texas 79602",
   "city": "Abilene",
@@ -4625,6 +4637,18 @@
   "site": "Birkelbach Field",
   "stadium": null,
   "stadium_id": null
+ },
+ "Bivins Stadium, Amarillo || Panhandle v Spearman": {
+  "address": "3101 E 10th Ave, Amarillo, Texas 79106",
+  "city": "Amarillo",
+  "how": "stadium (map link)",
+  "lat": 35.20302,
+  "lng": -101.80093,
+  "map_link": "https://goo.gl/maps/F9wZMeXxkqjjEzha6",
+  "rules": 10,
+  "site": "Bivins Stadium, Amarillo",
+  "stadium": "Dick Bivins Stadium",
+  "stadium_id": 722
  },
  "Blackcat Field, Mexia || Collinsville v Clarksville": {
   "address": "1000 N Bailey St (Blackcat Dr.), Mexia, Texas 76667",
@@ -15960,6 +15984,17 @@
   "stadium": null,
   "stadium_id": null
  },
+ "Hudspeth Complex, Sherman || Collinsville v Lindsay": {
+  "address": "",
+  "city": "Sherman",
+  "how": "named:Hudspeth Complex, Sherman",
+  "map_link": "",
+  "missed": "2026-11-28",
+  "rules": 10,
+  "site": "Hudspeth Complex, Sherman",
+  "stadium": null,
+  "stadium_id": null
+ },
  "Huffman || Diboll v Columbus": {
   "address": "25437 Willy Lane, Huffman, Texas 77336",
   "city": "Huffman",
@@ -18889,6 +18924,18 @@
   "stadium": "Wildcat Stadium",
   "stadium_id": 832
  },
+ "Lobo Stadium, Levelland || Gruver v Wink": {
+  "address": "1406 Ellis, Levelland, Texas 79336",
+  "city": "Levelland",
+  "how": "stadium (map link)",
+  "lat": 33.5994,
+  "lng": -102.34256,
+  "map_link": "https://goo.gl/maps/ZM9mBCF3zC377H856",
+  "rules": 10,
+  "site": "Lobo Stadium, Levelland",
+  "stadium": "Lobo Stadium",
+  "stadium_id": 786
+ },
  "Location Greenville, Tx || Dallas Carter v Sulphur Springs": {
   "address": "",
   "how": "no stadium, school or town matched",
@@ -21297,6 +21344,18 @@
   "how": "stadium",
   "lat": 30.53201,
   "lng": -97.56421,
+  "map_link": "https://goo.gl/maps/z6e7Bj6zqEASWTvY6",
+  "rules": 10,
+  "site": "Memorial Stadium, Hutto",
+  "stadium": "Hutto Memorial Stadium",
+  "stadium_id": 90
+ },
+ "Memorial Stadium, Hutto || Wimberley v Robinson": {
+  "address": "573 Chris Kelley Blvd, Hutto, Texas 78634",
+  "city": "Hutto",
+  "how": "stadium (map link)",
+  "lat": 30.53822,
+  "lng": -97.55915,
   "map_link": "https://goo.gl/maps/z6e7Bj6zqEASWTvY6",
   "rules": 10,
   "site": "Memorial Stadium, Hutto",
@@ -32149,6 +32208,18 @@
   "map_link": "https://goo.gl/maps/TnGxxBwkA1Q1N3fD8",
   "rules": 10,
   "site": "Tomato Bowl in Jacksonville Tx",
+  "stadium": "The Tomato Bowl",
+  "stadium_id": 567
+ },
+ "Tomato Bowl, Jacksonville || Carthage v Gilmer": {
+  "address": "202 Austin Street, Jacksonville, Texas 75766",
+  "city": "Jacksonville",
+  "how": "stadium (map link)",
+  "lat": 31.96561,
+  "lng": -95.26699,
+  "map_link": "https://goo.gl/maps/TnGxxBwkA1Q1N3fD8",
+  "rules": 10,
+  "site": "Tomato Bowl, Jacksonville",
   "stadium": "The Tomato Bowl",
   "stadium_id": 567
  },

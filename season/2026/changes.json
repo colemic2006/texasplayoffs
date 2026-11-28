@@ -779,5 +779,16 @@
   "new": "A&M Consolidated",
   "at": "2026-11-28T06:21+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "4A D2",
+  "week": 3,
+  "team1": "La Vega",
+  "team2": "Wimberley",
+  "field": "score",
+  "old": "La Vega 21, Wimberley 22",
+  "new": "La Vega 21, Wimberley 35",
+  "at": "2026-11-28T16:17+00:00",
+  "status": "changed"
  }
 ]
