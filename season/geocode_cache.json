@@ -7469,6 +7469,18 @@
   "stadium": "Comalander Stadium",
   "stadium_id": null
  },
+ "Comalander Stadium, San Antonio || Comal Smithson Valley v Boerne Champion": {
+  "address": "",
+  "city": "San Antonio",
+  "how": "coordinates confirmed by hand",
+  "lat": 29.54911,
+  "lng": -98.46586,
+  "map_link": "",
+  "rules": 10,
+  "site": "Comalander Stadium, San Antonio",
+  "stadium": "Comalander Stadium",
+  "stadium_id": null
+ },
  "Comalander Stadium, San Antonio || Edna v Randolph": {
   "address": "",
   "city": "San Antonio",
@@ -23025,6 +23037,18 @@
   "stadium": "Mustang-Panther Stadium",
   "stadium_id": 280
  },
+ "Mustang-Panther Stadium, Grapevine || Frisco Lone Star v DeSoto": {
+  "address": "3000 Ira E. Woods, Grapevine, Texas 76051",
+  "city": "Grapevine",
+  "how": "stadium (map link)",
+  "lat": 32.92058,
+  "lng": -97.11303,
+  "map_link": "https://goo.gl/maps/TbwVMmDFvdmX979QA",
+  "rules": 10,
+  "site": "Mustang-Panther Stadium, Grapevine",
+  "stadium": "Mustang-Panther Stadium",
+  "stadium_id": 280
+ },
  "NB Canyon Cougar Stadium || New Braunfels Canyon v Medina Valley": {
   "address": "1510 East I 35, New Braunfels, Texas 78130",
   "city": "New Braunfels",
@@ -24747,6 +24771,18 @@
   "stadium": "Pioneer Stadium",
   "stadium_id": 287
  },
+ "Pioneer Stadium, Saginaw || Decatur v Springtown": {
+  "address": "5805 Bailey-Boswell Rd, Saginaw, Texas 76179",
+  "city": "Saginaw",
+  "how": "stadium (map link)",
+  "lat": 32.87786,
+  "lng": -97.41291,
+  "map_link": "https://goo.gl/maps/9sXY85W7cUb5k1Gi8",
+  "rules": 10,
+  "site": "Pioneer Stadium, Saginaw",
+  "stadium": "Pioneer Stadium",
+  "stadium_id": 287
+ },
  "Pirate Stadium, Granbury || Muenster v San Saba": {
   "address": "2000 West Pearl, Granbury, Texas 76048",
   "city": "Granbury",
@@ -26141,6 +26177,18 @@
   "site": "Regional Semi-Final @ Pridgeon Stadium",
   "stadium": "Pridgeon Stadium",
   "stadium_id": 634
+ },
+ "Regionals Finals @ Planet Ford Stadium Spring, TX || West Orange-Stark v Madisonville": {
+  "address": "23802 Cypresswood Dr., Spring, Texas 77373",
+  "city": "Spring",
+  "how": "stadium (map link)",
+  "lat": 30.05856,
+  "lng": -95.35258,
+  "map_link": "https://goo.gl/maps/VDQ4QMgjahxzdW6J7",
+  "rules": 10,
+  "site": "Regionals Finals @ Planet Ford Stadium Spring, TX",
+  "stadium": "Planet Ford Stadium",
+  "stadium_id": 2503
  },
  "Rhodes Stadium, Katy || Austin LBJ v Port Neches-Groves": {
   "address": "",
