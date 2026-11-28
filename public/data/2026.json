@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T16:47+00:00",
+    "updated": "2026-11-28T17:17+00:00",
     "games": 652,
     "played": 607,
     "assigned": 616,
@@ -14589,6 +14589,14 @@
       "team2": "Mason",
       "score2": null,
       "winner": null,
+      "site": "Briles Stadium, Stephenville",
+      "lat": 32.20913,
+      "lng": -98.24058,
+      "stadium": "Art Briles Stadium",
+      "map_link": "https://maps.app.goo.gl/eJk5HsVqy4EL1ym9A",
+      "city": "Stephenville",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/mason-vs-muenster/12-3-2026/?c=f2894975-aee1-4146-b97d-16f89666358a"
     },
     {
@@ -14719,6 +14727,13 @@
       "team2": "Hallettsville",
       "score2": null,
       "winner": null,
+      "site": "Memorial Stadium, Bastrop",
+      "lat": 30.1105,
+      "lng": -97.3153,
+      "stadium": "Memorial Stadium",
+      "city": "Bastrop",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/hallettsville-vs-yoakum/12-3-2026/?c=727debf7-52e0-488d-9548-68e7b1f43bd4"
     },
     {
@@ -14803,6 +14818,14 @@
       "team2": "Bells",
       "score2": null,
       "winner": null,
+      "site": "Royse City ISD Stadium, Royse City",
+      "lat": 32.97677,
+      "lng": -96.28986,
+      "stadium": "Royse City ISD Stadium",
+      "map_link": "https://goo.gl/maps/L1AteM9Tjj2PhiMCA",
+      "city": "Royse City",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/bells-vs-maypearl/12-3-2026/?c=12d70379-a818-4991-a9d2-417236e3cf3d"
     },
     {
@@ -14819,7 +14842,7 @@
       "site": "Reeves Stadium, Round Rock",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/stafford-vs-stephenville/12-3-2026/?c=8d2a545f-3e4f-48e5-a282-ed1888241d6b"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/stafford-vs-stephenville/12-4-2026/?c=8d2a545f-3e4f-48e5-a282-ed1888241d6b"
     },
     {
       "year": 2026,

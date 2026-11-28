@@ -5089,6 +5089,19 @@
   "stadium": "Larry Ward Stadium",
   "stadium_id": 885
  },
+ "Briles Stadium, Stephenville || Muenster v Mason": {
+  "address": "N Wolfe Nursery Rd, Stephenville, Texas 76401",
+  "city": "Stephenville",
+  "how": "stadium",
+  "lat": 32.20913,
+  "link_tried": true,
+  "lng": -98.24058,
+  "map_link": "https://maps.app.goo.gl/eJk5HsVqy4EL1ym9A",
+  "rules": 10,
+  "site": "Briles Stadium, Stephenville",
+  "stadium": "Art Briles Stadium",
+  "stadium_id": 5788
+ },
  "Briles Stadium, Stephenville || Wall v Paradise": {
   "address": "N Wolfe Nursery Rd, Stephenville, Texas 76401",
   "city": "Stephenville",
@@ -21325,6 +21338,18 @@
   "stadium": "Memorial Stadium",
   "stadium_id": null
  },
+ "Memorial Stadium, Bastrop || Yoakum v Hallettsville": {
+  "address": "",
+  "city": "Bastrop",
+  "how": "coordinates confirmed by hand",
+  "lat": 30.1105,
+  "lng": -97.3153,
+  "map_link": "",
+  "rules": 10,
+  "site": "Memorial Stadium, Bastrop",
+  "stadium": "Memorial Stadium",
+  "stadium_id": null
+ },
  "Memorial Stadium, Commerce || Dallas Lincoln v Paris": {
   "address": "",
   "city": "Commerce",
@@ -27109,6 +27134,18 @@
   "stadium_id": 1241
  },
  "Royse City ISD Stadium, Royse City || Malakoff v Atlanta": {
+  "address": "650 FM 2642 (Exit number 79 IH30), Royse City, Texas 75189",
+  "city": "Royse City",
+  "how": "stadium (map link)",
+  "lat": 32.97677,
+  "lng": -96.28986,
+  "map_link": "https://goo.gl/maps/L1AteM9Tjj2PhiMCA",
+  "rules": 10,
+  "site": "Royse City ISD Stadium, Royse City",
+  "stadium": "Royse City ISD Stadium",
+  "stadium_id": 1241
+ },
+ "Royse City ISD Stadium, Royse City || Maypearl v Bells": {
   "address": "650 FM 2642 (Exit number 79 IH30), Royse City, Texas 75189",
   "city": "Royse City",
   "how": "stadium (map link)",
