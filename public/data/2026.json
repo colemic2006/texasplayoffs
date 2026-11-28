@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T17:17+00:00",
+    "updated": "2026-11-28T17:53+00:00",
     "games": 652,
     "played": 607,
-    "assigned": 616,
+    "assigned": 617,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 36,
-        "assigned": 0
+        "assigned": 1
       },
       "5": {
         "games": 0,
@@ -441,7 +441,7 @@
     {
       "code": "WAC",
       "name": "Waco",
-      "total": 21,
+      "total": 22,
       "weeks": {
         "1": {
           "total": 11,
@@ -469,6 +469,12 @@
             "2A D1": 1,
             "2A D2": 1,
             "3A D1": 1
+          }
+        },
+        "4": {
+          "total": 1,
+          "classifications": {
+            "2A D1": 1
           }
         }
       }
@@ -14542,7 +14548,7 @@
       "classification": "2A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "WAC",
       "team1": "Thorndale",
       "score1": null,
       "team2": "Shiner",
