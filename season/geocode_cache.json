@@ -25818,6 +25818,18 @@
   "stadium": "Ram Stadium",
   "stadium_id": 684
  },
+ "Ram Stadium, Mineral Wells || Windthorst v Santo": {
+  "address": "3801 Ram Blvd, Mineral Wells, Texas 76067",
+  "city": "Mineral Wells",
+  "how": "stadium (map link)",
+  "lat": 32.81535,
+  "lng": -98.07946,
+  "map_link": "https://goo.gl/maps/tLrsxB1wW7KTD4cG9",
+  "rules": 10,
+  "site": "Ram Stadium, Mineral Wells",
+  "stadium": "Ram Stadium",
+  "stadium_id": 684
+ },
  "Randall Reed Stadium || West Orange-Stark v Sweeny": {
   "address": "",
   "how": "no stadium, school or town matched",
