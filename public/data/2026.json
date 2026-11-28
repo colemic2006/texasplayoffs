@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T19:44+00:00",
+    "updated": "2026-11-28T20:44+00:00",
     "games": 652,
-    "played": 607,
+    "played": 608,
     "assigned": 617,
     "weeks": {
       "1": {
@@ -14155,10 +14155,10 @@
       "round": "Regionals",
       "chapter": "HOU",
       "team1": "Almeta Crawford",
-      "score1": null,
+      "score1": 41,
       "team2": "Huntsville",
-      "score2": null,
-      "winner": null,
+      "score2": 23,
+      "winner": "Almeta Crawford",
       "site": "Legacy Stadium Katy, TX",
       "lat": 29.80001,
       "lng": -95.80539,
