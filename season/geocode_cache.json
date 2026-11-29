@@ -13443,6 +13443,18 @@
   "stadium": "Glaspie Field",
   "stadium_id": 282
  },
+ "Gobbler Stadium, Cuero || East Bernard v Poth": {
+  "address": "920 E Broadway St, Cuero, Texas 77954",
+  "city": "Cuero",
+  "how": "stadium (map link)",
+  "lat": 29.08986,
+  "lng": -97.27964,
+  "map_link": "https://goo.gl/maps/xGqc5ewEXkE7jKc79",
+  "rules": 10,
+  "site": "Gobbler Stadium, Cuero",
+  "stadium": "Gobbler Stadium",
+  "stadium_id": 399
+ },
  "Gobbler Stadium, Cuero || Gregory-Portland v Liberty Hill": {
   "address": "920 E Broadway St, Cuero, Texas 77954",
   "city": "Cuero",
@@ -23964,6 +23976,18 @@
   "lat": 32.57639,
   "link_tried": true,
   "lng": -97.07697,
+  "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
+  "rules": 10,
+  "site": "Newsom Stadium, Mansfield",
+  "stadium": "Vernon Newsom Stadium",
+  "stadium_id": 392
+ },
+ "Newsom Stadium, Mansfield || Waxahachie v Duncanville": {
+  "address": "3700 East Broad St, Mansfield, Texas 76063",
+  "city": "Mansfield",
+  "how": "stadium (map link)",
+  "lat": 32.57654,
+  "lng": -97.07702,
   "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
   "rules": 10,
   "site": "Newsom Stadium, Mansfield",
