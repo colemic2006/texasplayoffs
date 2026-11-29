@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T00:40+00:00",
+    "updated": "2026-11-29T01:10+00:00",
     "games": 658,
     "played": 614,
     "assigned": 618,
@@ -15318,7 +15318,15 @@
       "team2": "Spring Westfield",
       "score2": null,
       "winner": null,
-      "mp_url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/12-3-2026/?c=241e5f37-199d-4f46-9b73-072577eaaa1f"
+      "site": "Pflugerville ISD - The PField",
+      "lat": 30.44853,
+      "lng": -97.63443,
+      "stadium": "The Pfield",
+      "map_link": "https://goo.gl/maps/2Bh3mQeD8Hzt9brS7",
+      "city": "Pflugerville",
+      "date": "2026-12-05",
+      "time": "2:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/12-5-2026/?c=241e5f37-199d-4f46-9b73-072577eaaa1f"
     }
   ]
 }
