@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T21:55+00:00",
+    "updated": "2026-11-29T22:04+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 655,
+    "assigned": 656,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 39
+        "assigned": 40
       },
       "5": {
         "games": 0,
@@ -589,7 +589,7 @@
     {
       "code": "SAN",
       "name": "San Angelo",
-      "total": 16,
+      "total": 17,
       "weeks": {
         "1": {
           "total": 8,
@@ -619,9 +619,10 @@
           }
         },
         "4": {
-          "total": 1,
+          "total": 2,
           "classifications": {
-            "1A D1": 1
+            "1A D1": 1,
+            "3A D2": 1
           }
         }
       }
@@ -14905,7 +14906,7 @@
       "classification": "3A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "SAN",
       "team1": "Canadian",
       "score1": null,
       "team2": "Jacksboro",
