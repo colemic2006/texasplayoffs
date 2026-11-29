@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T08:36+00:00",
+    "updated": "2026-11-29T14:55+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 630,
+    "assigned": 631,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 14
+        "assigned": 15
       },
       "5": {
         "games": 0,
@@ -194,7 +194,7 @@
     {
       "code": "DAL",
       "name": "Dallas",
-      "total": 60,
+      "total": 61,
       "weeks": {
         "1": {
           "total": 29,
@@ -237,6 +237,12 @@
             "5A D1": 3,
             "5A D2": 2,
             "6A D2": 1
+          }
+        },
+        "4": {
+          "total": 1,
+          "classifications": {
+            "5A D1": 1
           }
         }
       }
@@ -15106,7 +15112,7 @@
       "classification": "5A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "DAL",
       "team1": "La Porte",
       "score1": null,
       "team2": "Pflugerville Weiss",
