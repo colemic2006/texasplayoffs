@@ -5,7 +5,7 @@
     "updated": "2026-11-29T14:55+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 631,
+    "assigned": 632,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 15
+        "assigned": 16
       },
       "5": {
         "games": 0,
@@ -194,7 +194,7 @@
     {
       "code": "DAL",
       "name": "Dallas",
-      "total": 61,
+      "total": 62,
       "weeks": {
         "1": {
           "total": 29,
@@ -240,9 +240,10 @@
           }
         },
         "4": {
-          "total": 1,
+          "total": 2,
           "classifications": {
-            "5A D1": 1
+            "5A D1": 1,
+            "5A D2": 1
           }
         }
       }
@@ -15196,7 +15197,7 @@
       "classification": "5A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "DAL",
       "team1": "South Oak Cliff",
       "score1": null,
       "team2": "Mansfield Timberview",
