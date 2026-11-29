@@ -3,8 +3,7 @@
  "season_weeks": [
   1,
   2,
-  3,
-  4
+  3
  ],
  "history": "2010-2025",
  "history_seasons": 9,
@@ -21,7 +20,7 @@
  ],
  "totals": {
   "members": 6107,
-  "season_games": 656,
+  "season_games": 616,
   "hist_games": 6076,
   "late_games": 678
  },
@@ -47,7 +46,7 @@
  "chapters": {
   "ABI": {
    "members": 131,
-   "season_games": 41,
+   "season_games": 40,
    "hist_games": 338,
    "late_games": 30,
    "schools": 41,
@@ -63,7 +62,7 @@
   },
   "AUS": {
    "members": 473,
-   "season_games": 34,
+   "season_games": 32,
    "hist_games": 355,
    "late_games": 35,
    "schools": 74,
@@ -95,7 +94,7 @@
   },
   "DAL": {
    "members": 712,
-   "season_games": 64,
+   "season_games": 60,
    "hist_games": 496,
    "late_games": 60,
    "schools": 143,
@@ -111,7 +110,7 @@
   },
   "FTW": {
    "members": 594,
-   "season_games": 65,
+   "season_games": 59,
    "hist_games": 672,
    "late_games": 101,
    "schools": 109,
@@ -119,7 +118,7 @@
   },
   "HOU": {
    "members": 1231,
-   "season_games": 133,
+   "season_games": 125,
    "hist_games": 1293,
    "late_games": 167,
    "schools": 188,
@@ -159,7 +158,7 @@
   },
   "SAN": {
    "members": 88,
-   "season_games": 17,
+   "season_games": 15,
    "hist_games": 122,
    "late_games": 15,
    "schools": 26,
@@ -167,7 +166,7 @@
   },
   "SAT": {
    "members": 510,
-   "season_games": 75,
+   "season_games": 72,
    "hist_games": 504,
    "late_games": 51,
    "schools": 117,
@@ -175,7 +174,7 @@
   },
   "SPC": {
    "members": 221,
-   "season_games": 49,
+   "season_games": 45,
    "hist_games": 420,
    "late_games": 33,
    "schools": 70,
@@ -199,7 +198,7 @@
   },
   "SFA": {
    "members": 85,
-   "season_games": 6,
+   "season_games": 5,
    "hist_games": 66,
    "late_games": 3,
    "schools": 26,
@@ -207,7 +206,7 @@
   },
   "TYL": {
    "members": 348,
-   "season_games": 59,
+   "season_games": 52,
    "hist_games": 543,
    "late_games": 88,
    "schools": 88,
@@ -215,7 +214,7 @@
   },
   "WAC": {
    "members": 141,
-   "season_games": 23,
+   "season_games": 21,
    "hist_games": 248,
    "late_games": 23,
    "schools": 40,
