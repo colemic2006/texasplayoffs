@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T02:10+00:00",
-    "games": 658,
+    "updated": "2026-11-29T02:18+00:00",
+    "games": 659,
     "played": 615,
     "assigned": 618,
     "weeks": {
@@ -20,7 +20,7 @@
         "assigned": 88
       },
       "4": {
-        "games": 42,
+        "games": 43,
         "assigned": 2
       },
       "5": {
@@ -14856,6 +14856,19 @@
     },
     {
       "year": 2026,
+      "classification": "3A D2",
+      "week": 4,
+      "round": "Quarterfinals",
+      "chapter": null,
+      "team1": "East Bernard",
+      "score1": null,
+      "team2": "Poth",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/east-bernard-vs-poth/12-3-2026/?c=433e4062-a4f1-49f7-9b4f-43ecddbfc54f"
+    },
+    {
+      "year": 2026,
       "classification": "4A D1",
       "week": 4,
       "round": "Quarterfinals",
@@ -15181,7 +15194,7 @@
       "city": "New Caney",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-port-neches-groves/12-3-2026/?c=5e5f8dfc-dc85-434d-b139-9048810b98b0"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-port-neches-groves/12-4-2026/?c=5e5f8dfc-dc85-434d-b139-9048810b98b0"
     },
     {
       "year": 2026,
