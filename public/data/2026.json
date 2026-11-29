@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T16:28+00:00",
+    "updated": "2026-11-29T17:01+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 640,
+    "assigned": 641,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 24
+        "assigned": 25
       },
       "5": {
         "games": 0,
@@ -404,7 +404,7 @@
     {
       "code": "AUS",
       "name": "Austin",
-      "total": 33,
+      "total": 34,
       "weeks": {
         "1": {
           "total": 22,
@@ -440,8 +440,9 @@
           }
         },
         "4": {
-          "total": 1,
+          "total": 2,
           "classifications": {
+            "5A D2": 1,
             "6A D2": 1
           }
         }
@@ -15200,7 +15201,7 @@
       "classification": "5A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "AUS",
       "team1": "Amarillo Palo Duro",
       "score1": null,
       "team2": "Argyle",
