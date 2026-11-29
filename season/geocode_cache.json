@@ -26058,6 +26058,18 @@
   "stadium": "Ram Stadium",
   "stadium_id": 684
  },
+ "Randall Reed - New Caney, TX || Port Neches-Groves v Almeta Crawford": {
+  "address": "21360 Valley Ranch Pkwy, New Caney, Texas 77357",
+  "city": "New Caney",
+  "how": "stadium (map link)",
+  "lat": 30.13566,
+  "lng": -95.23296,
+  "map_link": "https://goo.gl/maps/TVJ1cEsvBjaJfuUJ7",
+  "rules": 10,
+  "site": "Randall Reed - New Caney, TX",
+  "stadium": "Randall Reed Stadium",
+  "stadium_id": 873
+ },
  "Randall Reed Stadium || West Orange-Stark v Sweeny": {
   "address": "",
   "how": "no stadium, school or town matched",
