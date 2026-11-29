@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T01:24+00:00",
+    "updated": "2026-11-29T01:40+00:00",
     "games": 658,
     "played": 614,
     "assigned": 618,
@@ -14923,6 +14923,9 @@
       "team2": "Corpus Christi Calallen",
       "score2": null,
       "winner": null,
+      "site": "Texas State",
+      "date": "2026-12-05",
+      "time": "4:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/calallen-corpus-christi-vs-davenport-san-antonio/12-5-2026/?c=4210ddc2-444c-4d58-be84-f8f9b0304abd"
     },
     {

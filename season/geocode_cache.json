@@ -31630,6 +31630,16 @@
   "stadium": "UFCU Stadium (Texas State)",
   "stadium_id": null
  },
+ "Texas State || San Antonio Davenport v Corpus Christi Calallen": {
+  "address": "",
+  "how": "no stadium, school or town matched",
+  "map_link": "",
+  "missed": "2026-11-29",
+  "rules": 10,
+  "site": "Texas State",
+  "stadium": null,
+  "stadium_id": null
+ },
  "The Bears' Den, Baird || Blackwell v Richland Springs": {
   "address": "600 W. 7th, Baird, Texas 79504",
   "city": "Baird",
