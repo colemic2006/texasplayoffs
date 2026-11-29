@@ -5,7 +5,7 @@
     "updated": "2026-11-29T19:58+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 644,
+    "assigned": 645,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 28
+        "assigned": 29
       },
       "5": {
         "games": 0,
@@ -96,7 +96,7 @@
     {
       "code": "SAT",
       "name": "San Antonio",
-      "total": 74,
+      "total": 75,
       "weeks": {
         "1": {
           "total": 46,
@@ -140,8 +140,9 @@
           }
         },
         "4": {
-          "total": 2,
+          "total": 3,
           "classifications": {
+            "2A D2": 1,
             "3A D1": 1,
             "5A D1": 1
           }
@@ -14712,7 +14713,7 @@
       "classification": "2A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "SAT",
       "team1": "Bremond",
       "score1": null,
       "team2": "La Villa",
