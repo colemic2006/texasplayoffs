@@ -35009,6 +35009,18 @@
   "stadium": "Wildcat Stadium (ACU)",
   "stadium_id": null
  },
+ "Wildcat Stadium Godley, TX || Strawn v Mount Calm": {
+  "address": "9501 N Hwy 171, Godley, Texas 76044",
+  "city": "Godley",
+  "how": "stadium (map link)",
+  "lat": 32.45865,
+  "lng": -97.54789,
+  "map_link": "https://goo.gl/maps/jWCZM2rYxFT12qi56",
+  "rules": 10,
+  "site": "Wildcat Stadium Godley, TX",
+  "stadium": "The Wild",
+  "stadium_id": 188
+ },
  "Wildcat Stadium, Godley || Brownwood v Robinson": {
   "address": "9501 N Hwy 171, Godley, Texas 76044",
   "city": "Godley",
