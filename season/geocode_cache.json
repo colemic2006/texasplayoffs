@@ -20978,6 +20978,18 @@
   "stadium": "McKinney ISD Stadium",
   "stadium_id": 1755
  },
+ "McKinney ISD Stadium, McKinney || Lewisville v Allen": {
+  "address": "4201 S. Hardin Blvd., McKinney, Texas 75070",
+  "city": "McKinney",
+  "how": "stadium (map link)",
+  "lat": 33.15742,
+  "lng": -96.66153,
+  "map_link": "https://goo.gl/maps/46cUGoZ2vBwbN8Yj8",
+  "rules": 10,
+  "site": "McKinney ISD Stadium, McKinney",
+  "stadium": "McKinney ISD Stadium",
+  "stadium_id": 1755
+ },
  "McKinney Poe Stadium || Commerce v Pilot Point": {
   "address": "",
   "how": "no stadium, school or town matched",
