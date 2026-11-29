@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T14:55+00:00",
+    "updated": "2026-11-29T15:07+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 632,
+    "assigned": 640,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 16
+        "assigned": 24
       },
       "5": {
         "games": 0,
@@ -37,7 +37,7 @@
     {
       "code": "HOU",
       "name": "Houston",
-      "total": 125,
+      "total": 133,
       "weeks": {
         "1": {
           "total": 62,
@@ -78,6 +78,17 @@
             "5A D2": 5,
             "6A D1": 4,
             "6A D2": 3
+          }
+        },
+        "4": {
+          "total": 8,
+          "classifications": {
+            "4A D1": 1,
+            "4A D2": 1,
+            "5A D1": 1,
+            "5A D2": 2,
+            "6A D1": 2,
+            "6A D2": 1
           }
         }
       }
@@ -14972,7 +14983,7 @@
       "classification": "4A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "San Antonio Davenport",
       "score1": null,
       "team2": "Corpus Christi Calallen",
@@ -14988,7 +14999,7 @@
       "classification": "4A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "West Orange-Stark",
       "score1": null,
       "team2": "Madisonville",
@@ -15092,7 +15103,7 @@
       "classification": "5A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Frisco Lone Star",
       "score1": null,
       "team2": "DeSoto",
@@ -15155,7 +15166,7 @@
       "classification": "5A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Boerne",
       "score1": null,
       "team2": "Gregory-Portland",
@@ -15218,7 +15229,7 @@
       "classification": "5A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Port Neches-Groves",
       "score1": null,
       "team2": "Almeta Crawford",
@@ -15243,7 +15254,7 @@
       "classification": "6A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Cypress Bridgeland",
       "score1": null,
       "team2": "Katy High",
@@ -15264,7 +15275,7 @@
       "classification": "6A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "San Antonio Brennan",
       "score1": null,
       "team2": "Round Rock",
@@ -15348,7 +15359,7 @@
       "classification": "6A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Houston King",
       "score1": null,
       "team2": "Humble Atascocita",
