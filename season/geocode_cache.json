@@ -19044,6 +19044,18 @@
   "stadium": "Ken Hall Stadium",
   "stadium_id": null
  },
+ "Location: Texas State || San Antonio Brennan v Round Rock": {
+  "address": "",
+  "city": "San Marcos",
+  "how": "same game, site renamed (was: UFCU Stadium, San Marcos)",
+  "lat": 29.8907,
+  "lng": -97.9257,
+  "map_link": "",
+  "rules": 10,
+  "site": "Location: Texas State",
+  "stadium": "UFCU Stadium (Texas State)",
+  "stadium_id": null
+ },
  "Lockhart HS || Taylor v Canyon Lake": {
   "address": "Lion Country Dr., Lockhart, Texas 78644",
   "city": "Lockhart",
