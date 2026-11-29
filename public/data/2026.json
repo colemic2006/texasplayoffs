@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T06:58+00:00",
+    "updated": "2026-11-29T07:00+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 625,
+    "assigned": 630,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 9
+        "assigned": 14
       },
       "5": {
         "games": 0,
@@ -244,7 +244,7 @@
     {
       "code": "TYL",
       "name": "Tyler",
-      "total": 52,
+      "total": 57,
       "weeks": {
         "1": {
           "total": 30,
@@ -283,6 +283,16 @@
             "3A D2": 1,
             "4A D1": 1,
             "5A D1": 1,
+            "6A D1": 1
+          }
+        },
+        "4": {
+          "total": 5,
+          "classifications": {
+            "2A D1": 1,
+            "3A D2": 1,
+            "4A D1": 1,
+            "4A D2": 1,
             "6A D1": 1
           }
         }
@@ -14594,7 +14604,7 @@
       "classification": "2A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Price Carlisle",
       "score1": null,
       "team2": "San Augustine",
@@ -14863,7 +14873,7 @@
       "classification": "3A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Maypearl",
       "score1": null,
       "team2": "Bells",
@@ -14934,7 +14944,7 @@
       "classification": "4A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Longview Pine Tree",
       "score1": null,
       "team2": "Lindale",
@@ -15013,7 +15023,7 @@
       "classification": "4A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Carthage",
       "score1": null,
       "team2": "Gilmer",
@@ -15276,7 +15286,7 @@
       "classification": "6A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Lewisville",
       "score1": null,
       "team2": "Allen",
