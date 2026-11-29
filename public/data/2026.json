@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T21:45+00:00",
+    "updated": "2026-11-29T21:52+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 649,
+    "assigned": 650,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 33
+        "assigned": 34
       },
       "5": {
         "games": 0,
@@ -213,7 +213,7 @@
     {
       "code": "DAL",
       "name": "Dallas",
-      "total": 62,
+      "total": 63,
       "weeks": {
         "1": {
           "total": 29,
@@ -259,10 +259,11 @@
           }
         },
         "4": {
-          "total": 2,
+          "total": 3,
           "classifications": {
             "5A D1": 1,
-            "5A D2": 1
+            "5A D2": 1,
+            "6A D2": 1
           }
         }
       }
@@ -15442,7 +15443,7 @@
       "classification": "6A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "DAL",
       "team1": "North Crowley",
       "score1": null,
       "team2": "Spring Westfield",
