@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T02:18+00:00",
+    "updated": "2026-11-29T03:40+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 618,
+    "assigned": 624,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 2
+        "assigned": 8
       },
       "5": {
         "games": 0,
@@ -131,6 +131,67 @@
       }
     },
     {
+      "code": "FTW",
+      "name": "Fort Worth",
+      "total": 65,
+      "weeks": {
+        "1": {
+          "total": 33,
+          "classifications": {
+            "1A D1": 1,
+            "2A D1": 4,
+            "2A D2": 2,
+            "3A D1": 1,
+            "3A D2": 2,
+            "4A D1": 3,
+            "4A D2": 2,
+            "5A D1": 8,
+            "5A D2": 3,
+            "6A D1": 2,
+            "6A D2": 5
+          }
+        },
+        "2": {
+          "total": 15,
+          "classifications": {
+            "1A D1": 1,
+            "2A D1": 1,
+            "3A D2": 1,
+            "4A D1": 1,
+            "4A D2": 3,
+            "5A D1": 1,
+            "5A D2": 3,
+            "6A D1": 1,
+            "6A D2": 3
+          }
+        },
+        "3": {
+          "total": 11,
+          "classifications": {
+            "2A D2": 1,
+            "3A D1": 1,
+            "3A D2": 3,
+            "4A D1": 1,
+            "4A D2": 1,
+            "5A D1": 1,
+            "6A D1": 1,
+            "6A D2": 2
+          }
+        },
+        "4": {
+          "total": 6,
+          "classifications": {
+            "1A D2": 1,
+            "2A D2": 1,
+            "3A D1": 1,
+            "4A D1": 1,
+            "4A D2": 1,
+            "6A D2": 1
+          }
+        }
+      }
+    },
+    {
       "code": "DAL",
       "name": "Dallas",
       "total": 60,
@@ -176,56 +237,6 @@
             "5A D1": 3,
             "5A D2": 2,
             "6A D2": 1
-          }
-        }
-      }
-    },
-    {
-      "code": "FTW",
-      "name": "Fort Worth",
-      "total": 59,
-      "weeks": {
-        "1": {
-          "total": 33,
-          "classifications": {
-            "1A D1": 1,
-            "2A D1": 4,
-            "2A D2": 2,
-            "3A D1": 1,
-            "3A D2": 2,
-            "4A D1": 3,
-            "4A D2": 2,
-            "5A D1": 8,
-            "5A D2": 3,
-            "6A D1": 2,
-            "6A D2": 5
-          }
-        },
-        "2": {
-          "total": 15,
-          "classifications": {
-            "1A D1": 1,
-            "2A D1": 1,
-            "3A D2": 1,
-            "4A D1": 1,
-            "4A D2": 3,
-            "5A D1": 1,
-            "5A D2": 3,
-            "6A D1": 1,
-            "6A D2": 3
-          }
-        },
-        "3": {
-          "total": 11,
-          "classifications": {
-            "2A D2": 1,
-            "3A D1": 1,
-            "3A D2": 3,
-            "4A D1": 1,
-            "4A D2": 1,
-            "5A D1": 1,
-            "6A D1": 1,
-            "6A D2": 2
           }
         }
       }
@@ -14536,7 +14547,7 @@
       "classification": "1A D2",
       "week": 4,
       "round": "Semifinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Zephyr",
       "score1": null,
       "team2": "Mount Calm",
@@ -14694,7 +14705,7 @@
       "classification": "2A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Collinsville",
       "score1": null,
       "team2": "Lindsay",
@@ -14735,7 +14746,7 @@
       "classification": "3A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Yoakum",
       "score1": null,
       "team2": "Hallettsville",
@@ -14888,7 +14899,7 @@
       "classification": "4A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Decatur",
       "score1": null,
       "team2": "Springtown",
@@ -15009,7 +15020,7 @@
       "classification": "4A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Wimberley",
       "score1": null,
       "team2": "Robinson",
@@ -15327,7 +15338,7 @@
       "classification": "6A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Denton Guyer",
       "score1": null,
       "team2": "Southlake Carroll",
