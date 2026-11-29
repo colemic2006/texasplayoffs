@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T01:40+00:00",
+    "updated": "2026-11-29T01:54+00:00",
     "games": 658,
     "played": 614,
     "assigned": 618,
@@ -15085,6 +15085,14 @@
       "team2": "Denton Ryan",
       "score2": null,
       "winner": null,
+      "site": "Anthony Field, Abilene",
+      "lat": 32.4733,
+      "lng": -99.70905,
+      "stadium": "Anthony Field at Wildcat Stadium",
+      "map_link": "https://goo.gl/maps/BmRi2NZMvheTgJtJ9",
+      "city": "Abilene",
+      "date": "2026-12-05",
+      "time": "3:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/amarillo-vs-ryan-denton/12-3-2026/?c=1447efc1-b1f3-480d-bffe-3b313a18c9e2"
     },
     {
