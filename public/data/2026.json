@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T03:51+00:00",
+    "updated": "2026-11-29T06:58+00:00",
     "games": 659,
     "played": 615,
-    "assigned": 624,
+    "assigned": 625,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 43,
-        "assigned": 8
+        "assigned": 9
       },
       "5": {
         "games": 0,
@@ -376,7 +376,7 @@
     {
       "code": "AUS",
       "name": "Austin",
-      "total": 32,
+      "total": 33,
       "weeks": {
         "1": {
           "total": 22,
@@ -409,6 +409,12 @@
           "classifications": {
             "4A D2": 1,
             "6A D1": 1
+          }
+        },
+        "4": {
+          "total": 1,
+          "classifications": {
+            "6A D2": 1
           }
         }
       }
@@ -15304,7 +15310,7 @@
       "classification": "6A D2",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": null,
+      "chapter": "AUS",
       "team1": "Austin Westlake",
       "score1": null,
       "team2": "Dripping Springs",
