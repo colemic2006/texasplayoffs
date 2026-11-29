@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T15:07+00:00",
-    "games": 659,
-    "played": 615,
+    "updated": "2026-11-29T16:28+00:00",
+    "games": 660,
+    "played": 616,
     "assigned": 640,
     "weeks": {
       "1": {
@@ -20,7 +20,7 @@
         "assigned": 88
       },
       "4": {
-        "games": 43,
+        "games": 44,
         "assigned": 24
       },
       "5": {
@@ -12863,10 +12863,10 @@
       "round": "Quarterfinals",
       "chapter": "ABI",
       "team1": "Blackwell",
-      "score1": null,
+      "score1": 55,
       "team2": "Richland Springs",
-      "score2": null,
-      "winner": null,
+      "score2": 82,
+      "winner": "Richland Springs",
       "site": "The Bears' Den, Baird",
       "lat": 32.39871,
       "lng": -99.40003,
@@ -14596,6 +14596,19 @@
       "date": "2026-12-04",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/mount-calm-vs-strawn/12-4-2026/?c=544c1488-a094-4299-a634-29fb1b5edab1"
+    },
+    {
+      "year": 2026,
+      "classification": "1A D2",
+      "week": 4,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Motley County",
+      "score1": null,
+      "team2": "Richland Springs",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-3-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619"
     },
     {
       "year": 2026,
