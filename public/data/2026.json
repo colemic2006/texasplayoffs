@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T20:50+00:00",
+    "updated": "2026-11-29T21:43+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 647,
+    "assigned": 648,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 31
+        "assigned": 32
       },
       "5": {
         "games": 0,
@@ -573,7 +573,7 @@
     {
       "code": "SAN",
       "name": "San Angelo",
-      "total": 15,
+      "total": 16,
       "weeks": {
         "1": {
           "total": 8,
@@ -600,6 +600,12 @@
           "classifications": {
             "4A D1": 1,
             "5A D1": 1
+          }
+        },
+        "4": {
+          "total": 1,
+          "classifications": {
+            "1A D1": 1
           }
         }
       }
@@ -14584,7 +14590,7 @@
       "classification": "1A D1",
       "week": 4,
       "round": "Semifinals",
-      "chapter": null,
+      "chapter": "SAN",
       "team1": "Gordon",
       "score1": null,
       "team2": "Union Hill",
