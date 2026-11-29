@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-29T22:04+00:00",
+    "updated": "2026-11-29T22:54+00:00",
     "games": 660,
     "played": 616,
-    "assigned": 656,
+    "assigned": 655,
     "weeks": {
       "1": {
         "games": 352,
@@ -21,7 +21,7 @@
       },
       "4": {
         "games": 44,
-        "assigned": 40
+        "assigned": 39
       },
       "5": {
         "games": 0,
@@ -732,9 +732,25 @@
       }
     },
     {
+      "code": "COM",
+      "name": "Commerce",
+      "total": 5,
+      "weeks": {
+        "1": {
+          "total": 5,
+          "classifications": {
+            "1A D1": 1,
+            "2A D1": 1,
+            "2A D2": 1,
+            "3A D2": 2
+          }
+        }
+      }
+    },
+    {
       "code": "SFA",
       "name": "Stephen F. Austin",
-      "total": 6,
+      "total": 5,
       "weeks": {
         "1": {
           "total": 4,
@@ -747,28 +763,6 @@
           "total": 1,
           "classifications": {
             "1A D1": 1
-          }
-        },
-        "4": {
-          "total": 1,
-          "classifications": {
-            "6A D1": 1
-          }
-        }
-      }
-    },
-    {
-      "code": "COM",
-      "name": "Commerce",
-      "total": 5,
-      "weeks": {
-        "1": {
-          "total": 5,
-          "classifications": {
-            "1A D1": 1,
-            "2A D1": 1,
-            "2A D2": 1,
-            "3A D2": 2
           }
         }
       }
@@ -15377,7 +15371,7 @@
       "classification": "6A D1",
       "week": 4,
       "round": "Quarterfinals",
-      "chapter": "SFA",
+      "chapter": null,
       "team1": "Waxahachie",
       "score1": null,
       "team2": "Duncanville",
