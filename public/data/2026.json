@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-11-28T23:54+00:00",
+    "updated": "2026-11-29T00:24+00:00",
     "games": 658,
     "played": 614,
     "assigned": 618,
@@ -15289,6 +15289,12 @@
       "team2": "Southlake Carroll",
       "score2": null,
       "winner": null,
+      "site": "Children\u2019s Health Stadium, Prosper",
+      "lat": 33.26068,
+      "lng": -96.8042,
+      "stadium": "Children's Health Stadium",
+      "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
+      "city": "Prosper",
       "date": "2026-12-04",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-southlake-carroll/12-4-2026/?c=f6a70f50-cd61-4e9f-b6c3-d0c485c6d588"
