@@ -4266,6 +4266,18 @@
   "stadium": "Berry Center",
   "stadium_id": null
  },
+ "Berry Center - 8877 Barker Cypress Rd || La Porte v Pflugerville Weiss": {
+  "address": "8877 Barker-Cypress Rd., Cypress, Texas 77433",
+  "city": "Cypress",
+  "how": "same game, site renamed (was: Cy-Fair FCU Stadium, Cypress)",
+  "lat": 29.90587,
+  "lng": -95.68868,
+  "map_link": "https://goo.gl/maps/wcVPi2Ck2BR2",
+  "rules": 10,
+  "site": "Berry Center - 8877 Barker Cypress Rd",
+  "stadium": "Cy Fair FCU Stadium",
+  "stadium_id": 1050
+ },
  "Berry Center, 8877 Barker Cypress Rd, Cypress, TX || Katy Cypress Lakes v Spring Klein Collins": {
   "address": "",
   "city": "Cypress",
