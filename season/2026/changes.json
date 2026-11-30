@@ -801,5 +801,16 @@
   "new": "Strawn 46, Zephyr 25",
   "at": "2026-11-28T19:44+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 3,
+  "team1": "Hermleigh",
+  "team2": "Jayton",
+  "field": "score",
+  "old": "Hermleigh 42, Jayton 52",
+  "new": "Hermleigh 42, Jayton 60",
+  "at": "2026-11-30T15:42+00:00",
+  "status": "changed"
  }
 ]
