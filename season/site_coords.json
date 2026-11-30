@@ -22,6 +22,13 @@
   "source": "Texas State University's football stadium, San Marcos (UFCU Stadium, formerly Bobcat Stadium): one pin and name for every way it's written",
   "stadium": "UFCU Stadium (Texas State)"
  },
+ "A&M Consolidated": {
+  "city": "College Station",
+  "lat": 30.59059,
+  "lng": -96.31987,
+  "source": "A&M Consolidated HS home stadium, same spot as Tigerland Stadium on other mapped games",
+  "stadium": "Tigerland Stadium"
+ },
  "AT&T Stadium, Arlington": {
   "city": "Arlington",
   "lat": 32.74728,
@@ -424,6 +431,13 @@
   "source": "same spot as Ratliff Stadium, Odessa on other mapped games",
   "stadium": "Ratliff Stadium"
  },
+ "Reeves Stadium, Round Rock": {
+  "city": "Austin",
+  "lat": 30.49249,
+  "lng": -97.7741,
+  "source": "Round Rock ISD Kelly Reeves Athletic Complex, 10211 W Parmer Ln (OpenStreetMap)",
+  "stadium": "Kelly Reeves Athletic Complex"
+ },
  "Rhodes Stadium, Katy": {
   "city": "Katy",
   "lat": 29.79137,
@@ -535,6 +549,13 @@
   "source": "same spot as Tarleton State University Memorial Stadium, Stephenville on other mapped games",
   "stadium": "Tarleton State University Memorial Stadium"
  },
+ "Texas State": {
+  "city": "San Marcos",
+  "lat": 29.8907,
+  "lng": -97.9257,
+  "source": "Texas State University's stadium in San Marcos (UFCU Stadium, formerly Bobcat Stadium); the assignment listing names Texas State University Bobcat Stadium",
+  "stadium": "UFCU Stadium (Texas State)"
+ },
  "Texas State Football Field": {
   "city": "San Marcos",
   "lat": 29.8907,
@@ -590,6 +611,13 @@
   "lng": -95.6063,
   "source": "same spot as Darrell Tully Stadium, Houston on other mapped games",
   "stadium": "Tully Stadium"
+ },
+ "Turpin Stadium, Natchitoches": {
+  "city": "Natchitoches, LA",
+  "lat": 31.74751,
+  "lng": -93.09621,
+  "source": "Harry Turpin Stadium, Northwestern State University, Natchitoches, Louisiana (OpenStreetMap)",
+  "stadium": "Turpin Stadium (Northwestern State)"
  },
  "Tyier Chapel Hill HS": {
   "city": "Tyler",
