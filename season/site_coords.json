@@ -266,6 +266,13 @@
   "source": "same spot as Heroes Stadium, San Antonio on other mapped games",
   "stadium": "Heroes Stadium"
  },
+ "Hudspeth Complex, Sherman": {
+  "city": "Sherman",
+  "lat": 33.60201,
+  "lng": -96.6364,
+  "source": "Sherman ISD Stadium, 2907 W Travis St (site owner confirmed \"Hudspeth Complex\" is this stadium; address via OpenStreetMap)",
+  "stadium": "Sherman ISD Stadium"
+ },
  "J. M. King Memorial Stadium, Midland": {
   "city": "Midland",
   "lat": 32.02553,

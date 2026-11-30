@@ -16074,12 +16074,13 @@
  "Hudspeth Complex, Sherman || Collinsville v Lindsay": {
   "address": "",
   "city": "Sherman",
-  "how": "named:Hudspeth Complex, Sherman",
+  "how": "coordinates confirmed by hand",
+  "lat": 33.60201,
+  "lng": -96.6364,
   "map_link": "",
-  "missed": "2026-11-28",
   "rules": 10,
   "site": "Hudspeth Complex, Sherman",
-  "stadium": null,
+  "stadium": "Sherman ISD Stadium",
   "stadium_id": null
  },
  "Huffman || Diboll v Columbus": {
