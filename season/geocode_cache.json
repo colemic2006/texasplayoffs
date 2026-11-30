@@ -13655,6 +13655,18 @@
   "stadium": "Gordon Wood Stadium",
   "stadium_id": 84
  },
+ "Gorilla Stadium, Trent || Motley County v Richland Springs": {
+  "address": "12821 I-20 E, Trent, Texas 79561",
+  "city": "Trent",
+  "how": "stadium (map link)",
+  "lat": 32.49476,
+  "lng": -100.13276,
+  "map_link": "https://goo.gl/maps/KGUhrVHn4GdfPjc49",
+  "rules": 10,
+  "site": "Gorilla Stadium, Trent",
+  "stadium": "Gorilla Stadium",
+  "stadium_id": 497
+ },
  "Grady High School || Rankin v Klondike": {
   "address": "3500 FM 829, Lenorah, Texas 79749",
   "city": "Lenorah",
