@@ -14680,9 +14680,25 @@
       "stadium": "Gorilla Stadium",
       "map_link": "https://goo.gl/maps/KGUhrVHn4GdfPjc49",
       "city": "Trent",
-      "date": "2026-12-05",
-      "time": "3:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-5-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619"
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-5-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619",
+      "changes": [
+        {
+          "field": "date",
+          "old": "2026-12-05",
+          "new": "2026-12-04",
+          "at": "2026-12-01T16:27+00:00",
+          "status": "changed"
+        },
+        {
+          "field": "time",
+          "old": "3:00 PM",
+          "new": "7:00 PM",
+          "at": "2026-12-01T16:27+00:00",
+          "status": "changed"
+        }
+      ]
     },
     {
       "year": 2026,
