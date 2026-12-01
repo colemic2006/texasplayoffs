@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-01T16:27+00:00",
+    "updated": "2026-12-01T16:33+00:00",
     "games": 660,
     "played": 616,
     "assigned": 659,
@@ -14630,7 +14630,7 @@
       "map_link": "https://goo.gl/maps/vQFh5Fh25UfYP54w9",
       "city": "Ennis",
       "date": "2026-12-04",
-      "time": "7:00 PM",
+      "time": "5:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-union-hill-gilmer/12-4-2026/?c=3e88e2a1-7a14-4144-8ca4-16ad565906cb",
       "changes": [
         {
@@ -14638,6 +14638,13 @@
           "old": "5:00 PM",
           "new": "7:00 PM",
           "at": "2026-12-01T16:27+00:00",
+          "status": "changed"
+        },
+        {
+          "field": "time",
+          "old": "7:00 PM",
+          "new": "5:00 PM",
+          "at": "2026-12-01T16:33+00:00",
           "status": "changed"
         }
       ]
@@ -14682,7 +14689,7 @@
       "city": "Trent",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-5-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-4-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619",
       "changes": [
         {
           "field": "date",
