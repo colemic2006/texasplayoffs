@@ -18853,6 +18853,18 @@
   "stadium": "Eagle Stadium",
   "stadium_id": 450
  },
+ "Lion Memorial Stadium, Ennis || Gordon v Union Hill": {
+  "address": "1405 W Lake Bardwell Dr, Ennis, Texas 75119",
+  "city": "Ennis",
+  "how": "stadium (map link)",
+  "lat": 32.30097,
+  "lng": -96.63282,
+  "map_link": "https://goo.gl/maps/vQFh5Fh25UfYP54w9",
+  "rules": 10,
+  "site": "Lion Memorial Stadium, Ennis",
+  "stadium": "Lion Memorial Stadium",
+  "stadium_id": 115
+ },
  "Lion Memorial Stadium, Ennis || Maypearl v Howe": {
   "address": "1405 W Lake Bardwell Dr, Ennis, Texas 75119",
   "city": "Ennis",
