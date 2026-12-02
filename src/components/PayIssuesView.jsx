@@ -449,7 +449,15 @@ export default function PayIssuesView() {
             <div style={{ display:'flex', justifyContent:'space-between', alignItems:'flex-end', gap:8, borderBottom:'2px solid var(--ink)', padding:'4px 0', fontWeight:700 }}>
               <span>Gross gate receipts</span><span style={{ fontFamily:'var(--mono)', whiteSpace:'nowrap' }}>$ ______</span>
             </div>
+            <div style={{ display:'flex', justifyContent:'space-between', alignItems:'flex-end', gap:8, borderBottom:'1px dashed var(--border)', padding:'4px 0' }}>
+              <span>Passes accepted at the gate <span style={{ color:'var(--mid)', fontSize:12 }}>(admitted without paying)</span></span>
+              <span style={{ fontFamily:'var(--mono)', color:'var(--mid)', whiteSpace:'nowrap' }}>______ people</span>
+            </div>
           </div>
+          <p style={{ margin:'0 0 10px' }}>
+            The last line is a head count, not dollars: how many people the facility let in on a pass (staff, district, student, senior or other passes) without buying a ticket.
+            It isn't added to the gross gate, but it shows how much of the crowd in the stands never shows up in the receipts.
+          </p>
           <p style={{ margin:0 }}>
             The school then <strong>returns or mails a copy of the pay sheet to each official</strong> as documentation that the pay was computed correctly.
             It doesn't stop a school from leaving a line blank, but a blank "season ticket" or "third-party" line on a game with full stands is easy to spot and question,
