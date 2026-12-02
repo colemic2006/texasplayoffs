@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-02T16:12+00:00",
+    "updated": "2026-12-02T16:53+00:00",
     "games": 660,
     "played": 616,
     "assigned": 660,
@@ -14609,6 +14609,12 @@
       "team2": "Menard",
       "score2": null,
       "winner": null,
+      "site": "Mustang Bowl, Sweetwater",
+      "lat": 32.48228,
+      "lng": -100.40572,
+      "stadium": "Mustang Bowl",
+      "map_link": "https://goo.gl/maps/ZoK3S1snEe41y7LW8",
+      "city": "Sweetwater",
       "date": "2026-12-05",
       "time": "6:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/jayton-vs-menard/12-5-2026/?c=8d1e6a23-8955-47a6-810d-35c0f63d321c"
