@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-02T16:53+00:00",
+    "updated": "2026-12-03T20:24+00:00",
     "games": 660,
     "played": 616,
     "assigned": 660,
@@ -15467,8 +15467,17 @@
       "map_link": "https://goo.gl/maps/46cUGoZ2vBwbN8Yj8",
       "city": "McKinney",
       "date": "2026-12-05",
-      "time": "2:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271"
+      "time": "12:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271",
+      "changes": [
+        {
+          "field": "time",
+          "old": "2:00 PM",
+          "new": "12:00 PM",
+          "at": "2026-12-03T20:24+00:00",
+          "status": "changed"
+        }
+      ]
     },
     {
       "year": 2026,
