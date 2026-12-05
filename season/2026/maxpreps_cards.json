@@ -112,7 +112,7 @@
   "filled_date": "2026-12-05",
   "filled_time": "6:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/jayton-vs-menard/12-5-2026/?c=8d1e6a23-8955-47a6-810d-35c0f63d321c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": "6:00 PM"
  },
@@ -191,7 +191,7 @@
   "filled_date": "2026-12-04",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-union-hill-gilmer/12-4-2026/?c=3e88e2a1-7a14-4144-8ca4-16ad565906cb",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "their away playoff game @ Union Hill (Gilmer, TX)",
   "time": ""
  },
@@ -475,7 +475,7 @@
   "filled_site": "Wildcat Stadium Godley, TX",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/mount-calm-vs-strawn/12-4-2026/?c=544c1488-a094-4299-a634-29fb1b5edab1",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Wildcat Stadium Godley, TX",
   "time": ""
  },
@@ -561,7 +561,7 @@
   "filled_date": "2026-12-04",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-richland-springs/12-4-2026/?c=cf236aaf-fa82-446a-b88c-580b707f5619",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "their away playoff game @ Motley County (Matador, TX)",
   "time": ""
  },
@@ -639,7 +639,7 @@
   "filled_site": "UFCU Stadium, San Marcos",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/shiner-vs-thorndale/12-3-2026/?c=9fc207d3-5de9-433a-af71-795cc701f121",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -725,7 +725,7 @@
   "filled_site": "Briles Stadium, Stephenville",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/mason-vs-muenster/12-4-2026/?c=f2894975-aee1-4146-b97d-16f89666358a",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -788,7 +788,7 @@
   "filled_site": "Dragon Stadium, Nacogdoches",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/carlisle-price-vs-san-augustine/12-4-2026/?c=43bef919-5ff5-4920-8137-15dc50dd4050",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Nacogdoches High School",
   "time": ""
  },
@@ -1212,7 +1212,7 @@
   "filled_site": "Bivins Stadium, Amarillo",
   "filled_time": "6:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/panhandle-vs-spearman/12-4-2026/?c=4dab2fd9-a6e7-4fcd-ad8b-d9f794a96584",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Dick Bivins Stadium Amarillo, TX",
   "time": ""
  },
@@ -1523,17 +1523,17 @@
   "time": ""
  },
  "2A D2|mp:84a25c1f-7832-47e0-99dd-6de6302ba5b0|mp:afd064a9-6d08-4a22-95e4-0fea461300f6": {
-  "date": "2026-12-04",
+  "date": "",
   "dctf_date": "2026-12-04",
   "dctf_site": "Ram Stadium, Mineral Wells",
   "dctf_time": "7:00 PM",
-  "description": "The Santo (TX) varsity football team is at their away playoff game @ Windthorst (TX).",
+  "description": "The Santo (TX) varsity football team lost Friday's away playoff game against Windthorst (TX) by a score of 56-27.",
   "filled_date": "2026-12-04",
   "filled_site": "Ram Stadium, Mineral Wells",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/santo-vs-windthorst/12-4-2026/?c=9e5fdf4e-a1c5-408f-bc8a-dfac00f59d67",
-  "read": "2026-12-05T03:32:47+00:00",
-  "site": "their away playoff game @ Windthorst (TX)",
+  "read": "2026-12-05T03:47:52+00:00",
+  "site": "",
   "time": ""
  },
  "2A D2|mp:87fe7765-3123-4730-81d7-1d0100fec008|mp:899e1a48-021d-4a1d-8a85-33c8c717a96f": {
@@ -1642,7 +1642,7 @@
   "filled_site": "Memorial Stadium, Victoria",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-la-villa/12-4-2026/?c=29fa5612-f212-42aa-af07-56e4e4ba8447",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -1709,7 +1709,7 @@
   "filled_site": "Hudspeth Complex, Sherman",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/collinsville-vs-lindsay/12-3-2026/?c=e5d25d12-0c38-401f-ba97-d7dcb4f40e0e",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Tommy Hudspeth Athletic Complex- Sherman ISD",
   "time": ""
  },
@@ -1741,7 +1741,7 @@
   "date": "2026-12-10",
   "description": "The Bremond (TX) varsity football team has a neutral playoff game vs. Collinsville (TX) , but the date has not been set.",
   "game_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-collinsville/12-10-2026/?c=449a241d-7691-4bba-a16c-7429067a07b0",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -1821,7 +1821,7 @@
   "filled_site": "Lobo Stadium, Levelland",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-wink/12-3-2026/?c=f409e093-e527-45bd-9fad-cb6c9a29b13d",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Levelland HS, Lobo Stadium",
   "time": ""
  },
@@ -1858,6 +1858,14 @@
   "game_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-plains/11-12-2026/?c=35684044-1f07-4b96-9713-15789b1d52b8",
   "read": "2026-11-15T23:42:35+00:00",
   "site": "Game Details At Bovina",
+  "time": ""
+ },
+ "2A D2|mp:f4408aa0-0eb1-41f4-82a8-548a513b73f2|mp:84a25c1f-7832-47e0-99dd-6de6302ba5b0": {
+  "date": "2026-12-10",
+  "description": "The Windthorst (TX) varsity football team has a neutral playoff game vs. Gruver (TX) , but the date has not been set.",
+  "game_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-windthorst/12-10-2026/?c=ba649a4d-0922-445b-b25d-f2f9ffd8b2ee",
+  "read": "2026-12-05T03:47:52+00:00",
+  "site": "",
   "time": ""
  },
  "2A D2|mp:f74ad552-9cb5-47ca-a03f-126f70e30347|mp:43c8d17a-bc99-4092-bf7c-5468441aab0c": {
@@ -2001,7 +2009,7 @@
   "filled_site": "Memorial Stadium, Bastrop",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/hallettsville-vs-yoakum/12-4-2026/?c=727debf7-52e0-488d-9548-68e7b1f43bd4",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -2069,7 +2077,7 @@
   "filled_site": "Memorial Stadium, Mesquite",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/atlanta-vs-gunter/12-4-2026/?c=bd7026e4-efb2-4711-b963-e4bef19cacf8",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "their away playoff game @ Gunter (TX)",
   "time": ""
  },
@@ -2295,6 +2303,14 @@
   "site": "Game Details Merrill Green Stadium (Bryan, TX)",
   "time": ""
  },
+ "3A D1|mp:8c78f1c3-cab0-4da6-9ab9-8976ea2b2ec9|mp:39bf1b9a-d274-4645-9d0c-f0d9bb8237af": {
+  "date": "2026-12-10",
+  "description": "The Columbus (TX) varsity football team has a neutral playoff game vs. Yoakum (TX) , but the date has not been set.",
+  "game_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-yoakum/12-10-2026/?c=33e62594-9f79-410a-9c48-ab6f2a28cb35",
+  "read": "2026-12-05T03:47:52+00:00",
+  "site": "",
+  "time": ""
+ },
  "3A D1|mp:8c78f1c3-cab0-4da6-9ab9-8976ea2b2ec9|mp:85e9f244-0f3e-4d68-b5b3-f4bc9e251a3e": {
   "date": "",
   "description": "The Franklin (TX) varsity football team lost Friday's neutral playoff game against Columbus (TX) by a score of 42-21.",
@@ -2418,16 +2434,16 @@
   "time": ""
  },
  "3A D1|mp:b7fc40a8-590a-459e-b684-708119d30111|mp:8c78f1c3-cab0-4da6-9ab9-8976ea2b2ec9": {
-  "date": "2026-12-04",
+  "date": "",
   "dctf_date": "2026-12-04",
   "dctf_site": "Tigerland Stadium, College Station",
   "dctf_time": "7:00 PM",
-  "description": "The Lorena (TX) varsity football team is at their neutral playoff game vs. Columbus (TX).",
+  "description": "The Lorena (TX) varsity football team lost Friday's neutral playoff game against Columbus (TX) by a score of 49-21.",
   "filled_date": "2026-12-04",
   "filled_site": "A&M Consolidated",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-lorena/12-4-2026/?c=187aedf6-d73c-4c0d-b223-80f980d7978c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details A&M Consolidated",
   "time": ""
  },
@@ -2488,7 +2504,7 @@
   "filled_site": "Shotwell Stadium, Abilene, TX",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/peaster-vs-wall/12-4-2026/?c=66cb9d9e-8542-404b-a141-cfaac7466603",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Shotwell Stadium, Abilene, TX",
   "time": ""
  },
@@ -2722,7 +2738,7 @@
   "filled_site": "Lion Stadium, Vernon",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/canadian-vs-jacksboro/12-4-2026/?c=7d94f29f-4e9e-4797-845a-202ae83fe2ae",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Lion Stadium, Vernon, Texas",
   "time": ""
  },
@@ -2786,7 +2802,7 @@
   "filled_site": "Royse City ISD Stadium, Royse City",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bells-vs-maypearl/12-4-2026/?c=12d70379-a818-4991-a9d2-417236e3cf3d",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "their away playoff game @ Maypearl (TX)",
   "time": ""
  },
@@ -2907,7 +2923,7 @@
   "filled_site": "Gobbler Stadium, Cuero",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/east-bernard-vs-poth/12-4-2026/?c=433e4062-a4f1-49f7-9b4f-43ecddbfc54f",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -2946,7 +2962,7 @@
   "filled_site": "Turpin Stadium, Natchitoches",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/jefferson-vs-newton/12-4-2026/?c=3df8d89b-3252-4d42-bc5c-a25008e3ae5c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "their away playoff game @ Jefferson (TX)",
   "time": ""
  },
@@ -3231,7 +3247,7 @@
   "filled_site": "Texas State",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/calallen-corpus-christi-vs-davenport-san-antonio/12-5-2026/?c=4210ddc2-444c-4d58-be84-f8f9b0304abd",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Texas State",
   "time": "2:00 PM"
  },
@@ -3614,7 +3630,7 @@
   "filled_site": "Pioneer Stadium, Saginaw",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/decatur-vs-springtown/12-4-2026/?c=76169d75-d38a-45dd-97c7-38ede8c3ea16",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -3697,7 +3713,7 @@
   "filled_site": "Reeves Stadium, Round Rock",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/stafford-vs-stephenville/12-4-2026/?c=8d2a545f-3e4f-48e5-a282-ed1888241d6b",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -3811,7 +3827,7 @@
   "filled_site": "TMF Rose Stadium, Tyler",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/lindale-vs-pine-tree-longview/12-4-2026/?c=36293365-ee34-43d0-be30-c4d23913c85c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -4049,7 +4065,7 @@
   "filled_site": "Memorial Stadium, Hutto",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-wimberley/12-4-2026/?c=4fb0f506-b552-4274-9227-0ed8c59c27f1",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Hutto Memorial Stadium",
   "time": ""
  },
@@ -4195,13 +4211,13 @@
   "time": ""
  },
  "4A D2|mp:80980c3e-d023-4fac-86ea-97e17c46b2fe|mp:a25356b9-3545-4ece-8ff2-2d460ef5d78a": {
-  "date": "2026-12-04",
-  "description": "The Madisonville (TX) varsity football team is at their neutral playoff game vs. West Orange-Stark (Orange, TX).",
+  "date": "",
+  "description": "The Madisonville (TX) varsity football team lost Friday's neutral playoff game against West Orange-Stark (Orange, TX) by a score of 63-0.",
   "filled_date": "2026-12-04",
   "filled_site": "Regionals Finals @ Planet Ford Stadium Spring, TX",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/madisonville-vs-west-orange-stark/12-4-2026/?c=ebe8fa59-fc54-4042-9f36-11ef87aad768",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Regionals Finals @ Planet Ford Stadium Spring, TX",
   "time": ""
  },
@@ -4376,7 +4392,7 @@
   "filled_site": "Anthony Field, Abilene",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brock-vs-graham/12-4-2026/?c=361852bc-8ff9-426a-a243-d7a63c9aff54",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -4411,7 +4427,7 @@
   "filled_site": "Tomato Bowl, Jacksonville",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/carthage-vs-gilmer/12-4-2026/?c=f8f8fb3e-d7c4-4575-9ea4-948b92e41f5a",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Tomato Bowl",
   "time": ""
  },
@@ -4662,7 +4678,7 @@
   "filled_site": "Mustang-Panther Stadium, Grapevine",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/desoto-vs-lone-star-frisco/12-4-2026/?c=1302b2c0-fd97-49f0-96cf-a3cf86a64563",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -4681,14 +4697,14 @@
   "time": ""
  },
  "5A D1|mp:523ae181-652f-452d-8c58-2c4f94e33280|mp:387fc107-ce9c-4850-bd2a-1ecf7b1968db": {
-  "date": "2026-12-04",
+  "date": "",
   "dctf_site": "Cy-Fair FCU Stadium, Cypress",
-  "description": "The La Porte (TX) varsity football team is at their neutral playoff game vs. Weiss (Pflugerville, TX).",
+  "description": "The La Porte (TX) varsity football team won Friday's neutral playoff game against Weiss (Pflugerville, TX) by a score of 55-29.",
   "filled_date": "2026-12-04",
   "filled_site": "Berry Center - 8877 Barker Cypress Rd",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/la-porte-vs-weiss-pflugerville/12-4-2026/?c=0bc3b63a-3acf-4ffa-9f69-67b75b285e6c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Berry Center - 8877 Barker Cypress Rd",
   "time": ""
  },
@@ -4704,6 +4720,14 @@
   "game_url": "https://www.maxpreps.com/tx/football/game/angleton-vs-la-porte/11-27-2026/?c=3f82b268-07fd-44e5-b7a2-ab485a2da2b5",
   "read": "2026-11-30T22:46:48+00:00",
   "site": "Game Details Freedom Field Alvin ISD",
+  "time": ""
+ },
+ "5A D1|mp:523ae181-652f-452d-8c58-2c4f94e33280|mp:9c4be553-e2ef-49a5-a55f-483d725bc1f1": {
+  "date": "2026-12-10",
+  "description": "The Smithson Valley (Spring Branch, TX) varsity football team has a neutral playoff game vs. La Porte (TX) , but the date has not been set.",
+  "game_url": "https://www.maxpreps.com/tx/football/game/la-porte-vs-smithson-valley-spring-branch/12-10-2026/?c=121a0491-0a4c-478d-8395-a71da16190b7",
+  "read": "2026-12-05T03:47:52+00:00",
+  "site": "",
   "time": ""
  },
  "5A D1|mp:523ae181-652f-452d-8c58-2c4f94e33280|mp:abf217f7-9d7c-4fe3-989d-2ad16dfd3e23": {
@@ -4807,7 +4831,7 @@
   "filled_site": "Anthony Field, Abilene",
   "filled_time": "3:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/amarillo-vs-ryan-denton/12-5-2026/?c=1447efc1-b1f3-480d-bffe-3b313a18c9e2",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": "3:00 PM"
  },
@@ -4904,16 +4928,16 @@
   "time": ""
  },
  "5A D1|mp:9c4be553-e2ef-49a5-a55f-483d725bc1f1|mp:de591d37-77d1-426f-be5a-d921f0823117": {
-  "date": "2026-12-04",
+  "date": "",
   "dctf_date": "2026-12-04",
   "dctf_site": "Comalander Stadium, San Antonio",
   "dctf_time": "7:00 PM",
-  "description": "The Boerne-Champion (Boerne, TX) varsity football team is at their neutral playoff game vs. Smithson Valley (Spring Branch, TX).",
+  "description": "The Boerne-Champion (Boerne, TX) varsity football team lost Friday's neutral playoff game against Smithson Valley (Spring Branch, TX) by a score of 63-21.",
   "filled_date": "2026-12-04",
   "filled_site": "Comalander Stadium, San Antonio",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/boerne-champion-vs-smithson-valley-spring-branch/12-4-2026/?c=2de36cbc-1682-4bb8-8959-cc192f6a716e",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -5195,7 +5219,7 @@
   "filled_site": "Alamo Stadium, San Antonio",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/boerne-vs-gregory-portland/12-4-2026/?c=96c5f665-f7ea-44f5-9518-48b907c590fa",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Alamo Stadium",
   "time": ""
  },
@@ -5334,7 +5358,7 @@
   "filled_site": "Mustang Bowl, Sweetwater",
   "filled_time": "6:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-palo-duro-amarillo/12-4-2026/?c=afbe0934-6cfd-420d-9364-4c1df953fad0",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Mustang Bowl - Sweetwater, TX - Rd 4 Region Final",
   "time": ""
  },
@@ -5383,7 +5407,7 @@
   "filled_site": "Newsom Stadium, Mansfield",
   "filled_time": "7:30 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/mansfield-timberview-arlington-vs-south-oak-cliff-dallas/12-4-2026/?c=b80c9093-a745-4c4d-aff3-fca4b12f3ed0",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -5621,7 +5645,7 @@
   "filled_site": "Randall Reed - New Caney, TX",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-port-neches-groves/12-4-2026/?c=5e5f8dfc-dc85-434d-b139-9048810b98b0",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Randall Reed - New Caney, TX",
   "time": ""
  },
@@ -5976,7 +6000,7 @@
   "filled_site": "Location: Texas State",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brennan-san-antonio-vs-round-rock/12-4-2026/?c=890f7f74-679f-4072-8f75-254595225ca4",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Location: Texas State",
   "time": ""
  },
@@ -6113,7 +6137,7 @@
   "filled_site": "McKinney ISD Stadium, McKinney",
   "filled_time": "12:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Mckinney ISD stadium",
   "time": "12:00 PM"
  },
@@ -6186,13 +6210,13 @@
   "time": ""
  },
  "6A D1|mp:b6d83e40-9b87-4029-9075-25ddb5dd7a23|mp:eb9891a7-b1a1-4a32-b361-5e2912e8696d": {
-  "date": "2026-12-04",
-  "description": "The Bridgeland (Cypress, TX) varsity football team is at their away playoff game @ Katy (TX).",
+  "date": "",
+  "description": "The Bridgeland (Cypress, TX) varsity football team lost Friday's away playoff game against Katy (TX) by a score of 37-27.",
   "filled_date": "2026-12-04",
   "filled_site": "Legacy Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bridgeland-cypress-vs-katy/12-4-2026/?c=b9e063f6-b50b-44b3-8590-5a9fbf24a81b",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Legacy Stadium",
   "time": ""
  },
@@ -6381,7 +6405,7 @@
   "filled_site": "Newsom Stadium, Mansfield",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/duncanville-panthers-and-pantherettes-vs-waxahachie/12-5-2026/?c=1e47677a-9d90-4119-a965-866791b6046c",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": "2:00 PM"
  },
@@ -6460,7 +6484,7 @@
   "filled_site": "Burger Stadium, Austin",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/dripping-springs-vs-westlake-austin/12-4-2026/?c=4109e9f8-0dd6-46f9-af42-fafbb1d9b937",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "",
   "time": ""
  },
@@ -6804,7 +6828,7 @@
   "filled_site": "Children\u2019s Health Stadium, Prosper",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-southlake-carroll/12-4-2026/?c=f6a70f50-cd61-4e9f-b6c3-d0c485c6d588",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Prosper ISD Children's Health Stadium",
   "time": ""
  },
@@ -6922,7 +6946,7 @@
   "filled_site": "Pflugerville ISD - The PField",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/12-5-2026/?c=241e5f37-199d-4f46-9b73-072577eaaa1f",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Pflugerville ISD - The PField",
   "time": "2:00 PM"
  },
@@ -6958,7 +6982,7 @@
   "filled_site": "Regional Final - Pridgeon Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/atascocita-humble-vs-king-houston/12-4-2026/?c=5429e011-b46d-40ac-beb0-763d9f289dc3",
-  "read": "2026-12-05T03:32:47+00:00",
+  "read": "2026-12-05T03:47:52+00:00",
   "site": "Game Details Regional Final - Pridgeon Stadium",
   "time": ""
  },
