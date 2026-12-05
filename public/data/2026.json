@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T04:18+00:00",
-    "games": 669,
+    "updated": "2026-12-05T04:34+00:00",
+    "games": 671,
     "played": 645,
     "assigned": 660,
     "weeks": {
@@ -24,7 +24,7 @@
         "assigned": 44
       },
       "5": {
-        "games": 9,
+        "games": 11,
         "assigned": 0
       },
       "6": {
@@ -15579,6 +15579,19 @@
     },
     {
       "year": 2026,
+      "classification": "2A D1",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "San Augustine",
+      "score1": null,
+      "team2": "Shiner",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/san-augustine-vs-shiner/12-10-2026/?c=af4f3127-8f31-4cc5-8ac6-4fabac1e1c90"
+    },
+    {
+      "year": 2026,
       "classification": "2A D2",
       "week": 5,
       "round": "Semifinals",
@@ -15641,6 +15654,19 @@
       "score2": null,
       "winner": null,
       "mp_url": "https://www.maxpreps.com/tx/football/game/lindale-vs-springtown/12-10-2026/?c=498db8f4-56d8-444e-bc0d-aeadf4c8f96f"
+    },
+    {
+      "year": 2026,
+      "classification": "4A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "West Orange-Stark",
+      "score1": null,
+      "team2": "Robinson",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-west-orange-stark/12-10-2026/?c=47bd3196-6edc-4d4e-9702-c03a4f04430e"
     },
     {
       "year": 2026,
