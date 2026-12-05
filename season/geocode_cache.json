@@ -4573,6 +4573,16 @@
   "stadium": "Birdville Fine Arts and Athletics Complex",
   "stadium_id": null
  },
+ "Birdville ISD FAAC, North Richland Hill || Argyle v Mansfield Timberview": {
+  "address": "",
+  "how": "district:FAAC, North Richland Hill, Birdville",
+  "map_link": "",
+  "missed": "2026-12-05",
+  "rules": 10,
+  "site": "Birdville ISD FAAC, North Richland Hill",
+  "stadium": null,
+  "stadium_id": null
+ },
  "Birdville stadium || Millsap v Callisburg": {
   "address": "6108 Broadway Ave, Fort Worth, Texas 76117",
   "city": "Fort Worth",
@@ -30027,6 +30037,18 @@
   "stadium_id": null
  },
  "Shotwell Stadium, Abilene || Stephenville v San Angelo Lake View": {
+  "address": "",
+  "city": "Abilene",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.43373,
+  "lng": -99.6982,
+  "map_link": "",
+  "rules": 10,
+  "site": "Shotwell Stadium, Abilene",
+  "stadium": "Shotwell Stadium",
+  "stadium_id": null
+ },
+ "Shotwell Stadium, Abilene || Wall v Gunter": {
   "address": "",
   "city": "Abilene",
   "how": "coordinates confirmed by hand",
