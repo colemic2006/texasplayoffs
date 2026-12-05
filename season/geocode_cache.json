@@ -24769,6 +24769,19 @@
   "stadium": "Patriot Field",
   "stadium_id": 2420
  },
+ "Patriot Stadium, Lubbock || Gruver v Windthorst": {
+  "address": "3222 103rd St, Lubbock, Texas 79423",
+  "city": "Lubbock",
+  "how": "stadium",
+  "lat": 33.50068,
+  "link_tried": true,
+  "lng": -101.88411,
+  "map_link": "https://g.page/all-saints-lubbock?share",
+  "rules": 10,
+  "site": "Patriot Stadium, Lubbock",
+  "stadium": "Patriot Field",
+  "stadium_id": 2420
+ },
  "Patriot Stadium, Pattonville || Collinsville v Clarksville": {
   "address": "466 FM 196, Pattonville, Texas 75468",
   "city": "Pattonville",
