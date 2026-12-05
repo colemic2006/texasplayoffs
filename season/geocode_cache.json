@@ -7075,6 +7075,18 @@
   "stadium": "Chesley Stadium",
   "stadium_id": 486
  },
+ "City Bank Stadium, Forney || Brock v Carthage": {
+  "address": "9067 FM 741, Forney, Texas 75126",
+  "city": "Forney",
+  "how": "stadium (map link)",
+  "lat": 32.72391,
+  "lng": -96.45884,
+  "map_link": "https://goo.gl/maps/F7gGtPMCR2jCZJpy8",
+  "rules": 10,
+  "site": "City Bank Stadium, Forney",
+  "stadium": "Forney City Bank Stadium",
+  "stadium_id": 666
+ },
  "City Bank Stadium, Forney || Carthage v Van Alstyne": {
   "address": "9067 FM 741, Forney, Texas 75126",
   "city": "Forney",

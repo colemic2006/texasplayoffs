@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T16:05+00:00",
-    "games": 672,
+    "updated": "2026-12-05T16:20+00:00",
+    "games": 673,
     "played": 647,
     "assigned": 660,
     "weeks": {
@@ -24,7 +24,7 @@
         "assigned": 44
       },
       "5": {
-        "games": 12,
+        "games": 13,
         "assigned": 0
       },
       "6": {
@@ -15658,6 +15658,27 @@
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-west-orange-stark/12-10-2026/?c=47bd3196-6edc-4d4e-9702-c03a4f04430e"
+    },
+    {
+      "year": 2026,
+      "classification": "4A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Brock",
+      "score1": null,
+      "team2": "Carthage",
+      "score2": null,
+      "winner": null,
+      "site": "City Bank Stadium, Forney",
+      "lat": 32.72391,
+      "lng": -96.45884,
+      "stadium": "Forney City Bank Stadium",
+      "map_link": "https://goo.gl/maps/F7gGtPMCR2jCZJpy8",
+      "city": "Forney",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/brock-vs-carthage/12-10-2026/?c=a6b9e693-3155-4143-8e5c-ab5d67254d9e"
     },
     {
       "year": 2026,
