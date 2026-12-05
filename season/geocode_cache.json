@@ -21236,6 +21236,18 @@
   "stadium": "McLane Stadium",
   "stadium_id": 1679
  },
+ "McLane Stadium - Baylor University || Almeta Crawford v Boerne": {
+  "address": "927 South Lake Brazos Parkway, Waco, Texas 76711",
+  "city": "Waco",
+  "how": "stadium (map link)",
+  "lat": 31.5582,
+  "lng": -97.11567,
+  "map_link": "https://goo.gl/maps/ziuYq5T6imVAsQJR9",
+  "rules": 10,
+  "site": "McLane Stadium - Baylor University",
+  "stadium": "McLane Stadium",
+  "stadium_id": 1679
+ },
  "McLane Stadium || DeSoto v Willis": {
   "address": "927 South Lake Brazos Parkway, Waco, Texas 76711",
   "city": "Waco",

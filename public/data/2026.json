@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T18:50+00:00",
+    "updated": "2026-12-05T19:35+00:00",
     "games": 674,
     "played": 648,
     "assigned": 660,
@@ -15738,7 +15738,15 @@
       "team2": "Boerne",
       "score2": null,
       "winner": null,
-      "mp_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-boerne/12-10-2026/?c=fe851447-fa6e-4660-adb9-d7885fe92876"
+      "site": "McLane Stadium - Baylor University",
+      "lat": 31.5582,
+      "lng": -97.11567,
+      "stadium": "McLane Stadium",
+      "map_link": "https://goo.gl/maps/ziuYq5T6imVAsQJR9",
+      "city": "Waco",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-boerne/12-11-2026/?c=fe851447-fa6e-4660-adb9-d7885fe92876"
     },
     {
       "year": 2026,
