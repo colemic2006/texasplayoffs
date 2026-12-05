@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T17:35+00:00",
-    "games": 673,
+    "updated": "2026-12-05T18:05+00:00",
+    "games": 674,
     "played": 648,
     "assigned": 660,
     "weeks": {
@@ -24,7 +24,7 @@
         "assigned": 44
       },
       "5": {
-        "games": 13,
+        "games": 14,
         "assigned": 0
       },
       "6": {
@@ -15622,6 +15622,27 @@
       "city": "Abilene",
       "date": "2026-12-10",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gunter-vs-wall/12-10-2026/?c=e3934278-578a-4d0b-94a5-3cd494d1ca39"
+    },
+    {
+      "year": 2026,
+      "classification": "3A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Jefferson",
+      "score1": null,
+      "team2": "East Bernard",
+      "score2": null,
+      "winner": null,
+      "site": "Waco ISD Stadium, Waco",
+      "lat": 31.50814,
+      "lng": -97.15987,
+      "stadium": "Waco ISD Stadium",
+      "map_link": "https://goo.gl/maps/4f5PQphsG288xBLC7",
+      "city": "Waco",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/east-bernard-vs-jefferson/12-10-2026/?c=4a277c6a-602f-445b-8b80-6d9952f19985"
     },
     {
       "year": 2026,
