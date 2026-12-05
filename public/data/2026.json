@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T03:18+00:00",
-    "games": 660,
-    "played": 622,
+    "updated": "2026-12-05T03:33+00:00",
+    "games": 661,
+    "played": 624,
     "assigned": 660,
     "weeks": {
       "1": {
@@ -24,7 +24,7 @@
         "assigned": 44
       },
       "5": {
-        "games": 0,
+        "games": 1,
         "assigned": 0
       },
       "6": {
@@ -15041,10 +15041,10 @@
       "round": "Quarterfinals",
       "chapter": "TYL",
       "team1": "East Bernard",
-      "score1": null,
+      "score1": 7,
       "team2": "Poth",
-      "score2": null,
-      "winner": null,
+      "score2": 3,
+      "winner": "East Bernard",
       "site": "Gobbler Stadium, Cuero",
       "lat": 29.08986,
       "lng": -97.27964,
@@ -15103,10 +15103,10 @@
       "round": "Quarterfinals",
       "chapter": "TYL",
       "team1": "Longview Pine Tree",
-      "score1": null,
+      "score1": 7,
       "team2": "Lindale",
-      "score2": null,
-      "winner": null,
+      "score2": 35,
+      "winner": "Lindale",
       "site": "TMF Rose Stadium, Tyler",
       "lat": 32.34206,
       "lng": -95.3239,
@@ -15576,6 +15576,19 @@
       "date": "2026-12-05",
       "time": "2:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/12-5-2026/?c=241e5f37-199d-4f46-9b73-072577eaaa1f"
+    },
+    {
+      "year": 2026,
+      "classification": "2A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Collinsville",
+      "score1": null,
+      "team2": "Bremond",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-collinsville/12-10-2026/?c=449a241d-7691-4bba-a16c-7429067a07b0"
     }
   ]
 }
