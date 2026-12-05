@@ -9161,6 +9161,18 @@
   "stadium": "Cy Fair FCU Stadium",
   "stadium_id": 1050
  },
+ "Cy-Fair FCU Stadium, Cypress || West Orange-Stark v Robinson": {
+  "address": "8877 Barker-Cypress Rd., Cypress, Texas 77433",
+  "city": "Cypress",
+  "how": "stadium (map link)",
+  "lat": 29.90587,
+  "lng": -95.68868,
+  "map_link": "https://goo.gl/maps/wcVPi2Ck2BR2",
+  "rules": 10,
+  "site": "Cy-Fair FCU Stadium, Cypress",
+  "stadium": "Cy Fair FCU Stadium",
+  "stadium_id": 1050
+ },
  "Cy-Fair || Angleton v College Station": {
   "address": "8877 Barker-Cypress Rd., Cypress, Texas 77433",
   "city": "Cypress",

@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T06:15+00:00",
+    "updated": "2026-12-05T06:44+00:00",
     "games": 671,
     "played": 645,
     "assigned": 660,
@@ -15641,6 +15641,14 @@
       "team2": "Robinson",
       "score2": null,
       "winner": null,
+      "site": "Cy-Fair FCU Stadium, Cypress",
+      "lat": 29.90587,
+      "lng": -95.68868,
+      "stadium": "Cy Fair FCU Stadium",
+      "map_link": "https://goo.gl/maps/wcVPi2Ck2BR2",
+      "city": "Cypress",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-west-orange-stark/12-10-2026/?c=47bd3196-6edc-4d4e-9702-c03a4f04430e"
     },
     {
