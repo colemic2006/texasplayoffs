@@ -31992,6 +31992,18 @@
   "stadium": "The Pfield",
   "stadium_id": null
  },
+ "The Pfield, Pflugerville || Columbus v Yoakum": {
+  "address": "",
+  "city": "Pflugerville",
+  "how": "coordinates confirmed by hand",
+  "lat": 30.44853,
+  "lng": -97.63443,
+  "map_link": "",
+  "rules": 10,
+  "site": "The Pfield, Pflugerville",
+  "stadium": "The Pfield",
+  "stadium_id": null
+ },
  "The Pfield, Pflugerville || DeSoto v Tomball High": {
   "address": "",
   "city": "Pflugerville",

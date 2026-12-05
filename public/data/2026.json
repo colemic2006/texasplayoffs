@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T19:35+00:00",
+    "updated": "2026-12-05T20:05+00:00",
     "games": 674,
     "played": 648,
     "assigned": 660,
@@ -15602,6 +15602,13 @@
       "team2": "Yoakum",
       "score2": null,
       "winner": null,
+      "site": "The Pfield, Pflugerville",
+      "lat": 30.44853,
+      "lng": -97.63443,
+      "stadium": "The Pfield",
+      "city": "Pflugerville",
+      "date": "2026-12-10",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-yoakum/12-10-2026/?c=33e62594-9f79-410a-9c48-ab6f2a28cb35"
     },
     {
@@ -15621,6 +15628,7 @@
       "stadium": "Shotwell Stadium",
       "city": "Abilene",
       "date": "2026-12-10",
+      "time": "6:30 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gunter-vs-wall/12-10-2026/?c=e3934278-578a-4d0b-94a5-3cd494d1ca39"
     },
     {
