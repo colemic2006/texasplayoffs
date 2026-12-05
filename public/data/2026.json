@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-04T18:17+00:00",
+    "updated": "2026-12-05T02:33+00:00",
     "games": 660,
-    "played": 619,
+    "played": 620,
     "assigned": 660,
     "weeks": {
       "1": {
@@ -15353,10 +15353,10 @@
       "round": "Quarterfinals",
       "chapter": "DAL",
       "team1": "South Oak Cliff",
-      "score1": null,
+      "score1": 14,
       "team2": "Mansfield Timberview",
-      "score2": null,
-      "winner": null,
+      "score2": 7,
+      "winner": "South Oak Cliff",
       "site": "Newsom Stadium, Mansfield",
       "lat": 32.57654,
       "lng": -97.07702,
