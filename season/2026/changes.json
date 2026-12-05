@@ -922,5 +922,16 @@
   "new": "Frisco Lone Star 57, DeSoto 43",
   "at": "2026-12-05T04:49+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "5A D2",
+  "week": 4,
+  "team1": "South Oak Cliff",
+  "team2": "Mansfield Timberview",
+  "field": "score",
+  "old": "South Oak Cliff 14, Mansfield Timberview 21",
+  "new": "South Oak Cliff 35, Mansfield Timberview 38",
+  "at": "2026-12-05T05:04+00:00",
+  "status": "changed"
  }
 ]
