@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T22:44+00:00",
-    "games": 674,
+    "updated": "2026-12-05T22:59+00:00",
+    "games": 677,
     "played": 653,
     "assigned": 660,
     "weeks": {
@@ -24,7 +24,7 @@
         "assigned": 44
       },
       "5": {
-        "games": 14,
+        "games": 17,
         "assigned": 0
       },
       "6": {
@@ -15645,6 +15645,26 @@
     },
     {
       "year": 2026,
+      "classification": "3A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Canadian",
+      "score1": null,
+      "team2": "Bells",
+      "score2": null,
+      "winner": null,
+      "site": "Memorial Stadium, Wichita Falls",
+      "lat": 33.85787,
+      "lng": -98.57787,
+      "stadium": "Memorial Stadium",
+      "city": "Wichita Falls",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/bells-vs-canadian/12-10-2026/?c=3cbec9fe-00f3-46a5-ac95-233cc5870a89"
+    },
+    {
+      "year": 2026,
       "classification": "4A D1",
       "week": 5,
       "round": "Semifinals",
@@ -15785,6 +15805,19 @@
     },
     {
       "year": 2026,
+      "classification": "6A D1",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Allen",
+      "score1": null,
+      "team2": "Duncanville",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-duncanville-panthers-and-pantherettes/12-10-2026/?c=3324d279-bb38-4066-80d1-3d3337651ba5"
+    },
+    {
+      "year": 2026,
       "classification": "6A D2",
       "week": 5,
       "round": "Semifinals",
@@ -15798,6 +15831,19 @@
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/king-houston-vs-westlake-austin/12-11-2026/?c=b510e77e-9d20-48c2-adc1-78cb28db8f4e"
+    },
+    {
+      "year": 2026,
+      "classification": "6A D2",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Denton Guyer",
+      "score1": null,
+      "team2": "North Crowley",
+      "score2": null,
+      "winner": null,
+      "mp_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-north-crowley-fort-worth/12-10-2026/?c=03b31fe9-1e37-47af-a2d7-5f229222dec6"
     }
   ]
 }

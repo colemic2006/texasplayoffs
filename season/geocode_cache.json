@@ -21749,6 +21749,18 @@
   "stadium": "Memorial Stadium",
   "stadium_id": null
  },
+ "Memorial Stadium, Wichita Falls || Canadian v Bells": {
+  "address": "",
+  "city": "Wichita Falls",
+  "how": "coordinates confirmed by hand",
+  "lat": 33.85787,
+  "lng": -98.57787,
+  "map_link": "",
+  "rules": 10,
+  "site": "Memorial Stadium, Wichita Falls",
+  "stadium": "Memorial Stadium",
+  "stadium_id": null
+ },
  "Memorial Stadium, Wichita Falls || Fort Worth Brewer v Amarillo Tascosa": {
   "address": "",
   "city": "Wichita Falls",
