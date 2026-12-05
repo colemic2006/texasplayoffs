@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T14:30+00:00",
+    "updated": "2026-12-05T15:34+00:00",
     "games": 672,
     "played": 646,
     "assigned": 660,
@@ -15581,6 +15581,8 @@
       "team2": "Windthorst",
       "score2": null,
       "winner": null,
+      "date": "2026-12-10",
+      "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-windthorst/12-10-2026/?c=ba649a4d-0922-445b-b25d-f2f9ffd8b2ee"
     },
     {
