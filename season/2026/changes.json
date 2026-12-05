@@ -900,5 +900,16 @@
   "new": "12:00 PM",
   "at": "2026-12-03T20:24+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "5A D2",
+  "week": 4,
+  "team1": "South Oak Cliff",
+  "team2": "Mansfield Timberview",
+  "field": "score",
+  "old": "South Oak Cliff 14, Mansfield Timberview 7",
+  "new": "South Oak Cliff 14, Mansfield Timberview 21",
+  "at": "2026-12-05T03:03+00:00",
+  "status": "changed"
  }
 ]
