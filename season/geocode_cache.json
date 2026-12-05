@@ -6773,6 +6773,18 @@
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
+ "Children\u2019s Health Stadium, Prosper || Springtown v Lindale": {
+  "address": "2000 Stadium Drive, Prosper, Texas 75078",
+  "city": "Prosper",
+  "how": "stadium (map link)",
+  "lat": 33.26068,
+  "lng": -96.8042,
+  "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
+  "rules": 10,
+  "site": "Children\u2019s Health Stadium, Prosper",
+  "stadium": "Children's Health Stadium",
+  "stadium_id": 2439
+ },
  "Childress Fair Park || Paradise v Bushland": {
   "address": "",
   "how": "no stadium, school or town matched",
@@ -18600,6 +18612,18 @@
   "stadium": "Legacy Stadium",
   "stadium_id": null
  },
+ "Legacy Stadium, Katy || La Porte v Comal Smithson Valley": {
+  "address": "",
+  "city": "Katy",
+  "how": "coordinates confirmed by hand",
+  "lat": 29.80121,
+  "lng": -95.80476,
+  "map_link": "",
+  "rules": 10,
+  "site": "Legacy Stadium, Katy",
+  "stadium": "Legacy Stadium",
+  "stadium_id": null
+ },
  "Legacy Stadium, Katy || La Vernia v Port Lavaca Calhoun": {
   "address": "",
   "city": "Katy",
@@ -21216,6 +21240,18 @@
   "stadium_id": null
  },
  "McLane Stadium, Waco || Humble Summer Creek v Leander Vandegrift": {
+  "address": "",
+  "city": "Waco",
+  "how": "coordinates confirmed by hand",
+  "lat": 31.5582,
+  "lng": -97.11567,
+  "map_link": "",
+  "rules": 10,
+  "site": "McLane Stadium, Waco",
+  "stadium": "McLane Stadium",
+  "stadium_id": null
+ },
+ "McLane Stadium, Waco || Katy High v San Antonio Brennan": {
   "address": "",
   "city": "Waco",
   "how": "coordinates confirmed by hand",
@@ -26204,6 +26240,18 @@
   "stadium_id": null
  },
  "Randall Reed Stadium, New Caney || Montgomery v Port Neches-Groves": {
+  "address": "",
+  "city": "New Caney",
+  "how": "coordinates confirmed by hand",
+  "lat": 30.13568,
+  "lng": -95.23305,
+  "map_link": "",
+  "rules": 10,
+  "site": "Randall Reed Stadium, New Caney",
+  "stadium": "Randall Reed Stadium",
+  "stadium_id": null
+ },
+ "Randall Reed Stadium, New Caney || San Augustine v Shiner": {
   "address": "",
   "city": "New Caney",
   "how": "coordinates confirmed by hand",
@@ -35124,6 +35172,18 @@
   "stadium_id": 188
  },
  "Wildcat Stadium, Godley || Brownwood v Robinson": {
+  "address": "9501 N Hwy 171, Godley, Texas 76044",
+  "city": "Godley",
+  "how": "stadium (map link)",
+  "lat": 32.45865,
+  "lng": -97.54789,
+  "map_link": "https://goo.gl/maps/jWCZM2rYxFT12qi56",
+  "rules": 10,
+  "site": "Wildcat Stadium, Godley",
+  "stadium": "The Wild",
+  "stadium_id": 188
+ },
+ "Wildcat Stadium, Godley || Collinsville v Bremond": {
   "address": "9501 N Hwy 171, Godley, Texas 76044",
   "city": "Godley",
   "how": "stadium (map link)",
