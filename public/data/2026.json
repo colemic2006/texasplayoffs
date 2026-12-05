@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-05T20:05+00:00",
+    "updated": "2026-12-05T21:21+00:00",
     "games": 674,
-    "played": 648,
+    "played": 649,
     "assigned": 660,
     "weeks": {
       "1": {
@@ -15401,10 +15401,10 @@
       "round": "Quarterfinals",
       "chapter": "TYL",
       "team1": "Lewisville",
-      "score1": null,
+      "score1": 35,
       "team2": "Allen",
-      "score2": null,
-      "winner": null,
+      "score2": 52,
+      "winner": "Allen",
       "site": "McKinney ISD Stadium, McKinney",
       "lat": 33.15742,
       "lng": -96.66153,
@@ -15413,16 +15413,7 @@
       "city": "McKinney",
       "date": "2026-12-05",
       "time": "12:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271",
-      "changes": [
-        {
-          "field": "time",
-          "old": "2:00 PM",
-          "new": "12:00 PM",
-          "at": "2026-12-03T20:24+00:00",
-          "status": "changed"
-        }
-      ]
+      "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-lewisville/12-5-2026/?c=1c029517-cea5-4c89-aded-d38bd65ea271"
     },
     {
       "year": 2026,
