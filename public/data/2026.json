@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T13:55+00:00",
+    "updated": "2026-12-06T15:50+00:00",
     "games": 679,
     "played": 656,
-    "assigned": 667,
+    "assigned": 668,
     "weeks": {
       "1": {
         "games": 352,
@@ -25,7 +25,7 @@
       },
       "5": {
         "games": 18,
-        "assigned": 7
+        "assigned": 8
       },
       "6": {
         "games": 1,
@@ -488,7 +488,7 @@
     {
       "code": "WAC",
       "name": "Waco",
-      "total": 23,
+      "total": 24,
       "weeks": {
         "1": {
           "total": 11,
@@ -523,6 +523,12 @@
           "classifications": {
             "2A D1": 1,
             "3A D1": 1
+          }
+        },
+        "5": {
+          "total": 1,
+          "classifications": {
+            "3A D2": 1
           }
         }
       }
@@ -15637,7 +15643,7 @@
       "classification": "3A D2",
       "week": 5,
       "round": "Semifinals",
-      "chapter": null,
+      "chapter": "WAC",
       "team1": "Jefferson",
       "score1": null,
       "team2": "East Bernard",
