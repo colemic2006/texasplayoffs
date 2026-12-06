@@ -42,11 +42,11 @@ export default function MembershipView({ allData, years, loadAllYears }) {
       <div style={{ fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--mid)', marginBottom:6 }}>TASO Football</div>
       <div className="card-title" style={{ fontFamily:"'Bebas Neue', sans-serif", fontSize:30, color:'var(--ink)', marginBottom:20, paddingBottom:12, borderBottom:'1px solid var(--border)', display:'flex', alignItems:'center', gap:12 }}>
         <div style={{ width:4, height:28, borderRadius:2, background:'var(--burnt)' }} />
-        Chapter Membership · {d.season}
+        Chapter Membership · {d.season} registration
       </div>
 
       <NotAllTime>
-        Membership is this season's TASO registration (with 2022 for comparison). Game counts on this page cover only the seasons where chapter assignments are on file: <strong>{SEASONS_ON_FILE.join(', ')}</strong>. Seasons in between (such as {GAPS}) aren't included, so per-member rates and shares reflect those seasons only.
+        Membership is the {d.season} TASO registration, the latest on file (with 2022 for comparison); it will be updated when newer numbers are available. Game counts on this page cover only the seasons where chapter assignments are on file: <strong>{SEASONS_ON_FILE.join(', ')}</strong>. Seasons in between (such as {GAPS}) aren't included, so per-member rates and shares reflect those seasons only.
       </NotAllTime>
 
       <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit,minmax(160px,1fr))', gap:12, marginBottom:24 }}>
@@ -98,7 +98,7 @@ export default function MembershipView({ allData, years, loadAllYears }) {
       <ShowMore c={more} total={rows.length} noun="chapters" />
       <div style={{ fontFamily:'var(--mono)', fontSize:10, color:'var(--mid)', marginTop:8 }}>{d.source}.</div>
       <CoverageDensity members={d.members} />
-      <SizeVsShare members={d.members} history={d.history} allData={allData} years={years} loadAllYears={loadAllYears} />
+      <SizeVsShare memSeason={d.season} members={d.members} history={d.history} allData={allData} years={years} loadAllYears={loadAllYears} />
       {d.history && <MembershipHistory d={d} th={th} td={td} />}
       {st && <MembershipStats st={st} th={th} td={td} />}
     </div>

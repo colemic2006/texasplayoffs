@@ -4,7 +4,7 @@ import { useCollapse, ShowMore } from '../ShowMore'
 import { useSort, SortTh } from '../sortable'
 
 // Does a chapter's share of playoff games follow its share of TASO members? By classification.
-// Members: the current season's membership (public/data/membership.json); games: 2022 on, the
+// Members: the latest membership on file (public/data/membership.json); games: 2022 on, the
 // seasons membership numbers cover.
 const NAMES = {
   ABI:'Abilene', AMA:'Amarillo', AUS:'Austin', BEA:'Southeast Texas', COM:'Commerce', CSC:'College Station', CTX:'Central Texas',
@@ -23,7 +23,7 @@ function pearson(xs, ys) {
   return sxx && syy ? sxy / Math.sqrt(sxx * syy) : 0
 }
 
-export default function SizeVsShare({ members: current, history = {}, allData = {}, years = [], loadAllYears }) {
+export default function SizeVsShare({ memSeason, members: current, history = {}, allData = {}, years = [], loadAllYears }) {
   const [cls, setCls] = useState('6A')
   const [span, setSpan] = useState('all')   // 'all' (every season from 2022) or one season
   const [hover, setHover] = useState(null)
@@ -32,7 +32,7 @@ export default function SizeVsShare({ members: current, history = {}, allData = 
   useEffect(() => { loadAllYears?.() }, [])
   const allSeasons = years.filter(y => y >= FROM && allData[y]?.games?.length).sort((a, b) => a - b)
   const seasons = span === 'all' ? allSeasons : allSeasons.filter(y => y === span)
-  // membership: that season's numbers where on file (2022), East Texas folded into Tyler; otherwise this season's
+  // membership: that season's numbers where on file (2022), East Texas folded into Tyler; otherwise the latest on file
   const members = useMemo(() => {
     const h = span !== 'all' && history[String(span)]
     if (!h) return current
@@ -40,7 +40,7 @@ export default function SizeVsShare({ members: current, history = {}, allData = 
     for (const [c, n] of Object.entries(h)) { const k = CODE[c] || c; out[k] = (out[k] || 0) + n }
     return out
   }, [current, history, span])
-  const memYear = span !== 'all' && history[String(span)] ? span : 'this season'
+  const memYear = span !== 'all' && history[String(span)] ? span : (memSeason || 'latest on file')
 
   const stats = useMemo(() => {
     if (!members || !seasons.length) return null
@@ -181,7 +181,7 @@ export default function SizeVsShare({ members: current, history = {}, allData = 
       </div>
       <ShowMore c={more} total={chapters.length} noun="chapters" />
       <div style={{ fontFamily:'var(--mono)', fontSize:10, color:'var(--mid)', marginTop:8, lineHeight:1.6, maxWidth:900 }}>
-        Members: {Object.values(members).reduce((a, b) => a + b, 0).toLocaleString()} registered football officials ({memYear === 'this season' ? 'this season' : memYear}{memYear !== 'this season' ? ', East Texas counted with Tyler' : ''}). Games: playoff games with a chapter on file, {seasons.join(', ')};
+        Members: {Object.values(members).reduce((a, b) => a + b, 0).toLocaleString()} registered football officials ({memYear}{memYear !== memSeason ? ', East Texas counted with Tyler' : ''}). Games: playoff games with a chapter on file, {seasons.join(', ')};
         East Texas games count as Tyler. Correlation compares each chapter's share of members with its share of that class's games across all chapters.
       </div>
     </div>

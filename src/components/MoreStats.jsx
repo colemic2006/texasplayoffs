@@ -319,7 +319,7 @@ export function LongTrips({ data }) {
 }
 
 // ---- estimated playoff pay per chapter member
-export function PayPerMember({ members = {}, allData = {}, years = [] }) {
+export function PayPerMember({ memSeason, members = {}, allData = {}, years = [] }) {
   const year = Math.max(...years.filter(y => allData[y]?.games?.length))
   const data = allData[year]
   const more = useCollapse()
@@ -365,7 +365,7 @@ export function PayPerMember({ members = {}, allData = {}, years = [] }) {
         </table>
       </div>
       <ShowMore c={more} total={rows.length} noun="chapters" />
-      <div style={note}>{year} season so far, with this season's membership. Pay is estimated from the 2026 pay sheet at the lowest gate band (real gates often pay more), with travel from the chapter's UIL center point;
+      <div style={note}>{year} season so far, with {memSeason ? `${memSeason} membership (the latest on file)` : 'the latest membership on file'}. Pay is estimated from the 2026 pay sheet at the lowest gate band (real gates often pay more), with travel from the chapter's UIL center point;
         games without a site yet are counted at the chapter's average. Spread evenly across members for comparison; in practice the same officials work most playoff games.</div>
     </Card>
   )
@@ -374,9 +374,10 @@ export function PayPerMember({ members = {}, allData = {}, years = [] }) {
 // the pay-per-member card for pages that don't already have the membership numbers
 export function PayPerMemberCard({ allData = {}, years = [] }) {
   const [members, setMembers] = useState(null)
+  const [memSeason, setMemSeason] = useState(null)
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/membership.json?v=${__BUILD_TIME__}`).then(r => r.ok ? r.json() : null)
-      .then(d => setMembers(d?.members || {})).catch(() => setMembers({}))
+      .then(d => { setMembers(d?.members || {}); setMemSeason(d?.season) }).catch(() => setMembers({}))
   }, [])
-  return members ? <PayPerMember members={members} allData={allData} years={years} /> : null
+  return members ? <PayPerMember memSeason={memSeason} members={members} allData={allData} years={years} /> : null
 }
