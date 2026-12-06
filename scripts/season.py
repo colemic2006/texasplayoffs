@@ -419,6 +419,25 @@ def fill_sites(year, ws, placed):
     return filled
 
 
+def fill_finals(year, ws):
+    """State championship site/date/kickoff from UIL's schedule page (season/<year>/state_finals.json),
+    written into blank cells of each week-6 game as soon as its matchup is in the workbook."""
+    p = ROOT / 'season' / str(year) / 'state_finals.json'
+    if not p.exists():
+        return 0
+    sched = json.loads(p.read_text())
+    filled = 0
+    for r in read_rows(ws):
+        if not (r['week'] and int(r['week']) == 6 and r['cls'] in sched['games']):
+            continue
+        date, time = sched['games'][r['cls']]
+        for k, v in (('site', sched['site']), ('date', date), ('time', time)):
+            if not r[k]:
+                ws[f'{COL[k]}{r["row"]}'] = v
+                filled += 1
+    return filled
+
+
 def review_path(year):
     return ROOT / 'season' / str(year) / 'team_names_review.json'
 
@@ -593,7 +612,7 @@ def prefill(year):
                 updated += 1
             elif before != (s1, s2):
                 conflicts.append(f'row {r["row"]} {cls} wk{g["week"]}: workbook {r["team1"]} {before[0]}-{before[1]} {r["team2"]}, UIL {s1}-{s2}')
-    sited = fill_sites(year, ws, placed)
+    sited = fill_sites(year, ws, placed) + fill_finals(year, ws)
     scores_path(year).write_text(json.dumps(FILLED_SCORES, indent=1, sort_keys=True) + '\n')
     if added or updated or renamed or answered or sited or review != old_review:
         write_review(wb, year, review)
