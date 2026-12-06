@@ -2,8 +2,8 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T13:40+00:00",
-    "games": 678,
+    "updated": "2026-12-06T13:55+00:00",
+    "games": 679,
     "played": 656,
     "assigned": 667,
     "weeks": {
@@ -28,7 +28,7 @@
         "assigned": 7
       },
       "6": {
-        "games": 0,
+        "games": 1,
         "assigned": 0
       }
     }
@@ -15883,6 +15883,20 @@
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-north-crowley-fort-worth/12-11-2026/?c=03b31fe9-1e37-47af-a2d7-5f229222dec6"
+    },
+    {
+      "year": 2026,
+      "classification": "1A D1",
+      "week": 6,
+      "round": "Championship",
+      "chapter": null,
+      "team1": "Jayton",
+      "score1": null,
+      "team2": "Gordon",
+      "score2": null,
+      "winner": null,
+      "date": "2026-12-16",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-jayton/12-16-2026/?c=d15f57d1-c7f2-404a-9c8f-1c9d340ed39f"
     }
   ]
 }
