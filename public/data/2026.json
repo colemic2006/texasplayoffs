@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T07:41+00:00",
+    "updated": "2026-12-06T13:40+00:00",
     "games": 678,
-    "played": 655,
+    "played": 656,
     "assigned": 667,
     "weeks": {
       "1": {
@@ -14636,10 +14636,10 @@
       "round": "Semifinals",
       "chapter": "SAN",
       "team1": "Gordon",
-      "score1": null,
+      "score1": 109,
       "team2": "Union Hill",
-      "score2": null,
-      "winner": null,
+      "score2": 88,
+      "winner": "Gordon",
       "site": "Lion Memorial Stadium, Ennis",
       "lat": 32.30097,
       "lng": -96.63282,
