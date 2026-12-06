@@ -11298,6 +11298,18 @@
   "stadium": "Fair Park Stadium",
   "stadium_id": null
  },
+ "Fair Park Stadium, Childress || Panhandle v Muenster": {
+  "address": "",
+  "city": "Childress",
+  "how": "coordinates confirmed by hand",
+  "lat": 34.51966,
+  "lng": -100.20677,
+  "map_link": "",
+  "rules": 10,
+  "site": "Fair Park Stadium, Childress",
+  "stadium": "Fair Park Stadium",
+  "stadium_id": null
+ },
  "Fair Park Stadium, Childress || Paradise v Bushland": {
   "address": "",
   "city": "Childress",
@@ -32149,6 +32161,18 @@
   "stadium_id": null
  },
  "The Pfield, Pflugerville || Sealy v La Vega": {
+  "address": "",
+  "city": "Pflugerville",
+  "how": "coordinates confirmed by hand",
+  "lat": 30.44853,
+  "lng": -97.63443,
+  "map_link": "",
+  "rules": 10,
+  "site": "The Pfield, Pflugerville",
+  "stadium": "The Pfield",
+  "stadium_id": null
+ },
+ "The Pfield, Pflugerville || Stephenville v San Antonio Davenport": {
   "address": "",
   "city": "Pflugerville",
   "how": "coordinates confirmed by hand",

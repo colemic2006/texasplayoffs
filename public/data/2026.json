@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T15:50+00:00",
-    "games": 679,
-    "played": 656,
+    "updated": "2026-12-06T16:09+00:00",
+    "games": 682,
+    "played": 660,
     "assigned": 668,
     "weeks": {
       "1": {
@@ -24,11 +24,11 @@
         "assigned": 44
       },
       "5": {
-        "games": 18,
+        "games": 20,
         "assigned": 8
       },
       "6": {
-        "games": 1,
+        "games": 2,
         "assigned": 0
       }
     }
@@ -14663,10 +14663,10 @@
       "round": "Semifinals",
       "chapter": "FTW",
       "team1": "Strawn",
-      "score1": null,
+      "score1": 70,
       "team2": "Mount Calm",
-      "score2": null,
-      "winner": null,
+      "score2": 61,
+      "winner": "Strawn",
       "site": "Wildcat Stadium Godley, TX",
       "lat": 32.45865,
       "lng": -97.54789,
@@ -14684,10 +14684,10 @@
       "round": "Semifinals",
       "chapter": "SPC",
       "team1": "Motley County",
-      "score1": null,
+      "score1": 84,
       "team2": "Richland Springs",
-      "score2": null,
-      "winner": null,
+      "score2": 78,
+      "winner": "Motley County",
       "site": "Gorilla Stadium, Trent",
       "lat": 32.49476,
       "lng": -100.13276,
@@ -14767,10 +14767,10 @@
       "round": "Quarterfinals",
       "chapter": "AMA",
       "team1": "Panhandle",
-      "score1": null,
+      "score1": 56,
       "team2": "Spearman",
-      "score2": null,
-      "winner": null,
+      "score2": 7,
+      "winner": "Panhandle",
       "site": "Bivins Stadium, Amarillo",
       "lat": 35.20302,
       "lng": -101.80093,
@@ -15101,10 +15101,10 @@
       "round": "Quarterfinals",
       "chapter": "HOU",
       "team1": "San Antonio Davenport",
-      "score1": null,
+      "score1": 35,
       "team2": "Corpus Christi Calallen",
-      "score2": null,
-      "winner": null,
+      "score2": 33,
+      "winner": "San Antonio Davenport",
       "site": "Texas State",
       "lat": 29.8907,
       "lng": -97.9257,
@@ -15558,6 +15558,26 @@
     },
     {
       "year": 2026,
+      "classification": "2A D1",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Panhandle",
+      "score1": null,
+      "team2": "Muenster",
+      "score2": null,
+      "winner": null,
+      "site": "Fair Park Stadium, Childress",
+      "lat": 34.51966,
+      "lng": -100.20677,
+      "stadium": "Fair Park Stadium",
+      "city": "Childress",
+      "date": "2026-12-10",
+      "time": "6:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-panhandle/12-10-2026/?c=abb1eaa1-3817-404c-8ee8-4c3b15546f2c"
+    },
+    {
+      "year": 2026,
       "classification": "2A D2",
       "week": 5,
       "round": "Semifinals",
@@ -15699,6 +15719,26 @@
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/lindale-vs-springtown/12-11-2026/?c=498db8f4-56d8-444e-bc0d-aeadf4c8f96f"
+    },
+    {
+      "year": 2026,
+      "classification": "4A D1",
+      "week": 5,
+      "round": "Semifinals",
+      "chapter": null,
+      "team1": "Stephenville",
+      "score1": null,
+      "team2": "San Antonio Davenport",
+      "score2": null,
+      "winner": null,
+      "site": "The Pfield, Pflugerville",
+      "lat": 30.44853,
+      "lng": -97.63443,
+      "stadium": "The Pfield",
+      "city": "Pflugerville",
+      "date": "2026-12-12",
+      "time": "3:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/davenport-san-antonio-vs-stephenville/12-10-2026/?c=045451ad-d853-4cd1-bd25-70cf4cc9f80d"
     },
     {
       "year": 2026,
@@ -15903,6 +15943,20 @@
       "winner": null,
       "date": "2026-12-16",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-jayton/12-16-2026/?c=d15f57d1-c7f2-404a-9c8f-1c9d340ed39f"
+    },
+    {
+      "year": 2026,
+      "classification": "1A D2",
+      "week": 6,
+      "round": "Championship",
+      "chapter": null,
+      "team1": "Motley County",
+      "score1": null,
+      "team2": "Strawn",
+      "score2": null,
+      "winner": null,
+      "date": "2026-12-16",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-strawn/12-16-2026/?c=3cd01643-80cc-4387-a8c4-1bf402a2274d"
     }
   ]
 }
