@@ -6783,6 +6783,18 @@
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
+ "Children\u2019s Health Stadium, Prosper || Denton Ryan v Frisco Lone Star": {
+  "address": "2000 Stadium Drive, Prosper, Texas 75078",
+  "city": "Prosper",
+  "how": "stadium (map link)",
+  "lat": 33.26068,
+  "lng": -96.8042,
+  "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
+  "rules": 10,
+  "site": "Children\u2019s Health Stadium, Prosper",
+  "stadium": "Children's Health Stadium",
+  "stadium_id": 2439
+ },
  "Children\u2019s Health Stadium, Prosper || Springtown v Lindale": {
   "address": "2000 Stadium Drive, Prosper, Texas 75078",
   "city": "Prosper",
