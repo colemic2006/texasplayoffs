@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T04:07+00:00",
+    "updated": "2026-12-06T07:41+00:00",
     "games": 678,
-    "played": 654,
+    "played": 655,
     "assigned": 667,
     "weeks": {
       "1": {
@@ -14615,10 +14615,10 @@
       "round": "Semifinals",
       "chapter": "ABI",
       "team1": "Jayton",
-      "score1": null,
+      "score1": 56,
       "team2": "Menard",
-      "score2": null,
-      "winner": null,
+      "score2": 52,
+      "winner": "Jayton",
       "site": "Mustang Bowl, Sweetwater",
       "lat": 32.48228,
       "lng": -100.40572,
