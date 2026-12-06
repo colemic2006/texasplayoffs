@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T19:26+00:00",
+    "updated": "2026-12-06T19:27+00:00",
     "games": 682,
     "played": 660,
     "assigned": 672,
@@ -15960,6 +15960,11 @@
       "team2": "Gordon",
       "score2": null,
       "winner": null,
+      "site": "AT&T Stadium, Arlington",
+      "lat": 32.74728,
+      "lng": -97.09449,
+      "stadium": "AT&T Stadium",
+      "city": "Arlington",
       "date": "2026-12-16",
       "mp_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-jayton/12-16-2026/?c=d15f57d1-c7f2-404a-9c8f-1c9d340ed39f"
     },
@@ -15974,6 +15979,11 @@
       "team2": "Strawn",
       "score2": null,
       "winner": null,
+      "site": "AT&T Stadium, Arlington",
+      "lat": 32.74728,
+      "lng": -97.09449,
+      "stadium": "AT&T Stadium",
+      "city": "Arlington",
       "date": "2026-12-16",
       "mp_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-strawn/12-16-2026/?c=3cd01643-80cc-4387-a8c4-1bf402a2274d"
     }
