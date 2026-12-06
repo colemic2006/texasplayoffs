@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T17:19+00:00",
+    "updated": "2026-12-06T17:32+00:00",
     "games": 682,
     "played": 660,
     "assigned": 671,
@@ -37,7 +37,7 @@
     {
       "code": "HOU",
       "name": "Houston",
-      "total": 136,
+      "total": 135,
       "weeks": {
         "1": {
           "total": 62,
@@ -92,10 +92,10 @@
           }
         },
         "5": {
-          "total": 3,
+          "total": 2,
           "classifications": {
             "2A D1": 1,
-            "4A D2": 2
+            "4A D2": 1
           }
         }
       }
@@ -290,7 +290,7 @@
     {
       "code": "TYL",
       "name": "Tyler",
-      "total": 59,
+      "total": 60,
       "weeks": {
         "1": {
           "total": 30,
@@ -341,6 +341,12 @@
             "4A D2": 1,
             "5A D1": 1,
             "6A D1": 1
+          }
+        },
+        "5": {
+          "total": 1,
+          "classifications": {
+            "4A D2": 1
           }
         }
       }
@@ -15752,7 +15758,7 @@
       "classification": "4A D2",
       "week": 5,
       "round": "Semifinals",
-      "chapter": "HOU",
+      "chapter": "TYL",
       "team1": "West Orange-Stark",
       "score1": null,
       "team2": "Robinson",
