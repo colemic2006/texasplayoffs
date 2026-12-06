@@ -7855,10 +7855,6 @@
       "site": "Katy ISD Legacy Stadium",
       "lat": 29.80121,
       "lng": -95.80476,
-      "venue": [
-        29.80001,
-        -95.80539
-      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -8583,6 +8579,10 @@
       "site": "Legacy Stadium, 1830 Katyland Dr, Katy, TX 77493",
       "lat": 29.80001,
       "lng": -95.80539,
+      "venue": [
+        29.80121,
+        -95.80476
+      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -12236,10 +12236,6 @@
       "site": "Legacy Stadium",
       "lat": 29.80121,
       "lng": -95.80476,
-      "venue": [
-        29.80001,
-        -95.80539
-      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -12468,6 +12464,10 @@
       "site": "Legacy Stadium in Katy, TX",
       "lat": 29.80001,
       "lng": -95.80539,
+      "venue": [
+        29.80121,
+        -95.80476
+      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -14291,6 +14291,10 @@
       "site": "Legacy Stadium Katy, TX",
       "lat": 29.80001,
       "lng": -95.80539,
+      "venue": [
+        29.80121,
+        -95.80476
+      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -15402,6 +15406,10 @@
       "site": "Legacy Stadium",
       "lat": 29.80001,
       "lng": -95.80539,
+      "venue": [
+        29.80121,
+        -95.80476
+      ],
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
       "city": "Katy",
@@ -15875,6 +15883,10 @@
       "score2": null,
       "winner": null,
       "site": "Birdville ISD FAAC, North Richland Hill",
+      "lat": 32.86199,
+      "lng": -97.18685,
+      "stadium": "Birdville Fine Arts and Athletics Complex",
+      "city": "North Richland Hills",
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-mansfield-timberview-arlington/12-10-2026/?c=79f7c07d-06b5-4982-95eb-59b0d2059f67"
@@ -15924,6 +15936,10 @@
       "score2": null,
       "winner": null,
       "site": "State Semi-Final @ Legacy Stadium Katy ISD",
+      "lat": 29.80121,
+      "lng": -95.80476,
+      "stadium": "Mike Johnston Field at Legacy Stadium",
+      "city": "Katy",
       "date": "2026-12-11",
       "time": "7:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/king-houston-vs-westlake-austin/12-11-2026/?c=b510e77e-9d20-48c2-adc1-78cb28db8f4e"

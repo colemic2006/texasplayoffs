@@ -66,6 +66,13 @@
   "source": "same spot as Birdville Fine Arts and Athletics Complex, North Richland Hills on other mapped games",
   "stadium": "Birdville Fine Arts and Athletics Complex"
  },
+ "Birdville ISD FAAC, North Richland Hill": {
+  "city": "North Richland Hills",
+  "lat": 32.86199,
+  "lng": -97.18685,
+  "source": "same spot as Birdville Fine Arts and Athletics Complex on other mapped games",
+  "stadium": "Birdville Fine Arts and Athletics Complex"
+ },
  "Bobcat Stadium (Texas State), San Marcos": {
   "city": "San Marcos",
   "lat": 29.8907,
@@ -548,6 +555,13 @@
   "lng": -98.58606,
   "source": "same spot as Southwest Legacy Stadium, Von Ormy on other mapped games",
   "stadium": "Southwest Legacy Stadium"
+ },
+ "State Semi-Final @ Legacy Stadium Katy ISD": {
+  "city": "Katy",
+  "lat": 29.80121,
+  "lng": -95.80476,
+  "source": "same spot as Mike Johnston Field at Legacy Stadium on other mapped games",
+  "stadium": "Mike Johnston Field at Legacy Stadium"
  },
  "Tarleton Memorial Stadium, Stephenville": {
   "city": "Stephenville",

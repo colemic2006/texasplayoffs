@@ -4599,12 +4599,14 @@
  },
  "Birdville ISD FAAC, North Richland Hill || Argyle v Mansfield Timberview": {
   "address": "",
-  "how": "district:FAAC, North Richland Hill, Birdville",
+  "city": "North Richland Hills",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.86199,
+  "lng": -97.18685,
   "map_link": "",
-  "missed": "2026-12-05",
   "rules": 10,
   "site": "Birdville ISD FAAC, North Richland Hill",
-  "stadium": null,
+  "stadium": "Birdville Fine Arts and Athletics Complex",
   "stadium_id": null
  },
  "Birdville stadium || Millsap v Callisburg": {
@@ -31104,12 +31106,14 @@
  },
  "State Semi-Final @ Legacy Stadium Katy ISD || Houston King v Austin Westlake": {
   "address": "",
-  "how": "no stadium, school or town matched",
+  "city": "Katy",
+  "how": "coordinates confirmed by hand",
+  "lat": 29.80121,
+  "lng": -95.80476,
   "map_link": "",
-  "missed": "2026-12-05",
   "rules": 10,
   "site": "State Semi-Final @ Legacy Stadium Katy ISD",
-  "stadium": null,
+  "stadium": "Mike Johnston Field at Legacy Stadium",
   "stadium_id": null
  },
  "State University || Wimberley v Cuero": {
