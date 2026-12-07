@@ -384,7 +384,6 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                         </td>
                       )
                     })()}
-                    })()}
                     <td style={{ ...tdStyle, textAlign:'center' }}>
                       <PctBar pct={parseFloat(pct)} />
                     </td>
