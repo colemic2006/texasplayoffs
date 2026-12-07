@@ -1,6 +1,6 @@
 import { UilTag, UIL_TIP } from '../uilPick'
 import React, { useState, useMemo, useEffect, useRef } from 'react'
-import { upcomingCell, UPCOMING, UPCOMING_TIP } from '../upcoming'
+import { upcomingCell, UPCOMING, UPCOMING_TIP, currentWeek } from '../upcoming'
 import { useCollapse, ShowMore } from '../ShowMore'
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell
@@ -116,7 +116,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
   // weeks with games so far in a season still being played (all six once it's over)
   const inProgress = data?.season?.status === 'in_progress'
   const playedThrough = inProgress
-    ? Math.max(0, ...WEEKS.map(Number).filter(w => chapters.some(c => (c.weeks?.[w]?.total || 0) > 0) || (data?.games || []).some(g => g.week === w)))
+    ? (currentWeek(data?.games || []) || 0)   // the round being played now (the 1A finals, set early, don't count)
     : 6
   const future = w => inProgress && Number(w) > playedThrough   // a round not played yet
   const histAvg = useMemo(() => {
