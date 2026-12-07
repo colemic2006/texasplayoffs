@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-07T20:26+00:00",
+    "updated": "2026-12-07T20:31+00:00",
     "games": 682,
     "played": 660,
-    "assigned": 679,
+    "assigned": 680,
     "weeks": {
       "1": {
         "games": 352,
@@ -25,7 +25,7 @@
       },
       "5": {
         "games": 20,
-        "assigned": 19
+        "assigned": 20
       },
       "6": {
         "games": 2,
@@ -612,7 +612,7 @@
     {
       "code": "CSC",
       "name": "College Station",
-      "total": 21,
+      "total": 22,
       "weeks": {
         "1": {
           "total": 9,
@@ -650,8 +650,9 @@
           }
         },
         "5": {
-          "total": 1,
+          "total": 2,
           "classifications": {
+            "3A D1": 1,
             "4A D1": 1
           }
         }
@@ -15697,7 +15698,7 @@
       "classification": "3A D1",
       "week": 5,
       "round": "Semifinals",
-      "chapter": null,
+      "chapter": "CSC",
       "team1": "Wall",
       "score1": null,
       "team2": "Gunter",
