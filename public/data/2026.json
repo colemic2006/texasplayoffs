@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-07T16:33+00:00",
+    "updated": "2026-12-07T17:21+00:00",
     "games": 682,
     "played": 660,
-    "assigned": 676,
+    "assigned": 677,
     "weeks": {
       "1": {
         "games": 352,
@@ -25,7 +25,7 @@
       },
       "5": {
         "games": 20,
-        "assigned": 16
+        "assigned": 17
       },
       "6": {
         "games": 2,
@@ -361,7 +361,7 @@
     {
       "code": "SPC",
       "name": "South Plains",
-      "total": 49,
+      "total": 50,
       "weeks": {
         "1": {
           "total": 25,
@@ -405,6 +405,12 @@
             "1A D2": 1,
             "2A D2": 2,
             "4A D2": 1
+          }
+        },
+        "5": {
+          "total": 1,
+          "classifications": {
+            "2A D2": 1
           }
         }
       }
@@ -15643,7 +15649,7 @@
       "classification": "2A D2",
       "week": 5,
       "round": "Semifinals",
-      "chapter": null,
+      "chapter": "SPC",
       "team1": "Gruver",
       "score1": null,
       "team2": "Windthorst",
