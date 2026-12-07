@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-07T14:43+00:00",
+    "updated": "2026-12-07T15:32+00:00",
     "games": 682,
     "played": 660,
     "assigned": 676,
@@ -15792,7 +15792,7 @@
       "team2": "Robinson",
       "score2": null,
       "winner": null,
-      "site": "Cy-Fair FCU Stadium, Cypress",
+      "site": "Cy-Fair Federal Credit Union Stadium",
       "lat": 29.90587,
       "lng": -95.68868,
       "stadium": "Cy Fair FCU Stadium",
