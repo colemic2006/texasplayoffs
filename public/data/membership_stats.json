@@ -4,7 +4,8 @@
   1,
   2,
   3,
-  4
+  4,
+  5
  ],
  "history": "2010-2025",
  "history_seasons": 9,
@@ -21,7 +22,7 @@
  ],
  "totals": {
   "members": 6107,
-  "season_games": 660,
+  "season_games": 678,
   "hist_games": 6076,
   "late_games": 678
  },
@@ -47,7 +48,7 @@
  "chapters": {
   "ABI": {
    "members": 131,
-   "season_games": 41,
+   "season_games": 43,
    "hist_games": 338,
    "late_games": 30,
    "schools": 41,
@@ -95,7 +96,7 @@
   },
   "DAL": {
    "members": 712,
-   "season_games": 65,
+   "season_games": 67,
    "hist_games": 496,
    "late_games": 60,
    "schools": 143,
@@ -111,7 +112,7 @@
   },
   "FTW": {
    "members": 594,
-   "season_games": 65,
+   "season_games": 72,
    "hist_games": 672,
    "late_games": 101,
    "schools": 109,
@@ -119,7 +120,7 @@
   },
   "HOU": {
    "members": 1231,
-   "season_games": 133,
+   "season_games": 136,
    "hist_games": 1293,
    "late_games": 167,
    "schools": 188,
@@ -143,7 +144,7 @@
   },
   "PBC": {
    "members": 112,
-   "season_games": 22,
+   "season_games": 23,
    "hist_games": 117,
    "late_games": 3,
    "schools": 37,
@@ -175,7 +176,7 @@
   },
   "SPC": {
    "members": 221,
-   "season_games": 49,
+   "season_games": 50,
    "hist_games": 420,
    "late_games": 33,
    "schools": 70,
@@ -207,7 +208,7 @@
   },
   "TYL": {
    "members": 348,
-   "season_games": 59,
+   "season_games": 60,
    "hist_games": 543,
    "late_games": 88,
    "schools": 88,
@@ -215,7 +216,7 @@
   },
   "WAC": {
    "members": 141,
-   "season_games": 23,
+   "season_games": 24,
    "hist_games": 248,
    "late_games": 23,
    "schools": 40,
