@@ -287,8 +287,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                   <div style={{ fontSize:8, letterSpacing:0, textTransform:'none', color:'var(--mid)', fontWeight:400 }}>{weekCover[w].in} of {weekCover[w].n} in</div>}</SortTh>)}
                 <SortTh s={sMain} k="total" style={{ ...thStyle, color:'var(--burnt)' }}>Total</SortTh>
                 <SortTh s={sMain} k="hist" style={thStyle} title="Average games per season in the other seasons on the site, counting the seasons the chapter worked playoff games">{playedThrough < 6 ? `Hist. Avg thru Wk ${playedThrough}` : 'Hist. Avg'}</SortTh>
-                <SortTh s={sMain} k="vs" style={thStyle} title="How far this season's total is above or below the historical average, as a percent of the average (67 vs 54.3 avg = +23%)">This Year vs Avg</SortTh>
-                <SortTh s={sMain} k="vs2" style={thStyle} title="How far the historical average is above or below this season's total, as a percent of this season (54.3 avg vs 67 = −19%)">Avg vs This Year</SortTh>
+                <SortTh s={sMain} k="vs" style={thStyle} title="This season's total minus the chapter's historical average through the same week">vs Usual</SortTh>
                 <SortTh s={sMain} k="pct" style={thStyle}>% of Games</SortTh>
               </tr>
             </thead>
@@ -300,8 +299,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                 const weekVal = (ch, w) => tableClass === 'all' ? (ch.weeks?.[w]?.total ?? 0) : (ch.weeks?.[w]?.classifications?.[tableClass] || 0)
                 const totalOf = ch => tableClass === 'all' ? (ch.total || 0) : WEEKS.reduce((s, w) => s + (ch.weeks?.[w]?.classifications?.[tableClass] || 0), 0)
                 return more.cut(sMain.sort(sorted, { code: ch => ch.code, total: totalOf, hist: ch => histAvg[ch.code] ? histAvg[ch.code].avg : null,
-                  vs2: ch => histAvg[ch.code] && totalOf(ch) > 0 ? (histAvg[ch.code].avg - totalOf(ch)) / totalOf(ch) : null,
-                  vs: ch => histAvg[ch.code]?.avg > 0 ? (totalOf(ch) - histAvg[ch.code].avg) / histAvg[ch.code].avg : null,
+                  vs: ch => histAvg[ch.code] ? totalOf(ch) - histAvg[ch.code].avg : null,
                   pct: ch => divisionTotal > 0 ? totalOf(ch) / divisionTotal : 0, ...Object.fromEntries(WEEKS.map(w => [`w${w}`, ch => weekVal(ch, w)])) })).map((ch, idx) => {
                 const rowTotal = totalOf(ch)
                 const pct = divisionTotal > 0 ? ((rowTotal / divisionTotal) * 100).toFixed(1) : '0.0'
@@ -370,22 +368,22 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                     </td>
                     {(() => {
                       const a = histAvg[ch.code]?.avg
-                      if (!(a > 0)) return <><td style={{ ...tdStyle, textAlign:'center', color:'var(--mid)' }}>{histAvg[ch.code] ? pctOff(rowTotal, 0) : '—'}</td><td style={{ ...tdStyle, textAlign:'center', color:'var(--mid)' }}>—</td></>
-                      const d = Math.round(100 * (rowTotal - a) / a)
-                      const d2 = rowTotal > 0 ? Math.round(100 * (a - rowTotal) / rowTotal) : null
+                      if (!histAvg[ch.code]) return <td style={{ ...tdStyle, textAlign:'center', color:'var(--mid)' }}>—</td>
+                      const diff = Math.round(rowTotal - a)
+                      const pc = a > 0 ? Math.round(100 * Math.abs(rowTotal - a) / a) : null
                       const allIn = WEEKS.filter(w => Number(w) <= playedThrough).every(shadeWeek)
-                      const cell = { ...tdStyle, textAlign:'center', fontFamily:'var(--mono)', fontSize:12, fontWeight:600,
-                                     color: d > 0 ? '#2E7D32' : d < 0 ? '#C62828' : 'var(--mid)', fontStyle: allIn ? 'normal' : 'italic', opacity: allIn ? 1 : 0.75 }
-                      return (<>
-                        <td title={`${rowTotal} games vs. ${a.toFixed(1)} average through week ${playedThrough}${allIn ? '' : ' (this round is still being filled in)'}`}
-                            style={{ ...tdStyle, textAlign:'center', fontFamily:'var(--mono)', fontSize:12, fontWeight:600,
-                                     color: d > 0 ? '#2E7D32' : d < 0 ? '#C62828' : 'var(--mid)', fontStyle: allIn ? 'normal' : 'italic', opacity: allIn ? 1 : 0.75 }}>
-                          {d > 0 ? '+' : ''}{d}%{allIn ? '' : '*'}
+                      const color = diff > 0 ? '#2E7D32' : diff < 0 ? '#C62828' : 'var(--mid)'
+                      const words = diff === 0 ? 'about the same as usual' : pc == null ? 'new this year' : `${pc}% ${diff > 0 ? 'more' : 'fewer'} than usual`
+                      return (
+                        <td title={`${rowTotal} games this season vs. ${a.toFixed(1)} usual through week ${playedThrough}${allIn ? '' : ' (this round is still being filled in)'}`}
+                            style={{ ...tdStyle, textAlign:'center', whiteSpace:'nowrap', fontStyle: allIn ? 'normal' : 'italic', opacity: allIn ? 1 : 0.75 }}>
+                          <div style={{ fontFamily:'var(--mono)', fontSize:12, fontWeight:600, color }}>
+                            {diff > 0 ? '+' : diff < 0 ? '−' : '±'}{Math.abs(diff)} game{Math.abs(diff) === 1 ? '' : 's'}{allIn ? '' : '*'}
+                          </div>
+                          <div style={{ fontFamily:'var(--mono)', fontSize:9, color:'var(--mid)', marginTop:1 }}>{words}</div>
                         </td>
-                        <td title={d2 == null ? 'No games yet this season' : `${a.toFixed(1)} average vs. ${rowTotal} games this season: the average is ${Math.abs(d2)}% ${d2 < 0 ? 'below' : 'above'} this year`} style={cell}>
-                          {d2 == null ? '—' : <>{d2 > 0 ? '+' : ''}{d2}%{allIn ? '' : '*'}</>}
-                        </td>
-                      </>)
+                      )
+                    })()}
                     })()}
                     <td style={{ ...tdStyle, textAlign:'center' }}>
                       <PctBar pct={parseFloat(pct)} />
@@ -400,7 +398,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
         <ShowMore c={more} total={sorted.length} noun="chapters" />
         {inProgress && !WEEKS.filter(w => Number(w) <= playedThrough).every(shadeWeek) && (
           <div style={{ fontFamily:'var(--mono)', fontSize:10, color:'var(--mid)', marginTop:8 }}>
-            * Week {playedThrough} assignments are still coming in, so both percent columns will change as the rest are added.
+            * Week {playedThrough} assignments are still coming in, so vs Usual will change as the rest are added.
           </div>
         )}
       </div>
