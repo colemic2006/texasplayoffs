@@ -226,163 +226,6 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
         ))}
       </div>
 
-      {/* ── BAR CHART ── */}
-      <div style={{ marginBottom:48 }}>
-        <SectionLabel>Visual Overview</SectionLabel>
-        <SectionTitle accent="var(--burnt)">Games by Chapter</SectionTitle>
-
-        {/* Filters */}
-        <div style={{ display:'flex', gap:8, flexWrap:'wrap', marginBottom:20 }}>
-          <FilterGroup
-            label="Week"
-            options={[['all','All Weeks'], ...WEEKS.map(w => [w, ROUND_LABELS[w]])]}
-            value={selectedWeek}
-            onChange={setSelectedWeek}
-          />
-          <FilterGroup
-            label="Classification"
-            options={[['all','All'], ...CLASSIFICATIONS.map(c => [c, c])]}
-            value={filterClass}
-            onChange={setFilterClass}
-            byeKeys={BYE_CLASSIFICATIONS[selectedWeek] || []}
-          />
-        </div>
-
-        {/* how to use the chart */}
-        <div style={{
-          display:'flex', alignItems:'center', gap:12, marginBottom:14, padding:'12px 16px',
-          background:'rgba(70,29,124,0.07)', border:'1px solid rgba(70,29,124,0.25)', borderLeft:'3px solid var(--burnt)', borderRadius:8,
-        }}>
-          <span style={{ fontSize:20, lineHeight:1 }} aria-hidden="true">👆</span>
-          <div style={{ fontSize:13, color:'var(--ink)', lineHeight:1.5 }}>
-            {selectedChapterData
-              ? <>Showing <strong>{CHAPTER_NAMES[selectedChapterData.code] || selectedChapterData.code}</strong> below. Click another bar to switch chapters, or the same bar again to close it.</>
-              : <><strong>Click any chapter's bar</strong> to see every game that chapter is working: matchups, sites, dates and kickoff times, with a week-by-week breakdown. You can also click a chapter's row in the table further down.</>}
-          </div>
-        </div>
-
-        <div style={{ display:'flex', gap:16, alignItems:'stretch' }}>
-          <div style={{ flex:1, background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10, padding:'24px 8px 8px', cursor:'pointer' }}>
-            <ResponsiveContainer width="100%" height={260}>
-              <BarChart data={barData} margin={{ top:4, right:8, left:0, bottom:30 }}>
-                <XAxis dataKey="code" tick={{ fontFamily:'DM Mono', fontSize:9, fill:'var(--mid)' }} angle={-45} textAnchor="end" />
-                <YAxis tick={{ fontFamily:'DM Mono', fontSize:9, fill:'var(--mid)' }} width={28} />
-                <Tooltip
-                  formatter={(v) => [v, 'Games']}
-                  contentStyle={{ fontFamily:'DM Mono', fontSize:11, border:'1px solid var(--border)', borderRadius:6 }}
-                />
-                <Bar dataKey="value" radius={[3,3,0,0]}>
-                  {barData.map((entry, i) => (
-                    <Cell key={entry.code}
-                      fill={chapterColor(entry.code)}
-                      fillOpacity={entry.value === 0 ? 0.2 : selectedChapter && entry.code !== selectedChapter ? 0.25 : 0.9}
-                      stroke={entry.code === selectedChapter ? 'var(--ink)' : 'none'} strokeWidth={1.5}
-                      onClick={() => setSelectedChapter(entry.code === selectedChapter ? null : entry.code)}
-                      style={{ cursor:'pointer' }}
-                    />
-                  ))}
-                </Bar>
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
-          <div style={{
-            background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10,
-            padding:'20px 24px', display:'flex', flexDirection:'column',
-            alignItems:'center', justifyContent:'center', minWidth:140
-          }}>
-            <div style={{ fontFamily:'var(--mono)', fontSize:9, letterSpacing:'0.14em', textTransform:'uppercase', color:'var(--mid)', marginBottom:4, textAlign:'center' }}>
-              {selectedWeek === 'all' ? 'All Rounds' : ROUND_LABELS[selectedWeek]}
-            </div>
-            <div style={{ fontFamily:"'Bebas Neue', sans-serif", fontSize: scheduled != null ? 64 : 96, lineHeight:1, color:'var(--ink)', whiteSpace:'nowrap' }}>
-              {filteredTotal}{scheduled != null && <span style={{ color:'var(--mid)' }}>/{scheduled}</span>}
-            </div>
-            <div style={{ fontFamily:'var(--mono)', fontSize:9, letterSpacing:'0.14em', textTransform:'uppercase', color:'var(--mid)', marginTop:4, textAlign:'center' }}>
-              {scheduled != null ? 'games assigned' : 'games'}
-            </div>
-            {scheduled != null && (
-              <div style={{ width:'100%', marginTop:12 }}>
-                <div style={{ height:6, borderRadius:3, background:'rgba(15,13,11,0.08)', overflow:'hidden' }}>
-                  <div style={{ width:`${pctDone}%`, height:'100%', background:'var(--burnt)' }} />
-                </div>
-                <div style={{ fontFamily:'var(--mono)', fontSize:11, color:'var(--ink)', marginTop:6, textAlign:'center' }}>
-                  {pctDone}% complete
-                </div>
-              </div>
-            )}
-          </div>
-        </div>
-      </div>
-
-      {/* ── CHAPTER DETAIL (drill-in) ── */}
-      {selectedChapterData && (
-        <div ref={detailRef} style={{ marginBottom:48, scrollMarginTop:90 }}>
-          <SectionLabel>Chapter Detail</SectionLabel>
-          <SectionTitle accent="var(--gold)" numbered={false}>{CHAPTER_NAMES[selectedChapterData.code] || selectedChapterData.name} ({selectedChapterData.code})</SectionTitle>
-
-          <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:14 }}>
-            {/* Weekly summary table */}
-            <div style={{ background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10, overflow:'hidden' }}>
-              <table style={{ width:'100%', borderCollapse:'collapse', fontSize:12 }}>
-                <thead>
-                  <tr style={{ background:'rgba(15,13,11,0.03)' }}>
-                    <SortTh s={sWeek} k="week" text style={thStyle}>Week</SortTh>
-                    <SortTh s={sWeek} k="round" text style={thStyle}>Round</SortTh>
-                    <SortTh s={sWeek} k="games" style={thStyle}>Games</SortTh>
-                    <SortTh s={sWeek} k="running" style={thStyle}>Cumulative</SortTh>
-                  </tr>
-                </thead>
-                <tbody>
-                  {(() => {
-                    let run = 0
-                    const list = WEEKS.map(w => {
-                      const games = selectedChapterData.weeks?.[w]?.total ?? 0
-                      run += games
-                      return { w, games, running: run }
-                    })
-                    // rounds not played yet stay at the end, in round order
-                    return [...sWeek.sort(list.filter(x => !future(x.w)), { week: x => Number(x.w), round: x => ROUND_LABELS[x.w], games: x => x.games, running: x => x.running }),
-                            ...list.filter(x => future(x.w))].map(({ w, games, running }) => {
-                      return (
-                        <tr key={w} onClick={() => games && setDetailWeek(detailWeek === w ? 'all' : w)}
-                          title={games ? 'Show these games below' : undefined}
-                          style={{ borderBottom:'1px solid rgba(15,13,11,0.05)', cursor: games ? 'pointer' : 'default',
-                                   background: detailWeek === w ? 'rgba(253,208,35,0.12)' : undefined }}>
-                          <td style={{ ...tdStyle, textAlign:'center' }}>{w}</td>
-                          <td style={{ ...tdStyle, color:'var(--mid)', fontSize:11, textAlign:'center' }}>{ROUND_LABELS[w]}</td>
-                          {future(w)
-                            ? <td colSpan={2} title={UPCOMING_TIP} style={{ ...tdStyle, ...upcomingCell, textAlign:'center' }}>{UPCOMING}</td>
-                            : <>
-                          <td style={{ ...tdStyle, fontWeight:500, textAlign:'center' }}>{games}</td>
-                          <td style={{ ...tdStyle, color:'var(--burnt)', fontFamily:'var(--mono)', fontSize:11, textAlign:'center' }}>
-                            {running}
-                          </td></>}
-                        </tr>
-                      )
-                    })
-                  })()}
-                  <tr style={{ background:'rgba(253,208,35,0.06)' }}>
-                    <td colSpan={2} style={{ ...tdStyle, fontFamily:'var(--mono)', fontSize:10, textTransform:'uppercase', letterSpacing:'0.1em', color:'var(--mid)' }}>Post-Season Total</td>
-                    <td colSpan={2} style={{ ...tdStyle, fontFamily:"'Bebas Neue', sans-serif", fontSize:22, color:'var(--burnt)', textAlign:'center' }}>
-                      {selectedChapterData.total}
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            {/* Classification breakdown mini-chart */}
-            <ClassificationBreakdown chapter={selectedChapterData} />
-          </div>
-
-          <ChapterGames
-            games={(data?.games || []).filter(g => g.chapter === selectedChapterData.code)}
-            week={detailWeek} setWeek={setDetailWeek}
-            cls={detailClass} setCls={setDetailClass}
-            inProgress={data?.season?.status === 'in_progress'}
-          />
-        </div>
-      )}
-
       {/* ── FULL DATA TABLE ── */}
       <div style={{ marginBottom:48 }}>
         <SectionLabel>Full Data</SectionLabel>
@@ -551,6 +394,163 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
           </div>
         )}
       </div>
+
+      {/* ── BAR CHART ── */}
+      <div style={{ marginBottom:48 }}>
+        <SectionLabel>Visual Overview</SectionLabel>
+        <SectionTitle accent="var(--burnt)">Games by Chapter</SectionTitle>
+
+        {/* Filters */}
+        <div style={{ display:'flex', gap:8, flexWrap:'wrap', marginBottom:20 }}>
+          <FilterGroup
+            label="Week"
+            options={[['all','All Weeks'], ...WEEKS.map(w => [w, ROUND_LABELS[w]])]}
+            value={selectedWeek}
+            onChange={setSelectedWeek}
+          />
+          <FilterGroup
+            label="Classification"
+            options={[['all','All'], ...CLASSIFICATIONS.map(c => [c, c])]}
+            value={filterClass}
+            onChange={setFilterClass}
+            byeKeys={BYE_CLASSIFICATIONS[selectedWeek] || []}
+          />
+        </div>
+
+        {/* how to use the chart */}
+        <div style={{
+          display:'flex', alignItems:'center', gap:12, marginBottom:14, padding:'12px 16px',
+          background:'rgba(70,29,124,0.07)', border:'1px solid rgba(70,29,124,0.25)', borderLeft:'3px solid var(--burnt)', borderRadius:8,
+        }}>
+          <span style={{ fontSize:20, lineHeight:1 }} aria-hidden="true">👆</span>
+          <div style={{ fontSize:13, color:'var(--ink)', lineHeight:1.5 }}>
+            {selectedChapterData
+              ? <>Showing <strong>{CHAPTER_NAMES[selectedChapterData.code] || selectedChapterData.code}</strong> below. Click another bar to switch chapters, or the same bar again to close it.</>
+              : <><strong>Click any chapter's bar</strong> to see every game that chapter is working: matchups, sites, dates and kickoff times, with a week-by-week breakdown. You can also click a chapter's row in the table further down.</>}
+          </div>
+        </div>
+
+        <div style={{ display:'flex', gap:16, alignItems:'stretch' }}>
+          <div style={{ flex:1, background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10, padding:'24px 8px 8px', cursor:'pointer' }}>
+            <ResponsiveContainer width="100%" height={260}>
+              <BarChart data={barData} margin={{ top:4, right:8, left:0, bottom:30 }}>
+                <XAxis dataKey="code" tick={{ fontFamily:'DM Mono', fontSize:9, fill:'var(--mid)' }} angle={-45} textAnchor="end" />
+                <YAxis tick={{ fontFamily:'DM Mono', fontSize:9, fill:'var(--mid)' }} width={28} />
+                <Tooltip
+                  formatter={(v) => [v, 'Games']}
+                  contentStyle={{ fontFamily:'DM Mono', fontSize:11, border:'1px solid var(--border)', borderRadius:6 }}
+                />
+                <Bar dataKey="value" radius={[3,3,0,0]}>
+                  {barData.map((entry, i) => (
+                    <Cell key={entry.code}
+                      fill={chapterColor(entry.code)}
+                      fillOpacity={entry.value === 0 ? 0.2 : selectedChapter && entry.code !== selectedChapter ? 0.25 : 0.9}
+                      stroke={entry.code === selectedChapter ? 'var(--ink)' : 'none'} strokeWidth={1.5}
+                      onClick={() => setSelectedChapter(entry.code === selectedChapter ? null : entry.code)}
+                      style={{ cursor:'pointer' }}
+                    />
+                  ))}
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <div style={{
+            background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10,
+            padding:'20px 24px', display:'flex', flexDirection:'column',
+            alignItems:'center', justifyContent:'center', minWidth:140
+          }}>
+            <div style={{ fontFamily:'var(--mono)', fontSize:9, letterSpacing:'0.14em', textTransform:'uppercase', color:'var(--mid)', marginBottom:4, textAlign:'center' }}>
+              {selectedWeek === 'all' ? 'All Rounds' : ROUND_LABELS[selectedWeek]}
+            </div>
+            <div style={{ fontFamily:"'Bebas Neue', sans-serif", fontSize: scheduled != null ? 64 : 96, lineHeight:1, color:'var(--ink)', whiteSpace:'nowrap' }}>
+              {filteredTotal}{scheduled != null && <span style={{ color:'var(--mid)' }}>/{scheduled}</span>}
+            </div>
+            <div style={{ fontFamily:'var(--mono)', fontSize:9, letterSpacing:'0.14em', textTransform:'uppercase', color:'var(--mid)', marginTop:4, textAlign:'center' }}>
+              {scheduled != null ? 'games assigned' : 'games'}
+            </div>
+            {scheduled != null && (
+              <div style={{ width:'100%', marginTop:12 }}>
+                <div style={{ height:6, borderRadius:3, background:'rgba(15,13,11,0.08)', overflow:'hidden' }}>
+                  <div style={{ width:`${pctDone}%`, height:'100%', background:'var(--burnt)' }} />
+                </div>
+                <div style={{ fontFamily:'var(--mono)', fontSize:11, color:'var(--ink)', marginTop:6, textAlign:'center' }}>
+                  {pctDone}% complete
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* ── CHAPTER DETAIL (drill-in) ── */}
+      {selectedChapterData && (
+        <div ref={detailRef} style={{ marginBottom:48, scrollMarginTop:90 }}>
+          <SectionLabel>Chapter Detail</SectionLabel>
+          <SectionTitle accent="var(--gold)" numbered={false}>{CHAPTER_NAMES[selectedChapterData.code] || selectedChapterData.name} ({selectedChapterData.code})</SectionTitle>
+
+          <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:14 }}>
+            {/* Weekly summary table */}
+            <div style={{ background:'var(--surface)', border:'1px solid var(--border)', borderRadius:10, overflow:'hidden' }}>
+              <table style={{ width:'100%', borderCollapse:'collapse', fontSize:12 }}>
+                <thead>
+                  <tr style={{ background:'rgba(15,13,11,0.03)' }}>
+                    <SortTh s={sWeek} k="week" text style={thStyle}>Week</SortTh>
+                    <SortTh s={sWeek} k="round" text style={thStyle}>Round</SortTh>
+                    <SortTh s={sWeek} k="games" style={thStyle}>Games</SortTh>
+                    <SortTh s={sWeek} k="running" style={thStyle}>Cumulative</SortTh>
+                  </tr>
+                </thead>
+                <tbody>
+                  {(() => {
+                    let run = 0
+                    const list = WEEKS.map(w => {
+                      const games = selectedChapterData.weeks?.[w]?.total ?? 0
+                      run += games
+                      return { w, games, running: run }
+                    })
+                    // rounds not played yet stay at the end, in round order
+                    return [...sWeek.sort(list.filter(x => !future(x.w)), { week: x => Number(x.w), round: x => ROUND_LABELS[x.w], games: x => x.games, running: x => x.running }),
+                            ...list.filter(x => future(x.w))].map(({ w, games, running }) => {
+                      return (
+                        <tr key={w} onClick={() => games && setDetailWeek(detailWeek === w ? 'all' : w)}
+                          title={games ? 'Show these games below' : undefined}
+                          style={{ borderBottom:'1px solid rgba(15,13,11,0.05)', cursor: games ? 'pointer' : 'default',
+                                   background: detailWeek === w ? 'rgba(253,208,35,0.12)' : undefined }}>
+                          <td style={{ ...tdStyle, textAlign:'center' }}>{w}</td>
+                          <td style={{ ...tdStyle, color:'var(--mid)', fontSize:11, textAlign:'center' }}>{ROUND_LABELS[w]}</td>
+                          {future(w)
+                            ? <td colSpan={2} title={UPCOMING_TIP} style={{ ...tdStyle, ...upcomingCell, textAlign:'center' }}>{UPCOMING}</td>
+                            : <>
+                          <td style={{ ...tdStyle, fontWeight:500, textAlign:'center' }}>{games}</td>
+                          <td style={{ ...tdStyle, color:'var(--burnt)', fontFamily:'var(--mono)', fontSize:11, textAlign:'center' }}>
+                            {running}
+                          </td></>}
+                        </tr>
+                      )
+                    })
+                  })()}
+                  <tr style={{ background:'rgba(253,208,35,0.06)' }}>
+                    <td colSpan={2} style={{ ...tdStyle, fontFamily:'var(--mono)', fontSize:10, textTransform:'uppercase', letterSpacing:'0.1em', color:'var(--mid)' }}>Post-Season Total</td>
+                    <td colSpan={2} style={{ ...tdStyle, fontFamily:"'Bebas Neue', sans-serif", fontSize:22, color:'var(--burnt)', textAlign:'center' }}>
+                      {selectedChapterData.total}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            {/* Classification breakdown mini-chart */}
+            <ClassificationBreakdown chapter={selectedChapterData} />
+          </div>
+
+          <ChapterGames
+            games={(data?.games || []).filter(g => g.chapter === selectedChapterData.code)}
+            week={detailWeek} setWeek={setDetailWeek}
+            cls={detailClass} setCls={setDetailClass}
+            inProgress={data?.season?.status === 'in_progress'}
+          />
+        </div>
+      )}
     </div>
   )
 }
