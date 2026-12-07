@@ -274,7 +274,9 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
           </span>
           <span>· hover a cell for the numbers{inProgress ? ' · a week is shaded once 90% of its games have a chapter' : ''}</span>
         </div>
-        <div style={{ overflow:'auto', borderRadius:10, border:'1px solid var(--border)' }}>
+        {/* as wide as the table needs (past the page column if it must), up to the screen's width; scrolls only on narrow screens */}
+        <div style={{ overflow:'auto', borderRadius:10, border:'1px solid var(--border)', width:'max-content', minWidth:'100%', maxWidth:'calc(100vw - 32px)',
+                      position:'relative', left:'50%', transform:'translateX(-50%)' }}>
           <table style={{ width:'100%', borderCollapse:'collapse', fontSize:12, background:'var(--surface)', minWidth:700 }}>
             <thead>
               <tr style={{ background:'rgba(15,13,11,0.03)' }}>
