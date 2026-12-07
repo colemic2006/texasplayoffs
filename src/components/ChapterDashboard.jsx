@@ -442,6 +442,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                   <div style={{ fontSize:8, letterSpacing:0, textTransform:'none', color:'var(--mid)', fontWeight:400 }}>{weekCover[w].in} of {weekCover[w].n} in</div>}</SortTh>)}
                 <SortTh s={sMain} k="total" style={{ ...thStyle, color:'var(--burnt)' }}>Total</SortTh>
                 <SortTh s={sMain} k="hist" style={thStyle} title="Average games per season in the other seasons on the site, counting the seasons the chapter worked playoff games">{playedThrough < 6 ? `Hist. Avg thru Wk ${playedThrough}` : 'Hist. Avg'}</SortTh>
+                <SortTh s={sMain} k="vs" style={thStyle} title="This season's total against the chapter's historical average through the same week">+/− vs Avg</SortTh>
                 <SortTh s={sMain} k="pct" style={thStyle}>% of Games</SortTh>
               </tr>
             </thead>
@@ -453,6 +454,7 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                 const weekVal = (ch, w) => tableClass === 'all' ? (ch.weeks?.[w]?.total ?? 0) : (ch.weeks?.[w]?.classifications?.[tableClass] || 0)
                 const totalOf = ch => tableClass === 'all' ? (ch.total || 0) : WEEKS.reduce((s, w) => s + (ch.weeks?.[w]?.classifications?.[tableClass] || 0), 0)
                 return more.cut(sMain.sort(sorted, { code: ch => ch.code, total: totalOf, hist: ch => histAvg[ch.code] ? histAvg[ch.code].avg : null,
+                  vs: ch => histAvg[ch.code]?.avg > 0 ? (totalOf(ch) - histAvg[ch.code].avg) / histAvg[ch.code].avg : null,
                   pct: ch => divisionTotal > 0 ? totalOf(ch) / divisionTotal : 0, ...Object.fromEntries(WEEKS.map(w => [`w${w}`, ch => weekVal(ch, w)])) })).map((ch, idx) => {
                 const rowTotal = totalOf(ch)
                 const pct = divisionTotal > 0 ? ((rowTotal / divisionTotal) * 100).toFixed(1) : '0.0'
@@ -519,6 +521,19 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
                         title={histAvg[ch.code] ? `Average of ${histAvg[ch.code].seasons} season${histAvg[ch.code].seasons === 1 ? '' : 's'}` : 'No other seasons on record'}>
                       {histAvg[ch.code] ? histAvg[ch.code].avg.toFixed(1) : '—'}
                     </td>
+                    {(() => {
+                      const a = histAvg[ch.code]?.avg
+                      if (!(a > 0)) return <td style={{ ...tdStyle, textAlign:'center', color:'var(--mid)' }}>{histAvg[ch.code] ? pctOff(rowTotal, 0) : '—'}</td>
+                      const d = Math.round(100 * (rowTotal - a) / a)
+                      const allIn = WEEKS.filter(w => Number(w) <= playedThrough).every(shadeWeek)
+                      return (
+                        <td title={`${rowTotal} games vs. ${a.toFixed(1)} average through week ${playedThrough}${allIn ? '' : ' (this round is still being filled in)'}`}
+                            style={{ ...tdStyle, textAlign:'center', fontFamily:'var(--mono)', fontSize:12, fontWeight:600,
+                                     color: d > 0 ? '#2E7D32' : d < 0 ? '#C62828' : 'var(--mid)', fontStyle: allIn ? 'normal' : 'italic', opacity: allIn ? 1 : 0.75 }}>
+                          {d > 0 ? '+' : ''}{d}%{allIn ? '' : '*'}
+                        </td>
+                      )
+                    })()}
                     <td style={{ ...tdStyle, textAlign:'center' }}>
                       <PctBar pct={parseFloat(pct)} />
                     </td>
@@ -530,6 +545,11 @@ export default function ChapterDashboard({ data, year, allData = {}, years = [],
           </table>
         </div>
         <ShowMore c={more} total={sorted.length} noun="chapters" />
+        {inProgress && !WEEKS.filter(w => Number(w) <= playedThrough).every(shadeWeek) && (
+          <div style={{ fontFamily:'var(--mono)', fontSize:10, color:'var(--mid)', marginTop:8 }}>
+            * Week {playedThrough} assignments are still coming in, so +/− vs Avg will change as the rest are added.
+          </div>
+        )}
       </div>
     </div>
   )
