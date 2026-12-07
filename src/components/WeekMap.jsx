@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react'
 import { weekLabel } from '../roundName'
-import { roundsToShow, isInProgress, upcomingBtn, upcomingCell, UPCOMING, UPCOMING_TIP } from '../upcoming'
+import { roundsToShow, isInProgress, upcomingBtn, upcomingCell, UPCOMING, UPCOMING_TIP, currentWeek } from '../upcoming'
 import { GameMap } from './BracketViewer'
 import { UNASSIGNED, colorFor } from '../chapterColors'
 
@@ -25,7 +25,7 @@ export default function WeekMap({ data }) {
   const [uilOnly, setUilOnly] = useState(false)   // only games where UIL assigned the officials
 
   // open on the latest week that has games
-  useEffect(() => { setWeek(weeks.length ? weeks[weeks.length - 1] : null) }, [weeks])
+  useEffect(() => { setWeek(currentWeek(games, weeks)) }, [weeks])
 
   const roundGames = games.filter(g => g.week === week)
   // game days this week (Thu/Fri/Sat usually), in date order, with TBD last

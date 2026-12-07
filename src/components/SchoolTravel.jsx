@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import { weekLabel } from '../roundName'
-import { roundsToShow, isInProgress, upcomingBtn, upcomingCell, UPCOMING, UPCOMING_TIP } from '../upcoming'
+import { roundsToShow, isInProgress, upcomingBtn, upcomingCell, UPCOMING, UPCOMING_TIP, currentWeek } from '../upcoming'
 import { ROAD_FACTOR, straightMiles } from '../chapterCenters'
 import { placeName } from '../placeName'
 
@@ -35,7 +35,7 @@ export default function SchoolTravel({ data }) {
     return out
   }, [data, spots])
   const weeks = useMemo(() => [...new Set(trips.map(t => t.g.week))].sort((a, b) => a - b), [trips])
-  useEffect(() => { if (week === null && weeks.length) setWeek(weeks[weeks.length - 1]) }, [weeks])
+  useEffect(() => { if (week === null && weeks.length) setWeek(currentWeek(data?.games || [], weeks)) }, [weeks])
   const unplaced = useMemo(() => {
     if (!spots) return 0
     return new Set((data?.games || []).flatMap(g => [g.team1, g.team2]).filter(t => !spots[t])).size

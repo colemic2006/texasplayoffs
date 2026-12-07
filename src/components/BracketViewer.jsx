@@ -1,3 +1,4 @@
+import { currentWeek } from '../upcoming'
 import { UilTag, UIL_TIP } from '../uilPick'
 import { addBaseLayers } from '../baseLayers'
 import React, { useState, useMemo, useEffect, useRef } from 'react'
@@ -108,7 +109,7 @@ export default function BracketViewer({ data, year }) {
   // a season in progress opens on its latest week
   useEffect(() => {
     if (data?.season?.status === 'in_progress' && weeksWithGames.length) {
-      setSelectedWeek(weeksWithGames[weeksWithGames.length - 1])
+      setSelectedWeek(currentWeek(allGames, weeksWithGames))
       setShowMap(true)
     }
   }, [data])

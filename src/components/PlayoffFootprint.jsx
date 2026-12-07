@@ -3,7 +3,7 @@ import { addBaseLayers } from '../baseLayers'
 import 'leaflet/dist/leaflet.css'
 import { chapterColor } from '../chapterColors'
 import { weekLabel } from '../roundName'
-import { roundsToShow, isInProgress, upcomingBtn, UPCOMING_TIP } from '../upcoming'
+import { roundsToShow, isInProgress, upcomingBtn, UPCOMING_TIP, currentWeek } from '../upcoming'
 import { CHAPTER_CENTERS } from '../chapterCenters'
 import { hull, median, miles } from './ChapterCoverageMap'
 import { useCollapse, ShowMore } from '../ShowMore'
@@ -43,7 +43,7 @@ export default function PlayoffFootprint({ data }) {
   const more = useCollapse()
   const s = useSort()
   const mapEl = useRef(null), map = useRef(null), layer = useRef(null)
-  const wk = week ?? weeks[weeks.length - 1]
+  const wk = week ?? currentWeek(data?.games || [], weeks)
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/chapter_schools.json?v=${__BUILD_TIME__}`)

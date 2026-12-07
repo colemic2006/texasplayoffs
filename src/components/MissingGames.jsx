@@ -1,3 +1,4 @@
+import { currentWeek } from '../upcoming'
 import React from 'react'
 import { placeName, gameWhen } from '../placeName'
 import { ChangeBadge, ChangeDetail } from '../changes'
@@ -36,7 +37,7 @@ export default function MissingGames({ data, onSubmit }) {
   const sortChapter = useSort(), sortPin = useSort()
   if (data?.season?.status !== 'in_progress') return null
   const games = data.games || []
-  const week = Math.max(0, ...games.map(g => g.week))
+  const week = currentWeek(games) || 0
   const round = games.filter(g => g.week === week)
   const order = (a, b) => CLASSES.indexOf(a.classification) - CLASSES.indexOf(b.classification) || (a.date || '').localeCompare(b.date || '')
   const noChapter = round.filter(g => !g.chapter).sort(order)

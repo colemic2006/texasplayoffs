@@ -1,6 +1,6 @@
 import React from 'react'
 import { weekLabel } from '../roundName'
-import { ALL_WEEKS, UPCOMING, UPCOMING_TIP } from '../upcoming'
+import { ALL_WEEKS, UPCOMING, UPCOMING_TIP, currentWeek } from '../upcoming'
 
 const ROUND_LABELS = { 1:'Bi-District', 2:'Area', 3:'Regionals', 4:'Quarterfinals', 5:'Semifinals', 6:'Championship' }
 // games in a full round: 10 brackets of 64 teams (2A-6A) plus two 1A brackets of 32, which are idle in week 5
@@ -19,7 +19,8 @@ export default function SeasonBanner({ data, year }) {
   const weeks = Object.entries(season.weeks || {}).filter(([, w]) => w.games > 0)
   const pct = (n, of) => of ? Math.round(100 * n / of) : 0
   // the round being played now: the latest week with games
-  const current = weeks.length ? weeks[weeks.length - 1] : null
+  const cw = currentWeek(data?.games || [], weeks.map(([w]) => Number(w)))
+  const current = weeks.find(([w]) => Number(w) === cw) || (weeks.length ? weeks[weeks.length - 1] : null)
 
   return (
     <div style={{
