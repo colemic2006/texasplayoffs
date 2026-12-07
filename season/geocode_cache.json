@@ -21690,6 +21690,18 @@
   "stadium": "Mesquite Memorial Stadium",
   "stadium_id": 279
  },
+ "Memorial Stadium, Mesquite || Allen v Duncanville": {
+  "address": "2411 W. Scyene Rd., Mesquite, Texas 75149",
+  "city": "Mesquite",
+  "how": "stadium (map link)",
+  "lat": 32.76396,
+  "lng": -96.63454,
+  "map_link": "https://goo.gl/maps/ok5pezoVBGQYri9G6",
+  "rules": 10,
+  "site": "Memorial Stadium, Mesquite",
+  "stadium": "Mesquite Memorial Stadium",
+  "stadium_id": 279
+ },
  "Memorial Stadium, Mesquite || DeSoto v Melissa": {
   "address": "2411 W. Scyene Rd., Mesquite, Texas 75149",
   "city": "Mesquite",

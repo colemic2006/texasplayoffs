@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-06T23:09+00:00",
+    "updated": "2026-12-07T00:09+00:00",
     "games": 682,
     "played": 660,
     "assigned": 672,
@@ -15922,6 +15922,16 @@
       "team2": "Duncanville",
       "score2": null,
       "winner": null,
+      "site": "Memorial Stadium, Mesquite",
+      "lat": 32.76396,
+      "lng": -96.63454,
+      "venue": [
+        32.76383,
+        -96.63472
+      ],
+      "stadium": "Mesquite Memorial Stadium",
+      "map_link": "https://goo.gl/maps/ok5pezoVBGQYri9G6",
+      "city": "Mesquite",
       "date": "2026-12-12",
       "time": "2:00 PM",
       "mp_url": "https://www.maxpreps.com/tx/football/game/allen-vs-duncanville-panthers-and-pantherettes/12-12-2026/?c=3324d279-bb38-4066-80d1-3d3337651ba5"
