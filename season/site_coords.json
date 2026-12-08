@@ -108,6 +108,20 @@
   "source": "same spot as Cabaniss Athletic Complex, Corpus Christi on other mapped games",
   "stadium": "Cabaniss Athletic Complex"
  },
+ "Childress High School": {
+  "city": "Childress",
+  "lat": 34.43158,
+  "lng": -100.20586,
+  "stadium": "Fair Park Stadium",
+  "source": "Fair Park Stadium, Avenue I NW, Childress (OpenStreetMap); the stadium's listed address geocoded about 6 miles north of town"
+ },
+ "Childress High School, Fair Park": {
+  "city": "Childress",
+  "lat": 34.43158,
+  "lng": -100.20586,
+  "stadium": "Fair Park Stadium",
+  "source": "Fair Park Stadium, Avenue I NW, Childress (OpenStreetMap); the stadium's listed address geocoded about 6 miles north of town"
+ },
  "Choctaw Stadium, Arlington": {
   "city": "Arlington",
   "lat": 32.75101,
@@ -211,10 +225,10 @@
  },
  "Fair Park Stadium, Childress": {
   "city": "Childress",
-  "lat": 34.51966,
-  "lng": -100.20677,
-  "source": "same spot as Fair Park Stadium, Childress on other mapped games",
-  "stadium": "Fair Park Stadium"
+  "lat": 34.43158,
+  "lng": -100.20586,
+  "stadium": "Fair Park Stadium",
+  "source": "Fair Park Stadium, Avenue I NW, Childress (OpenStreetMap); the stadium's listed address geocoded about 6 miles north of town"
  },
  "Farris Stadium, San Antonio": {
   "city": "San Antonio",
