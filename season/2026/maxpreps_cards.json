@@ -111,7 +111,7 @@
   "description": "The Gordon (TX) varsity football team has a neutral playoff game vs. Jayton (TX) on Wednesday, December 16.",
   "filled_date": "2026-12-16",
   "game_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-jayton/12-16-2026/?c=d15f57d1-c7f2-404a-9c8f-1c9d340ed39f",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": ""
  },
@@ -566,12 +566,12 @@
  },
  "1A D2|mp:da522797-d957-4715-a0a0-1427021e01d2|mp:9f85316d-4fc6-47a2-b4e4-5454559a8df5": {
   "date": "2026-12-16",
-  "description": "The Strawn (TX) varsity football team has a neutral playoff game vs. Motley County (Matador, TX) on Wednesday, December 16.",
+  "description": "The Strawn (TX) varsity football team has an away playoff game @ Motley County (Matador, TX) on Wednesday, December 16 @ 11a.",
   "filled_date": "2026-12-16",
   "game_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-strawn/12-16-2026/?c=3cd01643-80cc-4387-a8c4-1bf402a2274d",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
-  "time": ""
+  "time": "11:00 AM"
  },
  "1A D2|mp:da522797-d957-4715-a0a0-1427021e01d2|mp:b6a04fc0-9e23-4358-8c3c-143d61663a20": {
   "date": "",
@@ -1003,7 +1003,7 @@
   "filled_site": "Randall Reed Stadium, New Caney",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/san-augustine-vs-shiner/12-10-2026/?c=af4f3127-8f31-4cc5-8ac6-4fabac1e1c90",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Randall Reed Stadium   New Caney, Texas",
   "time": "7:00 PM"
  },
@@ -1244,7 +1244,7 @@
   "filled_site": "Fair Park Stadium, Childress",
   "filled_time": "6:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-panhandle/12-10-2026/?c=abb1eaa1-3817-404c-8ee8-4c3b15546f2c",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": "6:00 PM"
  },
@@ -1793,7 +1793,7 @@
   "filled_site": "Wildcat Stadium, Godley",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-collinsville/12-10-2026/?c=449a241d-7691-4bba-a16c-7429067a07b0",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": "7:00 PM"
  },
@@ -1920,7 +1920,7 @@
   "filled_site": "Patriot Stadium, Lubbock",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-windthorst/12-10-2026/?c=ba649a4d-0922-445b-b25d-f2f9ffd8b2ee",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": "7:00 PM"
  },
@@ -2310,14 +2310,14 @@
   "dctf_date": "2026-12-10",
   "dctf_site": "Shotwell Stadium, Abilene",
   "dctf_time": "6:30 PM",
-  "description": "The Gunter (TX) varsity football team has a neutral playoff game vs. Wall (TX) , but the date has not been set.",
+  "description": "The Gunter (TX) varsity football team has a neutral playoff game vs. Wall (TX) on Thursday, December 10 @ 6:30p.",
   "filled_date": "2026-12-10",
   "filled_site": "Shotwell Stadium, Abilene",
   "filled_time": "6:30 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gunter-vs-wall/12-10-2026/?c=e3934278-578a-4d0b-94a5-3cd494d1ca39",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
-  "time": ""
+  "time": "6:30 PM"
  },
  "3A D1|mp:7d929116-735b-4334-9697-74990f8c2b02|mp:a0bcecca-94ee-4148-9155-4c66d3367a0d": {
   "date": "",
@@ -2383,7 +2383,7 @@
   "filled_site": "The Pfield, Pflugerville",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-yoakum/12-10-2026/?c=33e62594-9f79-410a-9c48-ab6f2a28cb35",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Pfield (Pflugerville, TX)",
   "time": "7:00 PM"
  },
@@ -2800,7 +2800,7 @@
   "filled_site": "Memorial Stadium, Wichita Falls",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bells-vs-canadian/12-10-2026/?c=3cbec9fe-00f3-46a5-ac95-233cc5870a89",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": ""
  },
@@ -3077,7 +3077,7 @@
   "filled_site": "Waco ISD Stadium, Waco",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/east-bernard-vs-jefferson/12-10-2026/?c=4a277c6a-602f-445b-8b80-6d9952f19985",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": ""
  },
@@ -3388,18 +3388,18 @@
   "time": ""
  },
  "4A D1|mp:1e60baaa-b411-4c25-8fb3-a62d23fd6549|mp:032ffe24-9d72-45d5-9970-123c7050ab32": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "dctf_date": "2026-12-12",
   "dctf_site": "The Pfield, Pflugerville",
   "dctf_time": "3:00 PM",
-  "description": "The Davenport (San Antonio, TX) varsity football team has a neutral playoff game vs. Stephenville (TX) , but the date has not been set.",
+  "description": "The Davenport (San Antonio, TX) varsity football team has a neutral playoff game vs. Stephenville (TX) on Saturday, December 12 @ 3p.",
   "filled_date": "2026-12-12",
   "filled_site": "The Pfield, Pflugerville",
   "filled_time": "3:00 PM",
-  "game_url": "https://www.maxpreps.com/tx/football/game/davenport-san-antonio-vs-stephenville/12-10-2026/?c=045451ad-d853-4cd1-bd25-70cf4cc9f80d",
-  "read": "2026-12-07T20:28:44+00:00",
+  "game_url": "https://www.maxpreps.com/tx/football/game/davenport-san-antonio-vs-stephenville/12-12-2026/?c=045451ad-d853-4cd1-bd25-70cf4cc9f80d",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
-  "time": ""
+  "time": "3:00 PM"
  },
  "4A D1|mp:1e60baaa-b411-4c25-8fb3-a62d23fd6549|mp:3e1efaed-e0b3-4b2d-bb5c-951046516135": {
   "date": "",
@@ -3887,7 +3887,7 @@
   "filled_site": "Children\u2019s Health Stadium, Prosper",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/lindale-vs-springtown/12-11-2026/?c=498db8f4-56d8-444e-bc0d-aeadf4c8f96f",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Children's Health Stadium, Prosper ISD",
   "time": "7:00 PM"
  },
@@ -4054,7 +4054,7 @@
   "filled_site": "City Bank Stadium, Forney",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brock-vs-carthage/12-11-2026/?c=a6b9e693-3155-4143-8e5c-ab5d67254d9e",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Forney High School",
   "time": "7:00 PM"
  },
@@ -4377,7 +4377,7 @@
   "filled_site": "Cy-Fair Federal Credit Union Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-west-orange-stark/12-11-2026/?c=47bd3196-6edc-4d4e-9702-c03a4f04430e",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Cy-Fair Federal Credit Union Stadium",
   "time": "7:00 PM"
  },
@@ -4892,7 +4892,7 @@
   "filled_site": "Legacy Stadium, Katy",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/la-porte-vs-smithson-valley-spring-branch/12-12-2026/?c=121a0491-0a4c-478d-8395-a71da16190b7",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Katy Legacy Stadium",
   "time": "2:00 PM"
  },
@@ -5275,7 +5275,7 @@
   "filled_site": "Children\u2019s Health Stadium, Prosper",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/lone-star-frisco-vs-ryan-denton/12-12-2026/?c=6ef6edd2-5247-4807-9bb3-e41c4714c9e0",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details at Prosper's Children's Health Stadium",
   "time": "2:00 PM"
  },
@@ -5703,7 +5703,7 @@
   "filled_site": "McLane Stadium - Baylor University",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-boerne/12-11-2026/?c=fe851447-fa6e-4660-adb9-d7885fe92876",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details McLane Stadium - Baylor University",
   "time": "7:00 PM"
  },
@@ -5810,7 +5810,7 @@
   "filled_site": "Birdville ISD FAAC, North Richland Hill",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-mansfield-timberview-arlington/12-10-2026/?c=79f7c07d-06b5-4982-95eb-59b0d2059f67",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": ""
  },
@@ -6023,7 +6023,7 @@
   "filled_site": "Memorial Stadium, Mesquite",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/allen-vs-duncanville-panthers-and-pantherettes/12-12-2026/?c=3324d279-bb38-4066-80d1-3d3337651ba5",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "",
   "time": "2:00 PM"
  },
@@ -6603,7 +6603,7 @@
   "filled_site": "McLane Stadium, Waco",
   "filled_time": "1:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brennan-san-antonio-vs-katy/12-12-2026/?c=273b6b9b-13e5-4a06-bc66-12a17b124f16",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details McLane Stadium",
   "time": "1:00 PM"
  },
@@ -7058,7 +7058,7 @@
   "filled_site": "Mckinney ISD Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-north-crowley-fort-worth/12-11-2026/?c=03b31fe9-1e37-47af-a2d7-5f229222dec6",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details Mckinney ISD Stadium",
   "time": "7:00 PM"
  },
@@ -7224,7 +7224,7 @@
   "filled_site": "State Semi-Final @ Legacy Stadium Katy ISD",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/king-houston-vs-westlake-austin/12-11-2026/?c=b510e77e-9d20-48c2-adc1-78cb28db8f4e",
-  "read": "2026-12-07T20:28:44+00:00",
+  "read": "2026-12-09T22:27:40+00:00",
   "site": "Game Details State Semi-Final @ Legacy Stadium Katy ISD",
   "time": "7:00 PM"
  },
