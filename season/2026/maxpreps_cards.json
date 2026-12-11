@@ -111,7 +111,7 @@
   "description": "The Gordon (TX) varsity football team has a neutral playoff game vs. Jayton (TX) on Wednesday, December 16.",
   "filled_date": "2026-12-16",
   "game_url": "https://www.maxpreps.com/tx/football/game/gordon-vs-jayton/12-16-2026/?c=d15f57d1-c7f2-404a-9c8f-1c9d340ed39f",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -569,7 +569,7 @@
   "description": "The Strawn (TX) varsity football team has an away playoff game @ Motley County (Matador, TX) on Wednesday, December 16 @ 11a.",
   "filled_date": "2026-12-16",
   "game_url": "https://www.maxpreps.com/tx/football/game/motley-county-matador-vs-strawn/12-16-2026/?c=3cd01643-80cc-4387-a8c4-1bf402a2274d",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": "11:00 AM"
  },
@@ -749,12 +749,13 @@
  },
  "2A D1|mp:2487eec4-5724-4ec0-99cf-f73651526a5c|mp:e179cae5-3eeb-4632-815f-52ffc5fd698d": {
   "date": "2026-12-17",
-  "description": "The Shiner (TX) varsity football team has a neutral playoff game vs. Muenster (TX) on Thursday, December 17.",
+  "description": "The Shiner (TX) varsity football team has a neutral playoff game vs. Muenster (TX) on Thursday, December 17 @ 3:30p.",
   "filled_date": "2026-12-17",
+  "filled_time": "3:30 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
-  "time": ""
+  "time": "3:30 PM"
  },
  "2A D1|mp:3770e40c-37e1-4f34-b816-626ac5d8c387|mp:87e755bf-0cb6-4bf4-9ae2-4a8314fe1d49": {
   "date": "",
@@ -1012,7 +1013,7 @@
   "filled_site": "Randall Reed Stadium, New Caney",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/san-augustine-vs-shiner/12-10-2026/?c=af4f3127-8f31-4cc5-8ac6-4fabac1e1c90",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Randall Reed Stadium   New Caney, Texas",
   "time": ""
  },
@@ -1253,7 +1254,7 @@
   "filled_site": "Fair Park Stadium, Childress",
   "filled_time": "6:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-panhandle/12-10-2026/?c=abb1eaa1-3817-404c-8ee8-4c3b15546f2c",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -1593,12 +1594,13 @@
  },
  "2A D2|mp:84a25c1f-7832-47e0-99dd-6de6302ba5b0|mp:b1656961-e25f-44d9-87cf-afd0f09fc8bd": {
   "date": "2026-12-16",
-  "description": "The Windthorst (TX) varsity football team has a neutral playoff game vs. Bremond (TX) on Wednesday, December 16.",
+  "description": "The Windthorst (TX) varsity football team has a neutral playoff game vs. Bremond (TX) on Wednesday, December 16 @ 1p.",
   "filled_date": "2026-12-16",
+  "filled_time": "1:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
-  "time": ""
+  "time": "1:00 PM"
  },
  "2A D2|mp:87fe7765-3123-4730-81d7-1d0100fec008|mp:899e1a48-021d-4a1d-8a85-33c8c717a96f": {
   "date": "",
@@ -1811,7 +1813,7 @@
   "filled_site": "Wildcat Stadium, Godley",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-collinsville/12-10-2026/?c=449a241d-7691-4bba-a16c-7429067a07b0",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -1938,7 +1940,7 @@
   "filled_site": "Patriot Stadium, Lubbock",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gruver-vs-windthorst/12-10-2026/?c=ba649a4d-0922-445b-b25d-f2f9ffd8b2ee",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -2343,7 +2345,7 @@
   "filled_site": "Shotwell Stadium, Abilene",
   "filled_time": "6:30 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/gunter-vs-wall/12-10-2026/?c=e3934278-578a-4d0b-94a5-3cd494d1ca39",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -2406,12 +2408,12 @@
   "dctf_date": "2026-12-10",
   "dctf_site": "The Pfield, Pflugerville",
   "dctf_time": "7:00 PM",
-  "description": "The Columbus (TX) varsity football team lost Thursday's neutral playoff game against Yoakum (TX) by a score of 55-27.",
+  "description": "The Columbus (TX) varsity football team won Thursday's away playoff game against Yoakum (TX) by a score of 28-14.",
   "filled_date": "2026-12-10",
   "filled_site": "The Pfield, Pflugerville",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-yoakum/12-10-2026/?c=33e62594-9f79-410a-9c48-ab6f2a28cb35",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Pfield (Pflugerville, TX)",
   "time": ""
  },
@@ -2823,12 +2825,12 @@
   "dctf_date": "2026-12-11",
   "dctf_site": "Memorial Stadium, Wichita Falls",
   "dctf_time": "7:00 PM",
-  "description": "The Canadian (TX) varsity football team has a neutral playoff game vs. Bells (TX) on Friday, December 11 @ 7p.",
+  "description": "The Canadian (TX) varsity football team has a neutral playoff game vs. Bells (TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "Memorial Stadium, Wichita Falls",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/bells-vs-canadian/12-11-2026/?c=3cbec9fe-00f3-46a5-ac95-233cc5870a89",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Memorial Stadium, Wichita Falls, Texas",
   "time": "7:00 PM"
  },
@@ -3096,16 +3098,16 @@
   "time": ""
  },
  "3A D2|mp:93ba4964-8629-436a-baed-66f0508129b8|mp:92202ed7-3fc8-4b67-88f4-5c729e58f8c6": {
-  "date": "2026-12-10",
+  "date": "",
   "dctf_date": "2026-12-10",
   "dctf_site": "Waco ISD Stadium, Waco",
   "dctf_time": "7:00 PM",
-  "description": "The Jefferson (TX) varsity football team has a neutral playoff game vs. East Bernard (TX) , but the date has not been set.",
+  "description": "The Jefferson (TX) varsity football team won Thursday's neutral playoff game against East Bernard (TX) by a score of 42-28.",
   "filled_date": "2026-12-10",
   "filled_site": "Waco ISD Stadium, Waco",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/east-bernard-vs-jefferson/12-10-2026/?c=4a277c6a-602f-445b-8b80-6d9952f19985",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": ""
  },
@@ -3425,7 +3427,7 @@
   "filled_site": "The Pfield, Pflugerville",
   "filled_time": "3:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/davenport-san-antonio-vs-stephenville/12-12-2026/?c=045451ad-d853-4cd1-bd25-70cf4cc9f80d",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": "3:00 PM"
  },
@@ -3910,12 +3912,12 @@
   "dctf_date": "2026-12-11",
   "dctf_site": "Children\u2019s Health Stadium, Prosper",
   "dctf_time": "7:00 PM",
-  "description": "The Springtown (TX) varsity football team has an away playoff game @ Lindale (TX) on Friday, December 11 @ 7p.",
+  "description": "The Springtown (TX) varsity football team has an away playoff game @ Lindale (TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "Children\u2019s Health Stadium, Prosper",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/lindale-vs-springtown/12-11-2026/?c=498db8f4-56d8-444e-bc0d-aeadf4c8f96f",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Children's Health Stadium, Prosper ISD",
   "time": "7:00 PM"
  },
@@ -4077,12 +4079,12 @@
   "dctf_date": "2026-12-11",
   "dctf_site": "City Bank Stadium, Forney",
   "dctf_time": "7:00 PM",
-  "description": "The Brock (TX) varsity football team has a neutral playoff game vs. Carthage (TX) on Friday, December 11 @ 7p.",
+  "description": "The Brock (TX) varsity football team has a neutral playoff game vs. Carthage (TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "City Bank Stadium, Forney",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brock-vs-carthage/12-11-2026/?c=a6b9e693-3155-4143-8e5c-ab5d67254d9e",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Forney High School",
   "time": "7:00 PM"
  },
@@ -4400,12 +4402,12 @@
   "dctf_date": "2026-12-11",
   "dctf_site": "Cy-Fair FCU Stadium, Cypress",
   "dctf_time": "7:00 PM",
-  "description": "The Robinson (TX) varsity football team has a neutral playoff game vs. West Orange-Stark (Orange, TX) on Friday, December 11 @ 7p.",
+  "description": "The Robinson (TX) varsity football team has a neutral playoff game vs. West Orange-Stark (Orange, TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "Cy-Fair Federal Credit Union Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/robinson-vs-west-orange-stark/12-11-2026/?c=47bd3196-6edc-4d4e-9702-c03a4f04430e",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Cy-Fair Federal Credit Union Stadium",
   "time": "7:00 PM"
  },
@@ -4920,7 +4922,7 @@
   "filled_site": "Legacy Stadium, Katy",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/la-porte-vs-smithson-valley-spring-branch/12-12-2026/?c=121a0491-0a4c-478d-8395-a71da16190b7",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Katy Legacy Stadium",
   "time": "2:00 PM"
  },
@@ -5303,7 +5305,7 @@
   "filled_site": "Children\u2019s Health Stadium, Prosper",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/lone-star-frisco-vs-ryan-denton/12-12-2026/?c=6ef6edd2-5247-4807-9bb3-e41c4714c9e0",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details at Prosper's Children's Health Stadium",
   "time": "2:00 PM"
  },
@@ -5726,12 +5728,12 @@
  },
  "5A D2|mp:afa276f8-84eb-4fcd-b785-18420afd50f4|mp:314a23ff-5099-44c7-931f-a4497159a9a7": {
   "date": "2026-12-11",
-  "description": "The Boerne (TX) varsity football team has a neutral playoff game vs. Almeta Crawford (Rosharon, TX) on Friday, December 11 @ 7p.",
+  "description": "The Boerne (TX) varsity football team has a neutral playoff game vs. Almeta Crawford (Rosharon, TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "McLane Stadium - Baylor University",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/almeta-crawford-rosharon-vs-boerne/12-11-2026/?c=fe851447-fa6e-4660-adb9-d7885fe92876",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details McLane Stadium - Baylor University",
   "time": "7:00 PM"
  },
@@ -5833,12 +5835,12 @@
   "dctf_date": "2026-12-11",
   "dctf_site": "Birdville ISD FAAC, North Richland Hill",
   "dctf_time": "7:00 PM",
-  "description": "The Mansfield Timberview (Arlington, TX) varsity football team has a neutral playoff game vs. Argyle (TX) on Friday, December 11 @ 7p.",
+  "description": "The Mansfield Timberview (Arlington, TX) varsity football team has a neutral playoff game vs. Argyle (TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "Birdville ISD FAAC, North Richland Hill",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-mansfield-timberview-arlington/12-11-2026/?c=483964ab-0b1e-4315-a817-60bd38add47e",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Rd 5 - State Semifinal - Birdville ISD FAAC",
   "time": "7:00 PM"
  },
@@ -6051,7 +6053,7 @@
   "filled_site": "Memorial Stadium, Mesquite",
   "filled_time": "2:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/allen-vs-duncanville-panthers-and-pantherettes/12-12-2026/?c=3324d279-bb38-4066-80d1-3d3337651ba5",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "",
   "time": "2:00 PM"
  },
@@ -6631,7 +6633,7 @@
   "filled_site": "McLane Stadium, Waco",
   "filled_time": "1:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/brennan-san-antonio-vs-katy/12-12-2026/?c=273b6b9b-13e5-4a06-bc66-12a17b124f16",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details McLane Stadium",
   "time": "1:00 PM"
  },
@@ -7081,12 +7083,12 @@
  },
  "6A D2|mp:af3babf8-6b92-43ec-9d72-6a442b512c92|mp:f2548e90-ae2d-4833-89f8-b267d9b316fe": {
   "date": "2026-12-11",
-  "description": "The North Crowley (Fort Worth, TX) varsity football team has a neutral playoff game vs. Guyer (Denton, TX) on Friday, December 11 @ 7p.",
+  "description": "The North Crowley (Fort Worth, TX) varsity football team has a neutral playoff game vs. Guyer (Denton, TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "Mckinney ISD Stadium",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/guyer-denton-vs-north-crowley-fort-worth/12-11-2026/?c=03b31fe9-1e37-47af-a2d7-5f229222dec6",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details Mckinney ISD Stadium",
   "time": "7:00 PM"
  },
@@ -7247,12 +7249,12 @@
  },
  "6A D2|mp:f574c035-ca19-4267-ba0f-e046392a7ba8|mp:001aabf6-309f-4083-9e31-074b68b97a81": {
   "date": "2026-12-11",
-  "description": "The King (Houston, TX) varsity football team has a neutral playoff game vs. Westlake (Austin, TX) on Friday, December 11 @ 7p.",
+  "description": "The King (Houston, TX) varsity football team has a neutral playoff game vs. Westlake (Austin, TX) today @ 7p.",
   "filled_date": "2026-12-11",
   "filled_site": "State Semi-Final @ Legacy Stadium Katy ISD",
   "filled_time": "7:00 PM",
   "game_url": "https://www.maxpreps.com/tx/football/game/king-houston-vs-westlake-austin/12-11-2026/?c=b510e77e-9d20-48c2-adc1-78cb28db8f4e",
-  "read": "2026-12-11T03:55:11+00:00",
+  "read": "2026-12-11T20:28:42+00:00",
   "site": "Game Details State Semi-Final @ Legacy Stadium Katy ISD",
   "time": "7:00 PM"
  },

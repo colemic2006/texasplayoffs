@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-11T03:55+00:00",
+    "updated": "2026-12-11T20:29+00:00",
     "games": 685,
-    "played": 666,
+    "played": 667,
     "assigned": 680,
     "weeks": {
       "1": {
@@ -15678,10 +15678,10 @@
       "round": "Semifinals",
       "chapter": "PBC",
       "team1": "Columbus",
-      "score1": 27,
+      "score1": 28,
       "team2": "Yoakum",
-      "score2": 55,
-      "winner": "Yoakum",
+      "score2": 14,
+      "winner": "Columbus",
       "site": "The Pfield, Pflugerville",
       "lat": 30.44853,
       "lng": -97.63443,
@@ -15718,10 +15718,10 @@
       "round": "Semifinals",
       "chapter": "WAC",
       "team1": "Jefferson",
-      "score1": null,
+      "score1": 42,
       "team2": "East Bernard",
-      "score2": null,
-      "winner": null,
+      "score2": 28,
+      "winner": "Jefferson",
       "site": "Waco ISD Stadium, Waco",
       "lat": 31.50814,
       "lng": -97.15987,
@@ -16060,8 +16060,17 @@
       "stadium": "AT&T Stadium",
       "city": "Arlington",
       "date": "2026-12-17",
-      "time": "3:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51"
+      "time": "3:30 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51",
+      "changes": [
+        {
+          "field": "time",
+          "old": "3:00 PM",
+          "new": "3:30 PM",
+          "at": "2026-12-11T20:29+00:00",
+          "status": "changed"
+        }
+      ]
     },
     {
       "year": 2026,
@@ -16080,8 +16089,17 @@
       "stadium": "AT&T Stadium",
       "city": "Arlington",
       "date": "2026-12-16",
-      "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa"
+      "time": "1:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa",
+      "changes": [
+        {
+          "field": "time",
+          "old": "7:00 PM",
+          "new": "1:00 PM",
+          "at": "2026-12-11T20:29+00:00",
+          "status": "changed"
+        }
+      ]
     },
     {
       "year": 2026,

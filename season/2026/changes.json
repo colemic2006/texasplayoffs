@@ -933,5 +933,38 @@
   "new": "South Oak Cliff 35, Mansfield Timberview 38",
   "at": "2026-12-05T05:04+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "3A D1",
+  "week": 5,
+  "team1": "Columbus",
+  "team2": "Yoakum",
+  "field": "score",
+  "old": "Columbus 27, Yoakum 55",
+  "new": "Columbus 28, Yoakum 14",
+  "at": "2026-12-11T20:29+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "2A D1",
+  "week": 6,
+  "team1": "Muenster",
+  "team2": "Shiner",
+  "field": "time",
+  "old": "3:00 PM",
+  "new": "3:30 PM",
+  "at": "2026-12-11T20:29+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "2A D2",
+  "week": 6,
+  "team1": "Windthorst",
+  "team2": "Bremond",
+  "field": "time",
+  "old": "7:00 PM",
+  "new": "1:00 PM",
+  "at": "2026-12-11T20:29+00:00",
+  "status": "changed"
  }
 ]
