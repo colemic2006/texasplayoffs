@@ -1353,6 +1353,18 @@
   "stadium": "AT&T Stadium",
   "stadium_id": null
  },
+ "AT&T Stadium, Arlington || Gunter v Yoakum": {
+  "address": "",
+  "city": "Arlington",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.74728,
+  "lng": -97.09449,
+  "map_link": "",
+  "rules": 10,
+  "site": "AT&T Stadium, Arlington",
+  "stadium": "AT&T Stadium",
+  "stadium_id": null
+ },
  "AT&T Stadium, Arlington || Hamilton v Joaquin": {
   "address": "",
   "city": "Arlington",
@@ -1618,6 +1630,18 @@
   "stadium_id": null
  },
  "AT&T Stadium, Arlington || Wimberley v Carthage": {
+  "address": "",
+  "city": "Arlington",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.74728,
+  "lng": -97.09449,
+  "map_link": "",
+  "rules": 10,
+  "site": "AT&T Stadium, Arlington",
+  "stadium": "AT&T Stadium",
+  "stadium_id": null
+ },
+ "AT&T Stadium, Arlington || Windthorst v Bremond": {
   "address": "",
   "city": "Arlington",
   "how": "coordinates confirmed by hand",
