@@ -944,5 +944,16 @@
   "new": "Columbus 28, Yoakum 14",
   "at": "2026-12-11T20:29+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "6A D2",
+  "week": 5,
+  "team1": "Houston King",
+  "team2": "Austin Westlake",
+  "field": "score",
+  "old": "Houston King 7, Austin Westlake 10",
+  "new": "Houston King 30, Austin Westlake 27",
+  "at": "2026-12-12T10:44+00:00",
+  "status": "changed"
  }
 ]

@@ -2,9 +2,9 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-12T04:04+00:00",
-    "games": 688,
-    "played": 674,
+    "updated": "2026-12-12T10:44+00:00",
+    "games": 689,
+    "played": 675,
     "assigned": 680,
     "weeks": {
       "1": {
@@ -28,7 +28,7 @@
         "assigned": 20
       },
       "6": {
-        "games": 8,
+        "games": 9,
         "assigned": 0
       }
     }
@@ -15883,10 +15883,10 @@
       "round": "Semifinals",
       "chapter": "FTW",
       "team1": "Almeta Crawford",
-      "score1": null,
+      "score1": 40,
       "team2": "Boerne",
-      "score2": null,
-      "winner": null,
+      "score2": 34,
+      "winner": "Almeta Crawford",
       "site": "McLane Stadium - Baylor University",
       "lat": 31.5582,
       "lng": -97.11567,
@@ -15969,10 +15969,10 @@
       "round": "Semifinals",
       "chapter": "FTW",
       "team1": "Houston King",
-      "score1": 7,
+      "score1": 30,
       "team2": "Austin Westlake",
-      "score2": 10,
-      "winner": "Austin Westlake",
+      "score2": 27,
+      "winner": "Houston King",
       "site": "State Semi-Final @ Legacy Stadium Katy ISD",
       "lat": 29.80121,
       "lng": -95.80476,
@@ -16140,6 +16140,25 @@
       "city": "Arlington",
       "date": "2026-12-18",
       "time": "3:00 PM"
+    },
+    {
+      "year": 2026,
+      "classification": "5A D2",
+      "week": 6,
+      "round": "Championship",
+      "chapter": null,
+      "team1": "Mansfield Timberview",
+      "score1": null,
+      "team2": "Almeta Crawford",
+      "score2": null,
+      "winner": null,
+      "site": "AT&T Stadium, Arlington",
+      "lat": 32.74728,
+      "lng": -97.09449,
+      "stadium": "AT&T Stadium",
+      "city": "Arlington",
+      "date": "2026-12-18",
+      "time": "11:00 AM"
     },
     {
       "year": 2026,
