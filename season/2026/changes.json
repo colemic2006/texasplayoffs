@@ -944,38 +944,5 @@
   "new": "Columbus 28, Yoakum 14",
   "at": "2026-12-11T20:29+00:00",
   "status": "changed"
- },
- {
-  "classification": "2A D1",
-  "week": 6,
-  "team1": "Muenster",
-  "team2": "Shiner",
-  "field": "time",
-  "old": "3:00 PM",
-  "new": "3:30 PM",
-  "at": "2026-12-11T20:29+00:00",
-  "status": "changed"
- },
- {
-  "classification": "2A D2",
-  "week": 6,
-  "team1": "Windthorst",
-  "team2": "Bremond",
-  "field": "time",
-  "old": "7:00 PM",
-  "new": "1:00 PM",
-  "at": "2026-12-11T20:29+00:00",
-  "status": "changed"
- },
- {
-  "classification": "3A D1",
-  "week": 6,
-  "team1": "Gunter",
-  "team2": "Columbus",
-  "field": "time",
-  "old": "6:30 PM",
-  "new": "7:00 PM",
-  "at": "2026-12-12T01:37+00:00",
-  "status": "changed"
  }
 ]

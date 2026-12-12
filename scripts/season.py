@@ -377,7 +377,10 @@ def fill_sites(year, ws, placed):
             return datetime.date.fromisoformat(d[:10]) >= monday1 + datetime.timedelta(days=7 * (int(r['week']) - 1))
         except ValueError:
             return True
+    finals = (load_finals(year) or {}).get('games', {})
     for r, g in placed:
+        if r.get('week') and int(r['week']) == 6 and r.get('cls') in finals:
+            continue   # state finals: UIL's schedule (fill_finals), not MaxPreps
         if r['site'] and r['site'].lower().startswith('game details'):
             # raw card text from before sites were cleaned up
             ws[f'{COL["site"]}{r["row"]}'] = r['site'] = game_sites.clean_site(r['site']) or None
@@ -449,20 +452,24 @@ def fill_sites(year, ws, placed):
     return filled
 
 
-def fill_finals(year, ws):
-    """State championship site/date/kickoff from UIL's schedule page (season/<year>/state_finals.json),
-    written into blank cells of each week-6 game as soon as its matchup is in the workbook."""
+def load_finals(year):
     p = ROOT / 'season' / str(year) / 'state_finals.json'
-    if not p.exists():
+    return json.loads(p.read_text()) if p.exists() else None
+
+
+def fill_finals(year, ws):
+    """State championship site/date/kickoff from UIL's schedule page (season/<year>/state_finals.json).
+    UIL sets these months ahead, so they win over MaxPreps or anything typed in, on every run."""
+    sched = load_finals(year)
+    if not sched:
         return 0
-    sched = json.loads(p.read_text())
     filled = 0
     for r in read_rows(ws):
         if not (r['week'] and int(r['week']) == 6 and r['cls'] in sched['games']):
             continue
         date, time = sched['games'][r['cls']]
         for k, v in (('site', sched['site']), ('date', date), ('time', time)):
-            if not r[k]:
+            if r[k] != v:
                 ws[f'{COL[k]}{r["row"]}'] = v
                 filled += 1
     return filled
@@ -713,8 +720,8 @@ def log_changes(year, games):
     stamp = now_iso()
     for g in games:
         old = before.get(game_key(g))
-        if not old:
-            continue
+        if not old or g['week'] == 6:
+            continue   # state finals are set by UIL months ahead: no change alerts
         if old.get('score1') is not None and (old['score1'], old['score2']) != (g['score1'], g['score2']):
             # same team order as before (game_key ignores order)
             o1, o2 = (old['score1'], old['score2']) if old['team1'] == g['team1'] else (old['score2'], old['score1'])

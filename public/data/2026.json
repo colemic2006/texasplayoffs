@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-12T01:39+00:00",
+    "updated": "2026-12-12T04:01+00:00",
     "games": 685,
     "played": 667,
     "assigned": 680,
@@ -16060,17 +16060,8 @@
       "stadium": "AT&T Stadium",
       "city": "Arlington",
       "date": "2026-12-17",
-      "time": "3:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51",
-      "changes": [
-        {
-          "field": "time",
-          "old": "3:00 PM",
-          "new": "3:30 PM",
-          "at": "2026-12-11T20:29+00:00",
-          "status": "changed"
-        }
-      ]
+      "time": "3:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51"
     },
     {
       "year": 2026,
@@ -16089,17 +16080,8 @@
       "stadium": "AT&T Stadium",
       "city": "Arlington",
       "date": "2026-12-16",
-      "time": "1:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa",
-      "changes": [
-        {
-          "field": "time",
-          "old": "7:00 PM",
-          "new": "1:00 PM",
-          "at": "2026-12-11T20:29+00:00",
-          "status": "changed"
-        }
-      ]
+      "time": "7:00 PM",
+      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa"
     },
     {
       "year": 2026,
@@ -16119,16 +16101,7 @@
       "city": "Arlington",
       "date": "2026-12-17",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-gunter/12-17-2026/?c=f7ab2f1f-8a92-41eb-8642-c692d72adbc1",
-      "changes": [
-        {
-          "field": "time",
-          "old": "6:30 PM",
-          "new": "7:00 PM",
-          "at": "2026-12-12T01:37+00:00",
-          "status": "changed"
-        }
-      ]
+      "mp_url": "https://www.maxpreps.com/tx/football/game/columbus-vs-gunter/12-17-2026/?c=f7ab2f1f-8a92-41eb-8642-c692d72adbc1"
     }
   ]
 }
