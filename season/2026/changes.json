@@ -966,5 +966,16 @@
   "new": "1:00 PM",
   "at": "2026-12-11T20:29+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "3A D1",
+  "week": 6,
+  "team1": "Gunter",
+  "team2": "Columbus",
+  "field": "time",
+  "old": "6:30 PM",
+  "new": "7:00 PM",
+  "at": "2026-12-12T01:37+00:00",
+  "status": "changed"
  }
 ]

@@ -327,6 +327,36 @@ def stale_matchup(rows, cls, g):
     return False
 
 
+def fix_eliminated(ws, rows):
+    """A game not played yet that still lists a team that already lost an earlier round (MaxPreps
+    sets up the next round's slot before the game feeding it is played): that slot belongs to the
+    team that beat them, so put the winner in its place."""
+    fixed = 0
+    for r in rows:
+        if not r['week'] or r['score1'] is not None or r['score2'] is not None:
+            continue
+        for side in (1, 2):
+            key = r[f'key{side}']
+            if not key:
+                continue
+            for p in rows:
+                if (p['cls'] != r['cls'] or not p['week'] or int(p['week']) >= int(r['week'])
+                        or p['score1'] is None or p['score2'] is None or p['score1'] == p['score2']):
+                    continue
+                won = 1 if p['score1'] > p['score2'] else 2
+                if p[f'key{3 - won}'] == key and p[f'key{won}']:
+                    other = r[f'key{3 - side}']
+                    if p[f'key{won}'] == other:
+                        break
+                    print(f"  ! {r['cls']} wk{r['week']} row {r['row']}: {r[f'team{side}']} lost in wk{p['week']}; "
+                          f"replaced with {p[f'team{won}']}")
+                    for k, v in ((f'team{side}', p[f'team{won}']), (f'key{side}', p[f'key{won}'])):
+                        ws[f'{COL[k]}{r["row"]}'] = r[k] = v
+                    fixed += 1
+                    break
+    return fixed
+
+
 def fill_sites(year, ws, placed):
     """Fill Site/Date cells from MaxPreps details cards. A card is read again on each run (at
     most every 10 minutes) until the game has a site, a set date and a kickoff time. A site typed in by hand is kept; the
@@ -612,6 +642,7 @@ def prefill(year):
                 updated += 1
             elif before != (s1, s2):
                 conflicts.append(f'row {r["row"]} {cls} wk{g["week"]}: workbook {r["team1"]} {before[0]}-{before[1]} {r["team2"]}, UIL {s1}-{s2}')
+    updated += fix_eliminated(ws, read_rows(ws))
     sited = fill_sites(year, ws, placed) + fill_finals(year, ws)
     scores_path(year).write_text(json.dumps(FILLED_SCORES, indent=1, sort_keys=True) + '\n')
     if added or updated or renamed or answered or sited or review != old_review:
