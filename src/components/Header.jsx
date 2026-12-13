@@ -1,4 +1,5 @@
 import React from 'react'
+import ChristmasLights from './ChristmasLights'
 
 export default function Header({ yearData, year }) {
   const chapters = yearData?.chapters || []
@@ -33,6 +34,7 @@ export default function Header({ yearData, year }) {
       <div style={{ display:'flex', alignItems:'center', gap:18, marginBottom:10 }}>
       <img className="header-logo" src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width={104} height={96}
            style={{ flexShrink:0, display:'block' }} />
+      <ChristmasLights>
       <h1 className="header-title" style={{
         fontFamily: "'Bebas Neue', sans-serif", fontSize: 56, lineHeight: 0.95,
         letterSpacing: 1.5, margin: 0
@@ -40,6 +42,7 @@ export default function Header({ yearData, year }) {
         Texas Playoffs<br />
         <span style={{ color: 'var(--gold)' }}>Chapter Tracker</span>
       </h1>
+      </ChristmasLights>
       </div>
 
       <p className="header-subtitle" style={{
