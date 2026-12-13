@@ -7926,7 +7926,7 @@
       "classification": "1A D1",
       "week": 6,
       "round": "State Final",
-      "chapter": "PVC",
+      "chapter": "FTW",
       "team1": "McLean",
       "score1": 100,
       "team2": "Milford",
@@ -8364,7 +8364,7 @@
     },
     {
       "code": "FTW",
-      "total": 73,
+      "total": 74,
       "weeks": {
         "1": {
           "total": 37,
@@ -8418,12 +8418,13 @@
           }
         },
         "6": {
-          "total": 4,
+          "total": 5,
           "classifications": {
             "6A D2": 1,
             "4A D1": 1,
             "3A D2": 1,
-            "2A D2": 1
+            "2A D2": 1,
+            "1A D1": 1
           }
         },
         "5": {
@@ -9199,7 +9200,7 @@
     },
     {
       "code": "PVC",
-      "total": 16,
+      "total": 15,
       "weeks": {
         "2": {
           "total": 4,
@@ -9223,12 +9224,6 @@
           }
         },
         "4": {
-          "total": 1,
-          "classifications": {
-            "1A D1": 1
-          }
-        },
-        "6": {
           "total": 1,
           "classifications": {
             "1A D1": 1
