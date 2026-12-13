@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-13T18:05+00:00",
+    "updated": "2026-12-13T21:28+00:00",
     "games": 692,
     "played": 680,
     "assigned": 692,
@@ -112,7 +112,7 @@
     {
       "code": "SAT",
       "name": "San Antonio",
-      "total": 77,
+      "total": 76,
       "weeks": {
         "1": {
           "total": 46,
@@ -164,9 +164,8 @@
           }
         },
         "6": {
-          "total": 2,
+          "total": 1,
           "classifications": {
-            "2A D1": 1,
             "3A D2": 1
           }
         }
@@ -895,7 +894,7 @@
     {
       "code": "CTX",
       "name": "Central Texas",
-      "total": 4,
+      "total": 5,
       "weeks": {
         "1": {
           "total": 3,
@@ -909,6 +908,12 @@
           "total": 1,
           "classifications": {
             "3A D1": 1
+          }
+        },
+        "6": {
+          "total": 1,
+          "classifications": {
+            "2A D1": 1
           }
         }
       }
@@ -16095,7 +16100,7 @@
       "classification": "2A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": "SAT",
+      "chapter": "CTX",
       "team1": "Muenster",
       "score1": null,
       "team2": "Shiner",
