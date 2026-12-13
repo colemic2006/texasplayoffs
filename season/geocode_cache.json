@@ -1137,6 +1137,18 @@
   "stadium": "AT&T Stadium",
   "stadium_id": null
  },
+ "AT&T Stadium, Arlington || Allen v Katy High": {
+  "address": "",
+  "city": "Arlington",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.74728,
+  "lng": -97.09449,
+  "map_link": "",
+  "rules": 10,
+  "site": "AT&T Stadium, Arlington",
+  "stadium": "AT&T Stadium",
+  "stadium_id": null
+ },
  "AT&T Stadium, Arlington || Anna v Tyler Chapel Hill": {
   "address": "",
   "city": "Arlington",
@@ -1449,6 +1461,18 @@
   "stadium": "AT&T Stadium",
   "stadium_id": null
  },
+ "AT&T Stadium, Arlington || Lindale v Stephenville": {
+  "address": "",
+  "city": "Arlington",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.74728,
+  "lng": -97.09449,
+  "map_link": "",
+  "rules": 10,
+  "site": "AT&T Stadium, Arlington",
+  "stadium": "AT&T Stadium",
+  "stadium_id": null
+ },
  "AT&T Stadium, Arlington || Malakoff v Columbus": {
   "address": "",
   "city": "Arlington",
@@ -1522,6 +1546,18 @@
   "stadium_id": null
  },
  "AT&T Stadium, Arlington || North Crowley v Austin Westlake": {
+  "address": "",
+  "city": "Arlington",
+  "how": "coordinates confirmed by hand",
+  "lat": 32.74728,
+  "lng": -97.09449,
+  "map_link": "",
+  "rules": 10,
+  "site": "AT&T Stadium, Arlington",
+  "stadium": "AT&T Stadium",
+  "stadium_id": null
+ },
+ "AT&T Stadium, Arlington || North Crowley v Houston King": {
   "address": "",
   "city": "Arlington",
   "how": "coordinates confirmed by hand",
