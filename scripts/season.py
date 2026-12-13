@@ -249,6 +249,31 @@ def score_text(r, s1, s2):
     return f"{r['team1']} {s1}, {r['team2']} {s2}"
 
 
+def in_progress(r, hours=3.5):
+    """True while a game may still be being played: from kickoff (Texas time) until a few hours later,
+    or all of its day when the kickoff time isn't known. MaxPreps' bracket shows live scores, and a
+    halftime score must not be taken as the final one (it would advance the wrong team)."""
+    if not r.get('date'):
+        return False
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo('America/Chicago')
+    now = datetime.datetime.now(tz)
+    try:
+        day = datetime.date.fromisoformat(str(r['date'])[:10])
+    except ValueError:
+        return False
+    t = None
+    if r.get('time'):
+        try:
+            t = datetime.datetime.strptime(str(r['time']).strip().upper().replace('.', ''), '%I:%M %p').time()
+        except ValueError:
+            t = None
+    if t is None:
+        return now.date() == day
+    kick = datetime.datetime.combine(day, t, tz)
+    return kick - datetime.timedelta(minutes=15) <= now < kick + datetime.timedelta(hours=hours)
+
+
 def set_score(year, ws, r, s1, s2, source_label):
     """Fill or correct a game's score from the source. Returns True when the workbook changed."""
     key = f"{r['cls']}|{r['key1']}|{r['key2']}"
@@ -644,13 +669,17 @@ def prefill(year):
             s1, s2 = (g['score1'], g['score2']) if straight else (g['score2'], g['score1'])
             if s1 is None:
                 continue
+            if in_progress(r):
+                print(f'  ~ {cls} wk{g["week"]} {r["team1"]} v {r["team2"]}: {s1}-{s2} looks like a live score; waiting for the final')
+                continue
             before = (r['score1'], r['score2'])
             if set_score(year, ws, r, s1, s2, 'bracket'):
                 updated += 1
             elif before != (s1, s2):
                 conflicts.append(f'row {r["row"]} {cls} wk{g["week"]}: workbook {r["team1"]} {before[0]}-{before[1]} {r["team2"]}, UIL {s1}-{s2}')
-    updated += fix_eliminated(ws, read_rows(ws))
     sited = fill_sites(year, ws, placed) + fill_finals(year, ws)
+    # after the cards too: a final score often arrives from a MaxPreps card, not the bracket page
+    updated += fix_eliminated(ws, read_rows(ws))
     scores_path(year).write_text(json.dumps(FILLED_SCORES, indent=1, sort_keys=True) + '\n')
     if added or updated or renamed or answered or sited or review != old_review:
         write_review(wb, year, review)
