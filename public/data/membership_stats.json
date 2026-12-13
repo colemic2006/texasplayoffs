@@ -114,8 +114,8 @@
   "FTW": {
    "members": 594,
    "season_games": 74,
-   "hist_games": 672,
-   "late_games": 101,
+   "hist_games": 673,
+   "late_games": 102,
    "schools": 109,
    "counties": 14
   },
@@ -138,8 +138,8 @@
   "PVC": {
    "members": 43,
    "season_games": 2,
-   "hist_games": 51,
-   "late_games": 3,
+   "hist_games": 50,
+   "late_games": 2,
    "schools": 18,
    "counties": 7
   },
