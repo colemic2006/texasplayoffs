@@ -2,10 +2,10 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-13T02:25+00:00",
+    "updated": "2026-12-13T18:05+00:00",
     "games": 692,
     "played": 680,
-    "assigned": 680,
+    "assigned": 692,
     "weeks": {
       "1": {
         "games": 352,
@@ -29,7 +29,7 @@
       },
       "6": {
         "games": 12,
-        "assigned": 0
+        "assigned": 12
       }
     }
   },
@@ -37,7 +37,7 @@
     {
       "code": "HOU",
       "name": "Houston",
-      "total": 136,
+      "total": 139,
       "weeks": {
         "1": {
           "total": 62,
@@ -98,13 +98,21 @@
             "4A D2": 1,
             "6A D1": 1
           }
+        },
+        "6": {
+          "total": 3,
+          "classifications": {
+            "4A D1": 1,
+            "5A D1": 1,
+            "5A D2": 1
+          }
         }
       }
     },
     {
       "code": "SAT",
       "name": "San Antonio",
-      "total": 75,
+      "total": 77,
       "weeks": {
         "1": {
           "total": 46,
@@ -154,13 +162,20 @@
             "3A D1": 1,
             "5A D1": 1
           }
+        },
+        "6": {
+          "total": 2,
+          "classifications": {
+            "2A D1": 1,
+            "3A D2": 1
+          }
         }
       }
     },
     {
       "code": "FTW",
       "name": "Fort Worth",
-      "total": 72,
+      "total": 74,
       "weeks": {
         "1": {
           "total": 33,
@@ -224,6 +239,13 @@
             "5A D2": 2,
             "6A D1": 1,
             "6A D2": 2
+          }
+        },
+        "6": {
+          "total": 2,
+          "classifications": {
+            "2A D2": 1,
+            "6A D1": 1
           }
         }
       }
@@ -298,7 +320,7 @@
     {
       "code": "TYL",
       "name": "Tyler",
-      "total": 60,
+      "total": 62,
       "weeks": {
         "1": {
           "total": 30,
@@ -356,13 +378,20 @@
           "classifications": {
             "4A D2": 1
           }
+        },
+        "6": {
+          "total": 2,
+          "classifications": {
+            "4A D2": 1,
+            "6A D2": 1
+          }
         }
       }
     },
     {
       "code": "SPC",
       "name": "South Plains",
-      "total": 50,
+      "total": 51,
       "weeks": {
         "1": {
           "total": 25,
@@ -412,6 +441,12 @@
           "total": 1,
           "classifications": {
             "2A D2": 1
+          }
+        },
+        "6": {
+          "total": 1,
+          "classifications": {
+            "1A D2": 1
           }
         }
       }
@@ -612,7 +647,7 @@
     {
       "code": "CSC",
       "name": "College Station",
-      "total": 22,
+      "total": 23,
       "weeks": {
         "1": {
           "total": 9,
@@ -654,6 +689,12 @@
           "classifications": {
             "3A D1": 1,
             "4A D1": 1
+          }
+        },
+        "6": {
+          "total": 1,
+          "classifications": {
+            "3A D1": 1
           }
         }
       }
@@ -732,7 +773,7 @@
     {
       "code": "AMA",
       "name": "Amarillo",
-      "total": 10,
+      "total": 11,
       "weeks": {
         "1": {
           "total": 7,
@@ -759,6 +800,12 @@
           "total": 1,
           "classifications": {
             "2A D1": 1
+          }
+        },
+        "6": {
+          "total": 1,
+          "classifications": {
+            "1A D1": 1
           }
         }
       }
@@ -16008,7 +16055,7 @@
       "classification": "1A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "AMA",
       "team1": "Jayton",
       "score1": null,
       "team2": "Gordon",
@@ -16028,7 +16075,7 @@
       "classification": "1A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "SPC",
       "team1": "Motley County",
       "score1": null,
       "team2": "Strawn",
@@ -16048,7 +16095,7 @@
       "classification": "2A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "SAT",
       "team1": "Muenster",
       "score1": null,
       "team2": "Shiner",
@@ -16068,7 +16115,7 @@
       "classification": "2A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Windthorst",
       "score1": null,
       "team2": "Bremond",
@@ -16088,7 +16135,7 @@
       "classification": "3A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "CSC",
       "team1": "Gunter",
       "score1": null,
       "team2": "Columbus",
@@ -16108,7 +16155,7 @@
       "classification": "3A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "SAT",
       "team1": "Canadian",
       "score1": null,
       "team2": "Jefferson",
@@ -16127,7 +16174,7 @@
       "classification": "4A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Lindale",
       "score1": null,
       "team2": "Stephenville",
@@ -16146,7 +16193,7 @@
       "classification": "4A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "Brock",
       "score1": null,
       "team2": "Robinson",
@@ -16165,7 +16212,7 @@
       "classification": "5A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Frisco Lone Star",
       "score1": null,
       "team2": "Comal Smithson Valley",
@@ -16184,7 +16231,7 @@
       "classification": "5A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "HOU",
       "team1": "Mansfield Timberview",
       "score1": null,
       "team2": "Almeta Crawford",
@@ -16203,7 +16250,7 @@
       "classification": "6A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "FTW",
       "team1": "Allen",
       "score1": null,
       "team2": "Katy High",
@@ -16222,7 +16269,7 @@
       "classification": "6A D2",
       "week": 6,
       "round": "Championship",
-      "chapter": null,
+      "chapter": "TYL",
       "team1": "North Crowley",
       "score1": null,
       "team2": "Houston King",

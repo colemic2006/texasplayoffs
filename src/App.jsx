@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import Header from './components/Header'
 import Nav from './components/Nav'
 import ChapterDashboard from './components/ChapterDashboard'
+import ChampionshipNote from './components/ChampionshipNote'
 import BracketViewer from './components/BracketViewer'
 import ChapterTravel from './components/ChapterTravel'
 import SchoolTravel from './components/SchoolTravel'
@@ -156,6 +157,7 @@ export default function App() {
             {!loading && !error && yearData && (
               <>
                 {page === 'chapters' && <MissingGames data={yearData} onSubmit={() => setPage('submit')} />}
+                {page === 'chapters' && <ChampionshipNote data={yearData} year={year} />}
                 {page === 'chapters' && <SeasonBanner data={yearData} year={year} />}
                 {page === 'chapters' && <RecentChanges data={yearData} />}
                 {page === 'chapters' && <TeamSearch data={yearData} year={year} allData={data} years={YEARS} loadAllYears={loadAllYears} />}
