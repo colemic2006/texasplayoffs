@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-13T21:28+00:00",
+    "updated": "2026-12-14T02:52+00:00",
     "games": 692,
     "played": 680,
     "assigned": 692,
@@ -16113,7 +16113,8 @@
       "city": "Arlington",
       "date": "2026-12-17",
       "time": "3:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/muenster-vs-shiner/12-17-2026/?c=f568e92a-83eb-4d28-a873-8236a3a7ca51",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -16133,7 +16134,8 @@
       "city": "Arlington",
       "date": "2026-12-16",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/bremond-vs-windthorst/12-16-2026/?c=54fa0d6c-bd68-432d-9f77-0c8c534e44fa",
+      "uil_pick": true
     },
     {
       "year": 2026,
