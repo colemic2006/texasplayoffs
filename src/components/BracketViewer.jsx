@@ -407,7 +407,7 @@ export function GameMap({ markers }) {
         const mapsUrl = stadium?.map_link || `https://www.google.com/maps?q=${lat},${lng}`
         const popup = `
           <div style="font-family:monospace;font-size:12px;min-width:180px">
-            <div style="font-weight:600;margin-bottom:4px">${game.classification}</div>
+            <div style="font-weight:600;margin-bottom:4px">${game.classification}${game.round ? ` · ${game.round}` : ''}</div>
             <div>${game.team1} <strong>${game.score1 ?? ''}</strong></div>
             <div>${game.team2} <strong>${game.score2 ?? ''}</strong></div>
             ${placeName(game, stadium) ? `<div style="margin-top:6px;font-size:11px;color:#666">${placeName(game, stadium)}</div>` : ''}

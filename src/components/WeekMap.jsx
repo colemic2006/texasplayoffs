@@ -27,9 +27,11 @@ export default function WeekMap({ data }) {
   // open on the latest week that has games
   useEffect(() => { setWeek(currentWeek(games, weeks)) }, [weeks])
 
-  const roundGames = games.filter(g => g.week === week)
+  const allWeeks = week === 'all'   // the whole season so far, e.g. every site one chapter has worked
+  const roundGames = allWeeks ? games : games.filter(g => g.week === week)
   // game days this week (Thu/Fri/Sat usually), in date order, with TBD last
   const days = useMemo(() => {
+    if (allWeeks) return []
     const n = {}
     roundGames.filter(g => !uilOnly || g.uil_pick).forEach(g => { const k = dayKey(g); n[k] = (n[k] || 0) + 1 })
     return Object.entries(n).sort((a, b) => a[0] === 'tbd' ? 1 : b[0] === 'tbd' ? -1 : a[0].localeCompare(b[0]))
@@ -80,16 +82,18 @@ export default function WeekMap({ data }) {
       <div style={{ display:'flex', alignItems:'baseline', justifyContent:'space-between', flexWrap:'wrap', gap:8, marginBottom:10 }}>
         <div>
           <div style={{ fontFamily:'var(--mono)', fontSize:10, letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--mid)', marginBottom:4 }}>
-            This Week's Game Sites
+            {allWeeks ? "This Season's Game Sites" : "This Week's Game Sites"}
           </div>
           <div className="card-title" style={{ fontFamily:"'Bebas Neue', sans-serif", fontSize:26, color:'var(--ink)' }}>
-            {weekLabel(week, ROUND_NAMES[week])} · Week {week}{day !== 'all' ? ` · ${dayLabel(day)}` : ''}{uilOnly ? ' · UIL picks' : ''}{picked.length ? ` · ${picked.map(label).join(' + ')}` : ''} · {markers.length} of {weekGames.length} sites on the map
+            {allWeeks ? `${data.year} · All weeks` : `${weekLabel(week, ROUND_NAMES[week])} · Week ${week}`}{day !== 'all' ? ` · ${dayLabel(day)}` : ''}{uilOnly ? ' · UIL picks' : ''}{picked.length ? ` · ${picked.map(label).join(' + ')}` : ''} · {markers.length} of {weekGames.length} sites on the map
           </div>
         </div>
         <div style={{ display:'flex', gap:4, flexWrap:'wrap' }}>
           {roundsToShow(weeks, isInProgress(data)).map(w => weeks.includes(w)
             ? <button key={w} onClick={() => { setWeek(w); setDay('all') }} style={chip(week === w)}>{weekLabel(w, ROUND_NAMES[w])}</button>
             : <button key={w} disabled title={UPCOMING_TIP} style={upcomingBtn(chip(false))}>{weekLabel(w, ROUND_NAMES[w])}</button>)}
+          <button onClick={() => { setWeek('all'); setDay('all') }} title="Every game site so far this season; pick a chapter below to see everywhere it worked"
+            style={chip(allWeeks)}>All weeks</button>
         </div>
       </div>
       <div style={{ display:'flex', alignItems:'center', gap:4, flexWrap:'wrap', marginBottom:10 }}>
