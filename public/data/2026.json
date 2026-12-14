@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-14T02:52+00:00",
+    "updated": "2026-12-14T05:29+00:00",
     "games": 692,
     "played": 680,
     "assigned": 692,
@@ -4796,12 +4796,8 @@
       "score2": 0,
       "winner": "Canyon West Plains",
       "site": "Astound Broadband Stadium, Midland",
-      "lat": 31.96078,
-      "lng": -102.14848,
-      "venue": [
-        31.98925,
-        -102.15394
-      ],
+      "lat": 31.98925,
+      "lng": -102.15394,
       "stadium": "Astound Broadband Stadium",
       "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
       "city": "Midland",
@@ -8492,12 +8488,8 @@
       "score2": 24,
       "winner": "Midland High",
       "site": "Astound Broadband Stadium, Midland",
-      "lat": 31.96078,
-      "lng": -102.14848,
-      "venue": [
-        31.98925,
-        -102.15394
-      ],
+      "lat": 31.98925,
+      "lng": -102.15394,
       "stadium": "Astound Broadband Stadium",
       "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
       "city": "Midland",
@@ -9030,12 +9022,8 @@
       "score2": 47,
       "winner": "Milford",
       "site": "Bob and Norma Cervetto Stadium, Dublin",
-      "lat": 32.08613,
-      "lng": -98.34223,
-      "venue": [
-        32.0867,
-        -98.3215
-      ],
+      "lat": 32.0867,
+      "lng": -98.3215,
       "stadium": "Bob and Norma Cervetto Stadium",
       "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
       "city": "Dublin",
@@ -9513,12 +9501,8 @@
       "score2": 28,
       "winner": "De Leon",
       "site": "Cervetto Stadium, Dublin",
-      "lat": 32.08613,
-      "lng": -98.34223,
-      "venue": [
-        32.0867,
-        -98.3215
-      ],
+      "lat": 32.0867,
+      "lng": -98.3215,
       "stadium": "Bob and Norma Cervetto Stadium",
       "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
       "city": "Dublin",
@@ -10775,12 +10759,8 @@
       "score2": 42,
       "winner": "Decatur",
       "site": "Astound Broadband Stadium, Midland",
-      "lat": 31.96078,
-      "lng": -102.14848,
-      "venue": [
-        31.98925,
-        -102.15394
-      ],
+      "lat": 31.98925,
+      "lng": -102.15394,
       "stadium": "Astound Broadband Stadium",
       "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
       "city": "Midland",
@@ -11163,12 +11143,8 @@
       "score2": 14,
       "winner": "Lubbock Liberty",
       "site": "Astound Broadband Stadium, Midland",
-      "lat": 31.96078,
-      "lng": -102.14848,
-      "venue": [
-        31.98925,
-        -102.15394
-      ],
+      "lat": 31.98925,
+      "lng": -102.15394,
       "stadium": "Astound Broadband Stadium",
       "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
       "city": "Midland",
@@ -12771,12 +12747,8 @@
       "score2": 55,
       "winner": "Southlake Carroll",
       "site": "Astound Broadband Stadium, Midland",
-      "lat": 31.96078,
-      "lng": -102.14848,
-      "venue": [
-        31.98925,
-        -102.15394
-      ],
+      "lat": 31.98925,
+      "lng": -102.15394,
       "stadium": "Astound Broadband Stadium",
       "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
       "city": "Midland",

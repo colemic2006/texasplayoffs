@@ -3314,79 +3314,76 @@
   "stadium_id": 521
  },
  "Astound Broadband Stadium, Midland || Canyon West Plains v El Paso Ysleta": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
+  "address": "",
   "city": "Midland",
-  "how": "stadium",
-  "lat": 31.96078,
-  "lng": -102.14848,
-  "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
-  "rules": 10,
-  "site": "Astound Broadband Stadium, Midland",
-  "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
- },
- "Astound Broadband Stadium, Midland || El Paso Andress v Decatur": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
-  "city": "Midland",
-  "how": "stadium",
-  "lat": 31.96078,
-  "link_tried": true,
-  "lng": -102.14848,
-  "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
-  "rules": 10,
-  "site": "Astound Broadband Stadium, Midland",
-  "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
- },
- "Astound Broadband Stadium, Midland || Fort Worth Arlington Heights v Amarillo High": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
-  "city": "Midland",
-  "how": "stadium (map link)",
+  "how": "coordinates confirmed by hand",
   "lat": 31.98925,
   "lng": -102.15394,
   "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
   "rules": 10,
   "site": "Astound Broadband Stadium, Midland",
   "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
+  "stadium_id": null
+ },
+ "Astound Broadband Stadium, Midland || El Paso Andress v Decatur": {
+  "address": "",
+  "city": "Midland",
+  "how": "coordinates confirmed by hand",
+  "lat": 31.98925,
+  "lng": -102.15394,
+  "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
+  "rules": 10,
+  "site": "Astound Broadband Stadium, Midland",
+  "stadium": "Astound Broadband Stadium",
+  "stadium_id": null
+ },
+ "Astound Broadband Stadium, Midland || Fort Worth Arlington Heights v Amarillo High": {
+  "address": "",
+  "city": "Midland",
+  "how": "coordinates confirmed by hand",
+  "lat": 31.98925,
+  "lng": -102.15394,
+  "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
+  "rules": 10,
+  "site": "Astound Broadband Stadium, Midland",
+  "stadium": "Astound Broadband Stadium",
+  "stadium_id": null
  },
  "Astound Broadband Stadium, Midland || Lubbock Liberty v Monahans": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
+  "address": "",
   "city": "Midland",
-  "how": "stadium",
-  "lat": 31.96078,
-  "link_tried": true,
-  "lng": -102.14848,
+  "how": "coordinates confirmed by hand",
+  "lat": 31.98925,
+  "lng": -102.15394,
   "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
   "rules": 10,
   "site": "Astound Broadband Stadium, Midland",
   "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
+  "stadium_id": null
  },
  "Astound Broadband Stadium, Midland || Midland High v El Paso Franklin": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
+  "address": "",
   "city": "Midland",
-  "how": "stadium",
-  "lat": 31.96078,
-  "lng": -102.14848,
+  "how": "coordinates confirmed by hand",
+  "lat": 31.98925,
+  "lng": -102.15394,
   "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
   "rules": 10,
   "site": "Astound Broadband Stadium, Midland",
   "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
+  "stadium_id": null
  },
  "Astound Broadband Stadium, Midland || Midland High v Southlake Carroll": {
-  "address": "Tradewinds Blvd, Midland, Texas 79706",
+  "address": "",
   "city": "Midland",
-  "how": "stadium",
-  "lat": 31.96078,
-  "link_tried": true,
-  "lng": -102.14848,
+  "how": "coordinates confirmed by hand",
+  "lat": 31.98925,
+  "lng": -102.15394,
   "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
   "rules": 10,
   "site": "Astound Broadband Stadium, Midland",
   "stadium": "Astound Broadband Stadium",
-  "stadium_id": 521
+  "stadium_id": null
  },
  "Astound Broadband Stadium, Midland || Midland v El Paso Franklin": {
   "address": "Tradewinds Blvd, Midland, Texas 79706",
@@ -4871,29 +4868,28 @@
   "stadium_id": 161
  },
  "Bob and Norma Cervetto Stadium, Dublin || Newcastle v Milford": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (town only)",
-  "lat": 32.08613,
-  "link_tried": true,
-  "lng": -98.34223,
+  "how": "coordinates confirmed by hand",
+  "lat": 32.0867,
+  "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Bob and Norma Cervetto Stadium, Dublin",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Bob and Norma Cervetto Stadium, Dublin, TX || Strawn v Zephyr": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (map link)",
+  "how": "coordinates confirmed by hand",
   "lat": 32.0867,
   "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Bob and Norma Cervetto Stadium, Dublin, TX",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Bobcat Stadium (Texas State), San Marcos || Austin Lake Travis v San Antonio Johnson": {
   "address": "",
@@ -6772,42 +6768,40 @@
   "stadium_id": 169
  },
  "Cervetto Stadium, Dublin || Axtell v De Leon": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (town only)",
-  "lat": 32.08613,
-  "link_tried": true,
-  "lng": -98.34223,
+  "how": "coordinates confirmed by hand",
+  "lat": 32.0867,
+  "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Cervetto Stadium, Dublin",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Cervetto Stadium, Dublin || Goldthwaite v Santo": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (map link)",
+  "how": "coordinates confirmed by hand",
   "lat": 32.0867,
   "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Cervetto Stadium, Dublin",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Cervetto Stadium, Dublin || Santo v Miles": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (map link)",
+  "how": "coordinates confirmed by hand",
   "lat": 32.0867,
-  "link_tried": true,
   "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Cervetto Stadium, Dublin",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Challenger Stadium || Clear Falls v Houston King": {
   "address": "",
@@ -10762,17 +10756,16 @@
   "stadium_id": 3542
  },
  "Dublin's Cervetto Stadium || Paradise v Llano": {
-  "address": "2233 Hwy 6, Dublin, Texas 76446",
+  "address": "",
   "city": "Dublin",
-  "how": "stadium (map link)",
+  "how": "coordinates confirmed by hand",
   "lat": 32.0867,
-  "link_tried": true,
   "lng": -98.3215,
   "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
   "rules": 10,
   "site": "Dublin's Cervetto Stadium",
   "stadium": "Bob and Norma Cervetto Stadium",
-  "stadium_id": 3542
+  "stadium_id": null
  },
  "Duncanville High School || Duncanville v Hutto": {
   "address": "900 W. Camp Wisdom Rd, Duncanville, Texas 75116",

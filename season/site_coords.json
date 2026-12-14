@@ -36,6 +36,14 @@
   "source": "same spot as AT&T Stadium, Arlington on other mapped games",
   "stadium": "AT&T Stadium"
  },
+ "Astound Broadband Stadium, Midland": {
+  "city": "Midland",
+  "lat": 31.98925,
+  "lng": -102.15394,
+  "map_link": "https://goo.gl/maps/2xizkpWLXy9xkYWw9",
+  "stadium": "Astound Broadband Stadium",
+  "source": "Astound Broadband Stadium, 801 N Loop 250 W, Midland (OpenStreetMap); the same pin as its 2022-2024 games. Owner asked to fix the pin"
+ },
  "Beaumon Doggett Family Stadium": {
   "city": "Beaumont",
   "lat": 30.02431,
@@ -73,6 +81,22 @@
   "source": "same spot as Birdville Fine Arts and Athletics Complex on other mapped games",
   "stadium": "Birdville Fine Arts and Athletics Complex"
  },
+ "Bob and Norma Cervetto Stadium, Dublin": {
+  "city": "Dublin",
+  "lat": 32.0867,
+  "lng": -98.3215,
+  "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
+  "stadium": "Bob and Norma Cervetto Stadium",
+  "source": "Bob and Norma Cervetto Field, Dublin secondary campus, 2233 E Hwy 6 (OpenStreetMap); the same pin as its 2022-2025 games. Owner asked to fix the pin"
+ },
+ "Bob and Norma Cervetto Stadium, Dublin, TX": {
+  "city": "Dublin",
+  "lat": 32.0867,
+  "lng": -98.3215,
+  "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
+  "stadium": "Bob and Norma Cervetto Stadium",
+  "source": "Bob and Norma Cervetto Field, Dublin secondary campus, 2233 E Hwy 6 (OpenStreetMap); the same pin as its 2022-2025 games. Owner asked to fix the pin"
+ },
  "Bobcat Stadium (Texas State), San Marcos": {
   "city": "San Marcos",
   "lat": 29.8907,
@@ -107,6 +131,14 @@
   "lng": -97.65954,
   "source": "same spot as Cabaniss Athletic Complex, Corpus Christi on other mapped games",
   "stadium": "Cabaniss Athletic Complex"
+ },
+ "Cervetto Stadium, Dublin": {
+  "city": "Dublin",
+  "lat": 32.0867,
+  "lng": -98.3215,
+  "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
+  "stadium": "Bob and Norma Cervetto Stadium",
+  "source": "Bob and Norma Cervetto Field, Dublin secondary campus, 2233 E Hwy 6 (OpenStreetMap); the same pin as its 2022-2025 games. Owner asked to fix the pin"
  },
  "Childress High School": {
   "city": "Childress",
@@ -194,6 +226,14 @@
   "lng": -98.65321,
   "source": "Same spot as Dub Farris Athletic Complex (Farris Stadium), already mapped for other San Antonio games; MaxPreps misspells it",
   "stadium": "Dub Farris Athletic Complex"
+ },
+ "Dublin's Cervetto Stadium": {
+  "city": "Dublin",
+  "lat": 32.0867,
+  "lng": -98.3215,
+  "map_link": "https://goo.gl/maps/SnMek5KYTMWGGttj8",
+  "stadium": "Bob and Norma Cervetto Stadium",
+  "source": "Bob and Norma Cervetto Field, Dublin secondary campus, 2233 E Hwy 6 (OpenStreetMap); the same pin as its 2022-2025 games. Owner asked to fix the pin"
  },
  "E. H. Hanby Stadium, Mesquite": {
   "city": "Mesquite",
