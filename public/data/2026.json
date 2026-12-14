@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-14T05:29+00:00",
+    "updated": "2026-12-14T21:04+00:00",
     "games": 692,
     "played": 680,
     "assigned": 692,
@@ -174,7 +174,7 @@
     {
       "code": "FTW",
       "name": "Fort Worth",
-      "total": 74,
+      "total": 75,
       "weeks": {
         "1": {
           "total": 33,
@@ -241,9 +241,10 @@
           }
         },
         "6": {
-          "total": 2,
+          "total": 3,
           "classifications": {
             "2A D2": 1,
+            "3A D1": 1,
             "6A D1": 1
           }
         }
@@ -646,7 +647,7 @@
     {
       "code": "CSC",
       "name": "College Station",
-      "total": 23,
+      "total": 22,
       "weeks": {
         "1": {
           "total": 9,
@@ -688,12 +689,6 @@
           "classifications": {
             "3A D1": 1,
             "4A D1": 1
-          }
-        },
-        "6": {
-          "total": 1,
-          "classifications": {
-            "3A D1": 1
           }
         }
       }
@@ -16114,7 +16109,7 @@
       "classification": "3A D1",
       "week": 6,
       "round": "Championship",
-      "chapter": "CSC",
+      "chapter": "FTW",
       "team1": "Gunter",
       "score1": null,
       "team2": "Columbus",
