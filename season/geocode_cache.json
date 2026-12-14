@@ -2158,7 +2158,7 @@
   "stadium": "Hugh Sandifer Stadium",
   "stadium_id": 986
  },
- "Abilene Wylie\u2019s Hugh Sandifer Stadium || Amarillo High v Denton": {
+ "Abilene Wylie’s Hugh Sandifer Stadium || Amarillo High v Denton": {
   "address": "4334 Antilley Rd, Abilene, Texas 79606",
   "city": "Abilene",
   "how": "stadium (map link)",
@@ -2167,7 +2167,7 @@
   "lng": -99.78154,
   "map_link": "https://goo.gl/maps/NdS8WdJ5FqeWxro5A",
   "rules": 10,
-  "site": "Abilene Wylie\u2019s Hugh Sandifer Stadium",
+  "site": "Abilene Wylie’s Hugh Sandifer Stadium",
   "stadium": "Hugh Sandifer Stadium",
   "stadium_id": 986
  },
@@ -3795,7 +3795,7 @@
  },
  "Bastrop || Burton v Granger": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3808,7 +3808,7 @@
  },
  "Bastrop || Cameron Yoe v Columbus": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3821,7 +3821,7 @@
  },
  "Bastrop || Comal Smithson Valley v Manvel": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3834,7 +3834,7 @@
  },
  "Bastrop || Crawford v Kenedy": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3847,7 +3847,7 @@
  },
  "Bastrop || Edna v Blanco": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3860,7 +3860,7 @@
  },
  "Bastrop || Ganado v Thorndale": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3873,7 +3873,7 @@
  },
  "Bastrop || La Vernia v Bay City": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3886,7 +3886,7 @@
  },
  "Bastrop || Llano v Goliad": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3899,7 +3899,7 @@
  },
  "Bastrop || Port Lavaca Calhoun v Burnet": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3912,7 +3912,7 @@
  },
  "Bastrop || Poth v Lexington": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3925,7 +3925,7 @@
  },
  "Bastrop || San Antonio Alamo Heights v Liberty Hill": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3938,7 +3938,7 @@
  },
  "Bastrop || San Antonio Davenport v Port Lavaca Calhoun": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3951,7 +3951,7 @@
  },
  "Bastrop || Victoria West v San Antonio Alamo Heights": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -3964,7 +3964,7 @@
  },
  "Bastrop || Yoakum v Columbus": {
   "address": "755 TX-21 W, Cedar Creek, Texas 78612",
-  "city": "Cedar Creek",
+  "city": "Bastrop",
   "how": "school (town only)",
   "lat": 30.09378,
   "link_tried": true,
@@ -6905,7 +6905,7 @@
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
- "Children\u2019s Health Stadium, Prosper || Denton Guyer v Southlake Carroll": {
+ "Children’s Health Stadium, Prosper || Denton Guyer v Southlake Carroll": {
   "address": "2000 Stadium Drive, Prosper, Texas 75078",
   "city": "Prosper",
   "how": "stadium (map link)",
@@ -6913,11 +6913,11 @@
   "lng": -96.8042,
   "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
   "rules": 10,
-  "site": "Children\u2019s Health Stadium, Prosper",
+  "site": "Children’s Health Stadium, Prosper",
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
- "Children\u2019s Health Stadium, Prosper || Denton Ryan v Frisco Lone Star": {
+ "Children’s Health Stadium, Prosper || Denton Ryan v Frisco Lone Star": {
   "address": "2000 Stadium Drive, Prosper, Texas 75078",
   "city": "Prosper",
   "how": "stadium (map link)",
@@ -6925,11 +6925,11 @@
   "lng": -96.8042,
   "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
   "rules": 10,
-  "site": "Children\u2019s Health Stadium, Prosper",
+  "site": "Children’s Health Stadium, Prosper",
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
- "Children\u2019s Health Stadium, Prosper || Springtown v Lindale": {
+ "Children’s Health Stadium, Prosper || Springtown v Lindale": {
   "address": "2000 Stadium Drive, Prosper, Texas 75078",
   "city": "Prosper",
   "how": "stadium (map link)",
@@ -6937,7 +6937,7 @@
   "lng": -96.8042,
   "map_link": "https://goo.gl/maps/D7qScRX8Tt9kchyAA",
   "rules": 10,
-  "site": "Children\u2019s Health Stadium, Prosper",
+  "site": "Children’s Health Stadium, Prosper",
   "stadium": "Children's Health Stadium",
   "stadium_id": 2439
  },
@@ -8566,7 +8566,7 @@
   "map_link": "https://goo.gl/maps/iNV9pxT5Zb8L6JVUA",
   "rules": 10,
   "site": "Cotton Bowl",
-  "stadium": "Cotton Bowl \u00a9 Stadium",
+  "stadium": "Cotton Bowl © Stadium",
   "stadium_id": 1140
  },
  "Cotton Picker Stadium, Robstown || Edcouch-Elsa v Port Lavaca Calhoun": {
@@ -33910,7 +33910,7 @@
   "stadium": "Bill Johnson Student Activity Center",
   "stadium_id": 955
  },
- "United ISD Student Activity\u00a0 Center, Laredo || McAllen v Boerne Champion": {
+ "United ISD Student Activity  Center, Laredo || McAllen v Boerne Champion": {
   "address": "5208 St. Claudia Lane, Laredo, Texas 78040",
   "city": "Laredo",
   "how": "stadium",
@@ -33919,7 +33919,7 @@
   "lng": -99.43674,
   "map_link": "https://goo.gl/maps/9EZxX2FDWUAoxfz2A",
   "rules": 10,
-  "site": "United ISD Student Activity\u00a0 Center, Laredo",
+  "site": "United ISD Student Activity  Center, Laredo",
   "stadium": "Bill Johnson Student Activity Center",
   "stadium_id": 955
  },

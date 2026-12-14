@@ -1878,7 +1878,12 @@
       "score1": 42,
       "team2": "Weimar",
       "score2": 14,
-      "winner": "Refugio"
+      "winner": "Refugio",
+      "site": "Farris Stadium, San Antonio",
+      "lat": 29.56489,
+      "lng": -98.65321,
+      "stadium": "Farris Stadium",
+      "city": "San Antonio"
     },
     {
       "year": 2023,

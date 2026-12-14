@@ -408,7 +408,13 @@
       "score1": 54,
       "team2": "Water Valley",
       "score2": 46,
-      "winner": "Rankin"
+      "winner": "Rankin",
+      "site": "San Angelo Stadium, San Angelo",
+      "lat": 31.43042,
+      "lng": -100.45998,
+      "stadium": "San Angelo Stadium",
+      "map_link": "https://goo.gl/maps/zSVX5h2VG152aGnt9",
+      "city": "San Angelo"
     },
     {
       "year": 2025,
@@ -859,7 +865,13 @@
       "score1": 19,
       "team2": "Jayton",
       "score2": 64,
-      "winner": "Jayton"
+      "winner": "Jayton",
+      "site": "Wolf Stadium, Colorado City",
+      "lat": 32.39831,
+      "lng": -100.86989,
+      "stadium": "Wolf Stadium",
+      "map_link": "https://goo.gl/maps/SojpNeMA7D2Lysrd6",
+      "city": "Colorado City"
     },
     {
       "year": 2025,
@@ -871,7 +883,13 @@
       "score1": 20,
       "team2": "Richland Springs",
       "score2": 66,
-      "winner": "Richland Springs"
+      "winner": "Richland Springs",
+      "site": "Art Briles Stadium, Stephenville",
+      "lat": 32.20913,
+      "lng": -98.24058,
+      "stadium": "Art Briles Stadium",
+      "map_link": "https://maps.app.goo.gl/eJk5HsVqy4EL1ym9A",
+      "city": "Stephenville"
     },
     {
       "year": 2025,
@@ -2915,7 +2933,12 @@
       "score1": 18,
       "team2": "Muenster",
       "score2": 21,
-      "winner": "Muenster"
+      "winner": "Muenster",
+      "site": "Happy State Bank Stadium, Canyon",
+      "lat": 35.01237,
+      "lng": -101.91663,
+      "stadium": "Happy State Bank Stadium",
+      "city": "Canyon"
     },
     {
       "year": 2025,
@@ -2927,7 +2950,12 @@
       "score1": 8,
       "team2": "Shiner",
       "score2": 28,
-      "winner": "Shiner"
+      "winner": "Shiner",
+      "site": "Randall Reed Stadium, New Caney",
+      "lat": 30.13568,
+      "lng": -95.23305,
+      "stadium": "Randall Reed Stadium",
+      "city": "New Caney"
     },
     {
       "year": 2025,
@@ -8835,7 +8863,7 @@
       "site": "Cotton Bowl",
       "lat": 32.77961,
       "lng": -96.75959,
-      "stadium": "Cotton Bowl \u00a9 Stadium",
+      "stadium": "Cotton Bowl © Stadium",
       "map_link": "https://goo.gl/maps/iNV9pxT5Zb8L6JVUA",
       "city": "Dallas"
     },
@@ -10757,7 +10785,13 @@
       "score1": 44,
       "team2": "DeSoto",
       "score2": 57,
-      "winner": "DeSoto"
+      "winner": "DeSoto",
+      "site": "Vernon Newsom Stadium, Mansfield",
+      "lat": 32.57654,
+      "lng": -97.07702,
+      "stadium": "Vernon Newsom Stadium",
+      "map_link": "https://goo.gl/maps/ZckcYBnHj39KXzJV7",
+      "city": "Mansfield"
     },
     {
       "year": 2025,

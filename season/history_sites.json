@@ -12175,5 +12175,68 @@
   "team2": "Waco University",
   "site": "Prairie View Panther Stadium",
   "source_text": "Sat 11/29 @Prairie View Panther Stadium, 1pm (workbook lists Bastrop; UIL bracket: Waco University beat Bastrop 63-21)"
+ },
+ {
+  "year": 2023,
+  "classification": "2A D1",
+  "week": 3,
+  "team1": "Refugio",
+  "team2": "Weimar",
+  "site": "Farris Stadium, San Antonio",
+  "source_text": "News coverage (FOX 7 Austin 2023 region-round schedule): Refugio vs Weimar at Farris Stadium, San Antonio"
+ },
+ {
+  "year": 2025,
+  "classification": "1A D1",
+  "week": 4,
+  "team1": "Rankin",
+  "team2": "Water Valley",
+  "site": "San Angelo Stadium, San Angelo",
+  "source_text": "San Angelo Live game story, Dec 7 2025: Rankin beat Water Valley at San Angelo Stadium"
+ },
+ {
+  "year": 2025,
+  "classification": "1A D2",
+  "week": 4,
+  "team1": "Klondike",
+  "team2": "Jayton",
+  "site": "Wolf Stadium, Colorado City",
+  "source_text": "Postgame photo caption and roundup: Jayton 64, Klondike 19 at Wolf Stadium, Colorado City"
+ },
+ {
+  "year": 2025,
+  "classification": "1A D2",
+  "week": 4,
+  "team1": "Strawn",
+  "team2": "Richland Springs",
+  "site": "Art Briles Stadium, Stephenville",
+  "source_text": "San Saba News / Big Country Preps game story: Richland Springs 66, Strawn 20 at Stephenville"
+ },
+ {
+  "year": 2025,
+  "classification": "2A D2",
+  "week": 5,
+  "team1": "Gruver",
+  "team2": "Muenster",
+  "site": "Happy State Bank Stadium, Canyon",
+  "source_text": "Press Pass game story, Dec 12 2025: Muenster vs Gruver at Canyon"
+ },
+ {
+  "year": 2025,
+  "classification": "2A D2",
+  "week": 5,
+  "team1": "Mount Enterprise",
+  "team2": "Shiner",
+  "site": "Randall Reed Stadium, New Caney",
+  "source_text": "Lavaca County Today preview: Shiner vs Mount Enterprise at Randle-Reed Stadium, New Caney"
+ },
+ {
+  "year": 2025,
+  "classification": "6A D2",
+  "week": 5,
+  "team1": "Southlake Carroll",
+  "team2": "DeSoto",
+  "site": "Vernon Newsom Stadium, Mansfield",
+  "source_text": "San Angelo Live (AP) game story datelined Mansfield, Dec 14 2025: DeSoto beat Southlake Carroll"
  }
 ]
