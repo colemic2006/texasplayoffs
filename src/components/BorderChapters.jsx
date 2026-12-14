@@ -3,9 +3,9 @@ import React, { useEffect, useMemo, useState } from 'react'
 // Border chapters (those whose area touches New Mexico, Oklahoma, Arkansas, Louisiana or Mexico) against the rest
 // of the state: their share of each 11-man playoff round, from bi-district to the state final, next to their share
 // of TASO's members. Six-man is counted separately, since nearly all of it is played in West Texas.
-const BORDER = ['ELP', 'SPC', 'AMA', 'NTX', 'COM', 'BEA', 'SFA', 'PBC', 'RGV']
+const BORDER = ['ELP', 'AMA', 'NTX', 'COM', 'BEA', 'SFA', 'PBC', 'RGV']
 const NAMES = {
-  ELP:'El Paso', SPC:'South Plains', AMA:'Amarillo', NTX:'North Texas', COM:'Commerce', BEA:'Southeast Texas',
+  ELP:'El Paso', AMA:'Amarillo', NTX:'North Texas', COM:'Commerce', BEA:'Southeast Texas',
   SFA:'Stephen F. Austin', PBC:'Permian Basin', RGV:'Rio Grande Valley',
 }
 const CODE = { WACO: 'WAC', ETX: 'TYL' }
@@ -60,7 +60,7 @@ export default function BorderChapters({ allData = {}, years = [] }) {
         The deeper the round, the fewer games for border chapters
       </div>
       <p style={{ fontSize:14, color:'var(--ink)', marginBottom:14, maxWidth:820 }}>
-        The nine chapters along the state line {memShare != null && <>have <strong>{memShare.toFixed(0)}% of TASO's members</strong> and </>}
+        The eight chapters along the state line {memShare != null && <>have <strong>{memShare.toFixed(0)}% of TASO's members</strong> and </>}
         worked <strong>{pct(0).toFixed(0)}%</strong> of 11-man bi-district games. Their share falls every round after that:
         {' '}<strong>{pct(4).toFixed(1)}%</strong> of semifinals and <strong>{s.bor[5]} of {s.all[5]}</strong> 11-man state finals.
       </p>
@@ -99,7 +99,7 @@ export default function BorderChapters({ allData = {}, years = [] }) {
       <p style={{ fontSize:12, color:'var(--mid)', marginTop:12, maxWidth:820 }}>
         "Late" is 11-man games from the regional round on; "finals" is 11-man state finals. Six-man is left out of the chart
         because nearly all of it is played in West Texas: border chapters worked {s.six.bor} of the {s.six.all} six-man finals
-        in these seasons, mostly South Plains and Amarillo. Border chapters here are El Paso, South Plains, Amarillo,
+        in these seasons. Border chapters here are El Paso, Amarillo,
         North Texas, Commerce, Southeast Texas (Beaumont), Stephen F. Austin, Permian Basin and Rio Grande Valley.
         Members are the latest TASO registration on file{members?.season ? ` (${members.season})` : ''}.
       </p>
