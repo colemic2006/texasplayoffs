@@ -35,6 +35,7 @@ import ContactView from './components/ContactView'
 import SubmitAssignmentView from './components/SubmitAssignmentView'
 import SeasonBanner from './components/SeasonBanner'
 import WeekMap from './components/WeekMap'
+import BorderChapters from './components/BorderChapters'
 import MissingGames from './components/MissingGames'
 import TeamSearch from './components/TeamSearch'
 
@@ -163,6 +164,7 @@ export default function App() {
                 {page === 'chapters' && <TeamSearch data={yearData} year={year} allData={data} years={YEARS} loadAllYears={loadAllYears} />}
                 {page === 'chapters' && yearData.season && <WeekMap data={yearData} />}
                 {page === 'chapters' && <ChapterDashboard data={yearData} year={year} allData={data} years={YEARS} loadAllYears={loadAllYears} />}
+                {page === 'chapters' && <BorderChapters allData={data} years={YEARS} />}
                 {page === 'brackets' && <BracketViewer data={yearData} year={year} />}
                 {page === 'brackets' && <SiteSearch allData={data} years={YEARS} loadAllYears={loadAllYears} />}
                 {page === 'brackets' && <FavoriteSites data={yearData} allData={data} loadAllYears={loadAllYears} />}
