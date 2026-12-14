@@ -9831,7 +9831,11 @@
       "lng": -95.80539,
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
-      "city": "Katy"
+      "city": "Katy",
+      "venue": [
+        29.80121,
+        -95.80476
+      ]
     },
     {
       "year": 2022,

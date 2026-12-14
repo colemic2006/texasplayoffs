@@ -5556,7 +5556,11 @@
       "team2": "Somerset",
       "score2": 33,
       "winner": "La Vernia",
-      "site": "San Antonio Ferris"
+      "site": "San Antonio Ferris",
+      "lat": 29.5369,
+      "lng": -98.39781,
+      "stadium": "Heroes Stadium",
+      "city": "San Antonio"
     },
     {
       "year": 2025,
@@ -8863,7 +8867,7 @@
       "site": "Cotton Bowl",
       "lat": 32.77961,
       "lng": -96.75959,
-      "stadium": "Cotton Bowl © Stadium",
+      "stadium": "Cotton Bowl \u00a9 Stadium",
       "map_link": "https://goo.gl/maps/iNV9pxT5Zb8L6JVUA",
       "city": "Dallas"
     },

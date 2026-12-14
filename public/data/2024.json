@@ -2213,15 +2213,11 @@
       "score2": 14,
       "winner": "Archer City",
       "site": "Childress High School",
-      "lat": 34.43004,
-      "lng": -100.20491,
+      "lat": 34.43158,
+      "lng": -100.20586,
       "stadium": "Fair Park Stadium",
       "map_link": "https://goo.gl/maps/T5USJpM1hofREJkc6",
-      "city": "Childress",
-      "venue": [
-        34.43158,
-        -100.20586
-      ]
+      "city": "Childress"
     },
     {
       "year": 2024,
@@ -7218,7 +7214,12 @@
       "team2": "Amarillo High",
       "score2": 45,
       "winner": "Amarillo High",
-      "site": "SISD SAC - El Paso"
+      "site": "SISD SAC - El Paso",
+      "lat": 31.7601,
+      "lng": -106.48705,
+      "stadium": "SAC II Stadium",
+      "map_link": "https://g.page/sisd-student-activities-complex?share",
+      "city": "El Paso"
     },
     {
       "year": 2024,
@@ -10440,7 +10441,11 @@
       "lng": -95.80539,
       "stadium": "Mike Johnston Field at Legacy Stadium",
       "map_link": "https://goo.gl/maps/km2SPmR8CsAASd3H6",
-      "city": "Katy"
+      "city": "Katy",
+      "venue": [
+        29.80121,
+        -95.80476
+      ]
     },
     {
       "year": 2024,
