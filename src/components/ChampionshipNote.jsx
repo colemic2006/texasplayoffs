@@ -28,7 +28,7 @@ export default function ChampionshipNote({ data, year }) {
         Congratulations to the crews working the state finals
       </div>
       <p style={{ fontSize:14, color:'var(--ink)', marginBottom:12, maxWidth:820 }}>
-        Working a state championship is the top of the profession. Congratulations to the officials of the{' '}
+        Working a state championship is the top of the avocation. Congratulations to the officials of the{' '}
         {chapters.map((c, i) => <React.Fragment key={c}>{i ? (i === chapters.length - 1 ? ' and ' : ', ') : ''}<strong>{name(c)}</strong></React.Fragment>)}{' '}
         chapters who earned these games, and to every crew that worked this postseason.
       </p>
