@@ -4,6 +4,7 @@ const LINKS = [
   { id: 'chapters', label: 'This Season' },
   { id: 'brackets', label: 'Brackets & Sites' },
   { id: 'picks', label: "Coaches' Picks" },
+  { id: 'uil-chapter-picks', label: 'UIL Chapter Picks', href: '2026-uil-chapter-picks.html' },
   { id: 'travel', label: 'Travel & Cost' },
   { id: 'coverage', label: 'Maps' },
   { id: 'regulars', label: 'Chapters' },
@@ -28,19 +29,23 @@ export default function Nav({ page, setPage, year, setYear, years }) {
         overflowX: 'auto', WebkitOverflowScrolling: 'touch',
         scrollbarWidth: 'none',
       }}>
-        {LINKS.map(({ id, label }) => (
-          <button
+        {LINKS.map(({ id, label, href }) => {
+          const Tag = href ? 'a' : 'button'
+          const props = href ? { href: `${import.meta.env.BASE_URL}${href}`, target: '_blank', rel: 'noopener' } : { onClick: () => setPage(id) }
+          return (
+          <Tag
             key={id}
-            onClick={() => setPage(id)}
-            style={{
+            {...props}
+            style={{ textDecoration: 'none', display: 'inline-block',
               fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '0.14em',
               textTransform: 'uppercase', color: page === id ? 'var(--gold)' : 'rgba(245,240,232,0.45)',
               padding: '14px 14px', background: 'none', border: 'none',
               borderBottom: page === id ? '2px solid var(--gold)' : '2px solid transparent',
               transition: 'all 0.15s', cursor: 'pointer', whiteSpace: 'nowrap', flexShrink: 0,
             }}
-          >{label}</button>
-        ))}
+          >{label}</Tag>
+          )
+        })}
       </div>
 
       {/* Year selector row */}
