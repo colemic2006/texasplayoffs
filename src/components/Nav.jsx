@@ -4,7 +4,7 @@ const LINKS = [
   { id: 'chapters', label: 'This Season' },
   { id: 'brackets', label: 'Brackets & Sites' },
   { id: 'picks', label: "Coaches' Picks" },
-  { id: 'uil-chapter-picks', label: 'UIL Chapter Picks', href: '2026-uil-chapter-picks.html' },
+  { id: 'uil-chapter-picks', label: 'UIL Chapter Picks' },
   { id: 'travel', label: 'Travel & Cost' },
   { id: 'coverage', label: 'Maps' },
   { id: 'regulars', label: 'Chapters' },

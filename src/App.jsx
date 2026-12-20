@@ -38,6 +38,7 @@ import WeekMap from './components/WeekMap'
 import BorderChapters from './components/BorderChapters'
 import MissingGames from './components/MissingGames'
 import TeamSearch from './components/TeamSearch'
+import StaticPage from './components/StaticPage'
 
 // every season with a data file, newest first (see vite.config.js): a new season appears on its own
 const YEARS = [...__SEASONS__].reverse()
@@ -106,7 +107,9 @@ export default function App() {
       />
 
       <main className="main-content" style={{ flex: 1, maxWidth: 1100, margin: '0 auto', padding: '40px 24px 80px', width: '100%' }}>
-        {page === 'contact' ? (
+        {page === 'uil-chapter-picks' ? (
+          <StaticPage page="uil-chapter-picks" setPage={setPage} title="2026 UIL Chapter Picks" />
+        ) : page === 'contact' ? (
           <ContactView />
         ) : page === 'submit' ? (
           <SubmitAssignmentView />
@@ -157,6 +160,11 @@ export default function App() {
             {error && <ErrorState message={error} />}
             {!loading && !error && yearData && (
               <>
+                {page === 'chapters' && year === YEARS[0] && (
+                  <div style={{ marginBottom: 40 }}>
+                    <StaticPage page="year-in-review" setPage={setPage} title="2026 Year in Review" />
+                  </div>
+                )}
                 {page === 'chapters' && <MissingGames data={yearData} onSubmit={() => setPage('submit')} />}
                 {page === 'chapters' && <ChampionshipNote data={yearData} year={year} />}
                 {page === 'chapters' && <SeasonBanner data={yearData} year={year} />}
