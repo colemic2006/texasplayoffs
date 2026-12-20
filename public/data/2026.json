@@ -2,7 +2,7 @@
   "year": 2026,
   "season": {
     "status": "in_progress",
-    "updated": "2026-12-18T05:45+00:00",
+    "updated": "2026-12-20T14:06+00:00",
     "games": 692,
     "played": 680,
     "assigned": 692,
@@ -1291,7 +1291,8 @@
       "city": "Grapeland",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/aquilla-vs-chester/11-13-2026/?c=75ebb0c9-af69-4ed7-bb2a-782e96e7ba55"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/aquilla-vs-chester/11-13-2026/?c=75ebb0c9-af69-4ed7-bb2a-782e96e7ba55",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -2719,7 +2720,8 @@
       "city": "Belton",
       "date": "2026-11-12",
       "time": "7:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/goldthwaite-vs-hubbard/11-12-2026/?c=4f0e7d39-4a20-4843-95c4-cf3cebdfe6b2"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/goldthwaite-vs-hubbard/11-12-2026/?c=4f0e7d39-4a20-4843-95c4-cf3cebdfe6b2",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -2924,7 +2926,8 @@
       "city": "Corpus Christi",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/santa-maria-vs-yorktown/11-13-2026/?c=ece35913-1b63-4393-87a0-0009361a8855"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/santa-maria-vs-yorktown/11-13-2026/?c=ece35913-1b63-4393-87a0-0009361a8855",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -2965,7 +2968,8 @@
       "city": "Seguin",
       "date": "2026-11-12",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/burton-vs-harper/11-12-2026/?c=b8711125-5d72-4699-a7c3-af27e008637d"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/burton-vs-harper/11-12-2026/?c=b8711125-5d72-4699-a7c3-af27e008637d",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -3006,7 +3010,8 @@
       "city": "Floresville",
       "date": "2026-11-14",
       "time": "5:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/brackett-brackettville-vs-chilton/11-14-2026/?c=ce55189f-cbca-4174-865c-3e118f6a7be6"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/brackett-brackettville-vs-chilton/11-14-2026/?c=ce55189f-cbca-4174-865c-3e118f6a7be6",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -3606,7 +3611,8 @@
       "city": "New Braunfels",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/hallettsville-vs-jourdanton-indians-squaws/11-13-2026/?c=65c660dd-9fb8-43b2-9a2e-9bf26fff8834"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/hallettsville-vs-jourdanton-indians-squaws/11-13-2026/?c=65c660dd-9fb8-43b2-9a2e-9bf26fff8834",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -3934,7 +3940,8 @@
       "city": "Holliday",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/coahoma-vs-holliday/11-13-2026/?c=229218af-87f0-452a-a193-7ab61f5bccf6"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/coahoma-vs-holliday/11-13-2026/?c=229218af-87f0-452a-a193-7ab61f5bccf6",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -4252,7 +4259,8 @@
       "city": "Hempstead",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/anderson-shiro-vs-east-bernard/11-13-2026/?c=e4c4c8e9-3c7a-4b47-8384-cc6ba0b899aa"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/anderson-shiro-vs-east-bernard/11-13-2026/?c=e4c4c8e9-3c7a-4b47-8384-cc6ba0b899aa",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -4272,7 +4280,8 @@
       "city": "Bastrop",
       "date": "2026-11-12",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/rice-consolidated-altair-vs-rogers/11-12-2026/?c=8b2d59ff-f4ff-428d-99f0-3208d37b9f51"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/rice-consolidated-altair-vs-rogers/11-12-2026/?c=8b2d59ff-f4ff-428d-99f0-3208d37b9f51",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -4727,7 +4736,8 @@
       "city": "Kermit",
       "date": "2026-11-12",
       "time": "Delayed start",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/austin-el-paso-vs-randall-amarillo/11-13-2026/?c=cda0343f-d20e-4dc1-b074-1410b7d22dc0"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/austin-el-paso-vs-randall-amarillo/11-13-2026/?c=cda0343f-d20e-4dc1-b074-1410b7d22dc0",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -4849,7 +4859,8 @@
       "city": "Andrews",
       "date": "2026-11-12",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/canyon-vs-riverside-el-paso/11-12-2026/?c=70db403a-6b08-4c46-954b-eaa39f68ae69"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/canyon-vs-riverside-el-paso/11-12-2026/?c=70db403a-6b08-4c46-954b-eaa39f68ae69",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6296,7 +6307,8 @@
       "city": "Pflugerville",
       "date": "2026-11-13",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/iowa-colony-vs-weiss-pflugerville/11-13-2026/?c=75fa7740-3f2a-40c7-965c-bba8e48a2c1c"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/iowa-colony-vs-weiss-pflugerville/11-13-2026/?c=75fa7740-3f2a-40c7-965c-bba8e48a2c1c",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6317,7 +6329,8 @@
       "city": "El Paso",
       "date": "2026-11-12",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/abilene-vs-hanks-el-paso/11-12-2026/?c=710ab1b1-fbda-4be7-b450-9f312b993811"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/abilene-vs-hanks-el-paso/11-12-2026/?c=710ab1b1-fbda-4be7-b450-9f312b993811",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6367,7 +6380,8 @@
       "city": "Amarillo",
       "date": "2026-11-13",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/amarillo-vs-bel-air-el-paso/11-13-2026/?c=0f841f92-ef80-4bb0-bcdd-504a4fef9b64"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/amarillo-vs-bel-air-el-paso/11-13-2026/?c=0f841f92-ef80-4bb0-bcdd-504a4fef9b64",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6661,7 +6675,8 @@
       "city": "Corpus Christi",
       "date": "2026-11-13",
       "time": "7:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/carroll-corpus-christi-vs-palmview-la-joya/11-13-2026/?c=5def30eb-8491-4960-a857-50566bb466d4"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/carroll-corpus-christi-vs-palmview-la-joya/11-13-2026/?c=5def30eb-8491-4960-a857-50566bb466d4",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6946,7 +6961,8 @@
       "city": "El Paso",
       "date": "2026-11-13",
       "time": "7:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/chapin-el-paso-vs-legacy-wichita-falls/11-13-2026/?c=6427679e-4620-4b57-b01a-2837ab407be9"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/chapin-el-paso-vs-legacy-wichita-falls/11-13-2026/?c=6427679e-4620-4b57-b01a-2837ab407be9",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -6971,7 +6987,8 @@
       "city": "Amarillo",
       "date": "2026-11-12",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/burges-el-paso-vs-palo-duro-amarillo/11-12-2026/?c=14921ead-d900-415d-9e62-ad74aab7a1b1"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/burges-el-paso-vs-palo-duro-amarillo/11-12-2026/?c=14921ead-d900-415d-9e62-ad74aab7a1b1",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -9292,7 +9309,8 @@
       "city": "Tomball",
       "date": "2026-11-19",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/ganado-vs-leon-jewett/11-19-2026/?c=63640d6d-9be0-496c-b8c2-043062ed314c"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/ganado-vs-leon-jewett/11-19-2026/?c=63640d6d-9be0-496c-b8c2-043062ed314c",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -9574,7 +9592,8 @@
       "city": "Manor",
       "date": "2026-11-20",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/flatonia-vs-rosebud-lott/11-20-2026/?c=def9ca7a-0bb7-4b45-87d9-2edf005a57b8"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/flatonia-vs-rosebud-lott/11-20-2026/?c=def9ca7a-0bb7-4b45-87d9-2edf005a57b8",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -11573,7 +11592,8 @@
       "city": "Lubbock",
       "date": "2026-11-20",
       "time": "6:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/arlington-heights-fort-worth-vs-hanks-el-paso/11-20-2026/?c=ab46760f-e76e-4976-9a96-9a2d058aad1d"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/arlington-heights-fort-worth-vs-hanks-el-paso/11-20-2026/?c=ab46760f-e76e-4976-9a96-9a2d058aad1d",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -11730,7 +11750,8 @@
       "city": "Laredo",
       "date": "2026-11-19",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/boerne-champion-vs-mcallen/11-19-2026/?c=277ee1fc-daea-472f-b727-0579bbbaac88"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/boerne-champion-vs-mcallen/11-19-2026/?c=277ee1fc-daea-472f-b727-0579bbbaac88",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -12382,7 +12403,8 @@
       "city": "Lubbock",
       "date": "2026-11-20",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/martin-arlington-vs-pebble-hills-el-paso/11-20-2026/?c=647e577e-a709-44d2-a007-f1be4b84687a"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/martin-arlington-vs-pebble-hills-el-paso/11-20-2026/?c=647e577e-a709-44d2-a007-f1be4b84687a",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -12816,7 +12838,8 @@
       "city": "Lubbock",
       "date": "2026-11-20",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/aledo-vs-eastwood-el-paso/11-20-2026/?c=5c5a79cf-82d5-4c40-bc5f-8c045b3afdb8"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/aledo-vs-eastwood-el-paso/11-20-2026/?c=5c5a79cf-82d5-4c40-bc5f-8c045b3afdb8",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -13669,7 +13692,8 @@
       "city": "San Marcos",
       "date": "2026-11-28",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/boling-vs-poth/11-28-2026/?c=4faadf0b-7458-4873-9082-daced8256fc7"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/boling-vs-poth/11-28-2026/?c=4faadf0b-7458-4873-9082-daced8256fc7",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -14278,7 +14302,8 @@
       "city": "Abilene",
       "date": "2026-11-27",
       "time": "6:30 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/frisco-vs-palo-duro-amarillo/11-27-2026/?c=fecae2e2-6bce-4b51-8509-8530bc1d5f84"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/frisco-vs-palo-duro-amarillo/11-27-2026/?c=fecae2e2-6bce-4b51-8509-8530bc1d5f84",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -15056,7 +15081,8 @@
       "city": "Natchitoches, LA",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/jefferson-vs-newton/12-4-2026/?c=3df8d89b-3252-4d42-bc5c-a25008e3ae5c"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/jefferson-vs-newton/12-4-2026/?c=3df8d89b-3252-4d42-bc5c-a25008e3ae5c",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -15118,7 +15144,8 @@
       "city": "Austin",
       "date": "2026-12-04",
       "time": "7:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/stafford-vs-stephenville/12-4-2026/?c=8d2a545f-3e4f-48e5-a282-ed1888241d6b"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/stafford-vs-stephenville/12-4-2026/?c=8d2a545f-3e4f-48e5-a282-ed1888241d6b",
+      "uil_pick": true
     },
     {
       "year": 2026,
@@ -15389,7 +15416,8 @@
       "city": "Sweetwater",
       "date": "2026-12-04",
       "time": "6:00 PM",
-      "mp_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-palo-duro-amarillo/12-4-2026/?c=afbe0934-6cfd-420d-9364-4c1df953fad0"
+      "mp_url": "https://www.maxpreps.com/tx/football/game/argyle-vs-palo-duro-amarillo/12-4-2026/?c=afbe0934-6cfd-420d-9364-4c1df953fad0",
+      "uil_pick": true
     },
     {
       "year": 2026,
