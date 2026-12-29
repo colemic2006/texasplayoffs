@@ -955,5 +955,93 @@
   "new": "Houston King 30, Austin Westlake 27",
   "at": "2026-12-12T10:44+00:00",
   "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Whiteface",
+  "team2": "Claude",
+  "field": "score",
+  "old": "Whiteface 57, Claude 12",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Whiteface",
+  "team2": "Claude",
+  "field": "date",
+  "old": "2026-11-13",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Whiteface",
+  "team2": "Claude",
+  "field": "time",
+  "old": "7:30 PM",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Whiteface",
+  "team2": "Claude",
+  "field": "site",
+  "old": "Mustang Stadium, Claude",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Aquilla",
+  "team2": "Chester",
+  "field": "score",
+  "old": "Aquilla 73, Chester 65",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Aquilla",
+  "team2": "Chester",
+  "field": "date",
+  "old": "2026-11-13",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Aquilla",
+  "team2": "Chester",
+  "field": "time",
+  "old": "7:00 PM",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
+ },
+ {
+  "classification": "1A D1",
+  "week": 1,
+  "team1": "Aquilla",
+  "team2": "Chester",
+  "field": "site",
+  "old": "Grapeland Sandies Stadium, Grapeland",
+  "new": "",
+  "at": "2026-12-29T05:23+00:00",
+  "status": "changed"
  }
 ]

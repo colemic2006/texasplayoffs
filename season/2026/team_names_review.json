@@ -1,1 +1,642 @@
-[]
+[
+  {
+    "key": "uil:(cid:53) (cid:26)",
+    "source_name": "(cid:53) (cid:26)",
+    "classification": "1A D1",
+    "opponent": "d",
+    "recommended": "(cid:53) (cid:26)",
+    "other_options": []
+  },
+  {
+    "key": "uil:(cid:58) (cid:25)",
+    "source_name": "(cid:58) (cid:25)",
+    "classification": "1A D1",
+    "opponent": "Lamesa Klondike",
+    "recommended": "(cid:58) (cid:25)",
+    "other_options": []
+  },
+  {
+    "key": "uil:.",
+    "source_name": ".",
+    "classification": "1A D1",
+    "opponent": "Lenorah Grady",
+    "recommended": ".",
+    "other_options": []
+  },
+  {
+    "key": "uil:Boys",
+    "source_name": "Boys",
+    "classification": "1A D1",
+    "opponent": "Boys Ranch",
+    "recommended": "Boys",
+    "other_options": []
+  },
+  {
+    "key": "uil:Campbell",
+    "source_name": "Campbell",
+    "classification": "1A D1",
+    "opponent": "Campbell",
+    "recommended": "Campbell",
+    "other_options": []
+  },
+  {
+    "key": "uil:D",
+    "source_name": "D",
+    "classification": "1A D1",
+    "opponent": "a",
+    "recommended": "D",
+    "other_options": []
+  },
+  {
+    "key": "uil:Grady",
+    "source_name": "Grady",
+    "classification": "1A D1",
+    "opponent": "Lenorah Grady",
+    "recommended": "Lenorah Grady",
+    "other_options": []
+  },
+  {
+    "key": "uil:H",
+    "source_name": "H",
+    "classification": "1A D1",
+    "opponent": "n",
+    "recommended": "H",
+    "other_options": []
+  },
+  {
+    "key": "uil:J",
+    "source_name": "J",
+    "classification": "1A D1",
+    "opponent": "o",
+    "recommended": "J",
+    "other_options": []
+  },
+  {
+    "key": "uil:K",
+    "source_name": "K",
+    "classification": "1A D1",
+    "opponent": "r",
+    "recommended": "K",
+    "other_options": []
+  },
+  {
+    "key": "uil:Lamesa Klondike",
+    "source_name": "Lamesa Klondike",
+    "classification": "1A D1",
+    "opponent": "(cid:58) (cid:25)",
+    "recommended": "Lamesa Klondike",
+    "other_options": []
+  },
+  {
+    "key": "uil:Lee",
+    "source_name": "Lee",
+    "classification": "1A D1",
+    "opponent": "W (cid:26)",
+    "recommended": "Robert Lee",
+    "other_options": []
+  },
+  {
+    "key": "uil:Lenorah",
+    "source_name": "Lenorah",
+    "classification": "1A D1",
+    "opponent": "Grady",
+    "recommended": "Lenorah",
+    "other_options": []
+  },
+  {
+    "key": "uil:N",
+    "source_name": "N",
+    "classification": "1A D1",
+    "opponent": "o",
+    "recommended": "N",
+    "other_options": []
+  },
+  {
+    "key": "uil:R",
+    "source_name": "R",
+    "classification": "1A D1",
+    "opponent": "d",
+    "recommended": "R",
+    "other_options": []
+  },
+  {
+    "key": "uil:Ranch",
+    "source_name": "Ranch",
+    "classification": "1A D1",
+    "opponent": "N",
+    "recommended": "Katy Morton Ranch",
+    "other_options": [
+      "Katy Cinco Ranch",
+      "George Ranch",
+      "Boys Ranch"
+    ]
+  },
+  {
+    "key": "uil:Robert",
+    "source_name": "Robert",
+    "classification": "1A D1",
+    "opponent": "Robert Lee",
+    "recommended": "Robert",
+    "other_options": []
+  },
+  {
+    "key": "uil:U",
+    "source_name": "U",
+    "classification": "1A D1",
+    "opponent": "n",
+    "recommended": "U",
+    "other_options": []
+  },
+  {
+    "key": "uil:Valley",
+    "source_name": "Valley",
+    "classification": "1A D1",
+    "opponent": "Water Valley",
+    "recommended": "Turkey Valley",
+    "other_options": [
+      "Water Valley",
+      "Comal Smithson Valley",
+      "Medina Valley"
+    ]
+  },
+  {
+    "key": "uil:Water",
+    "source_name": "Water",
+    "classification": "1A D1",
+    "opponent": "Water Valley",
+    "recommended": "Water",
+    "other_options": []
+  },
+  {
+    "key": "uil:b",
+    "source_name": "b",
+    "classification": "1A D1",
+    "opponent": "s",
+    "recommended": "b",
+    "other_options": []
+  },
+  {
+    "key": "uil:c",
+    "source_name": "c",
+    "classification": "1A D1",
+    "opponent": "o",
+    "recommended": "c",
+    "other_options": []
+  },
+  {
+    "key": "uil:g",
+    "source_name": "g",
+    "classification": "1A D1",
+    "opponent": "i",
+    "recommended": "g",
+    "other_options": []
+  },
+  {
+    "key": "uil:n N",
+    "source_name": "n N",
+    "classification": "1A D1",
+    "opponent": "o",
+    "recommended": "n N",
+    "other_options": []
+  },
+  {
+    "key": "uil:z",
+    "source_name": "z",
+    "classification": "1A D1",
+    "opponent": "a",
+    "recommended": "z",
+    "other_options": []
+  },
+  {
+    "key": "uil:(cid:53)(cid:3)(cid:26)",
+    "source_name": "(cid:53)(cid:3)(cid:26)",
+    "classification": "1A D2",
+    "opponent": "k",
+    "recommended": "(cid:53)(cid:3)(cid:26)",
+    "other_options": []
+  },
+  {
+    "key": "uil:(cid:58)(cid:3)(cid:25)",
+    "source_name": "(cid:58)(cid:3)(cid:25)",
+    "classification": "1A D2",
+    "opponent": "Dell",
+    "recommended": "(cid:58)(cid:3)(cid:25)",
+    "other_options": []
+  },
+  {
+    "key": "uil:A",
+    "source_name": "A",
+    "classification": "1A D2",
+    "opponent": "n",
+    "recommended": "A",
+    "other_options": []
+  },
+  {
+    "key": "uil:Apple",
+    "source_name": "Apple",
+    "classification": "1A D2",
+    "opponent": "Apple Springs",
+    "recommended": "Apple",
+    "other_options": []
+  },
+  {
+    "key": "uil:B",
+    "source_name": "B",
+    "classification": "1A D2",
+    "opponent": "n",
+    "recommended": "B",
+    "other_options": []
+  },
+  {
+    "key": "uil:C",
+    "source_name": "C",
+    "classification": "1A D2",
+    "opponent": "r",
+    "recommended": "C",
+    "other_options": []
+  },
+  {
+    "key": "uil:Calm",
+    "source_name": "Calm",
+    "classification": "1A D2",
+    "opponent": "Mount",
+    "recommended": "Mount Calm",
+    "other_options": []
+  },
+  {
+    "key": "uil:City",
+    "source_name": "City",
+    "classification": "1A D2",
+    "opponent": "Woodson",
+    "recommended": "Garden City",
+    "other_options": [
+      "Knox City",
+      "Rio Grande City",
+      "Colorado City"
+    ]
+  },
+  {
+    "key": "uil:Co.",
+    "source_name": "Co.",
+    "classification": "1A D2",
+    "opponent": "L",
+    "recommended": "Co.",
+    "other_options": []
+  },
+  {
+    "key": "uil:Dell",
+    "source_name": "Dell",
+    "classification": "1A D2",
+    "opponent": "(cid:58)(cid:3)(cid:25)",
+    "recommended": "Dell",
+    "other_options": []
+  },
+  {
+    "key": "uil:G",
+    "source_name": "G",
+    "classification": "1A D2",
+    "opponent": "u",
+    "recommended": "G",
+    "other_options": []
+  },
+  {
+    "key": "uil:Hart",
+    "source_name": "Hart",
+    "classification": "1A D2",
+    "opponent": "M",
+    "recommended": "Hart",
+    "other_options": []
+  },
+  {
+    "key": "uil:Knox",
+    "source_name": "Knox",
+    "classification": "1A D2",
+    "opponent": "Knox City",
+    "recommended": "Knox",
+    "other_options": []
+  },
+  {
+    "key": "uil:L",
+    "source_name": "L",
+    "classification": "1A D2",
+    "opponent": "s",
+    "recommended": "L",
+    "other_options": []
+  },
+  {
+    "key": "uil:Ladonia",
+    "source_name": "Ladonia",
+    "classification": "1A D2",
+    "opponent": "Fannindel",
+    "recommended": "Ladonia",
+    "other_options": []
+  },
+  {
+    "key": "uil:Ladonia Fannindel",
+    "source_name": "Ladonia Fannindel",
+    "classification": "1A D2",
+    "opponent": "y",
+    "recommended": "Ladonia Fannindel",
+    "other_options": []
+  },
+  {
+    "key": "uil:M",
+    "source_name": "M",
+    "classification": "1A D2",
+    "opponent": "a",
+    "recommended": "M",
+    "other_options": []
+  },
+  {
+    "key": "uil:Matador",
+    "source_name": "Matador",
+    "classification": "1A D2",
+    "opponent": "Motley",
+    "recommended": "Matador",
+    "other_options": []
+  },
+  {
+    "key": "uil:Matador Motley Co.",
+    "source_name": "Matador Motley Co.",
+    "classification": "1A D2",
+    "opponent": "n",
+    "recommended": "Matador Motley Co.",
+    "other_options": []
+  },
+  {
+    "key": "uil:Motley",
+    "source_name": "Motley",
+    "classification": "1A D2",
+    "opponent": "Matador",
+    "recommended": "Motley",
+    "other_options": []
+  },
+  {
+    "key": "uil:Mount",
+    "source_name": "Mount",
+    "classification": "1A D2",
+    "opponent": "Calm",
+    "recommended": "Mount",
+    "other_options": []
+  },
+  {
+    "key": "uil:Mount Calm",
+    "source_name": "Mount Calm",
+    "classification": "1A D2",
+    "opponent": "Calvert",
+    "recommended": "Mount Calm",
+    "other_options": []
+  },
+  {
+    "key": "uil:P",
+    "source_name": "P",
+    "classification": "1A D2",
+    "opponent": "a",
+    "recommended": "P",
+    "other_options": []
+  },
+  {
+    "key": "uil:R (cid:27)",
+    "source_name": "R (cid:27)",
+    "classification": "1A D2",
+    "opponent": "Richland Springs",
+    "recommended": "R (cid:27)",
+    "other_options": []
+  },
+  {
+    "key": "uil:Richland",
+    "source_name": "Richland",
+    "classification": "1A D2",
+    "opponent": "Springs",
+    "recommended": "North Richland Hills Richland",
+    "other_options": []
+  },
+  {
+    "key": "uil:S",
+    "source_name": "S",
+    "classification": "1A D2",
+    "opponent": "y",
+    "recommended": "S",
+    "other_options": []
+  },
+  {
+    "key": "uil:Springs",
+    "source_name": "Springs",
+    "classification": "1A D2",
+    "opponent": "Benavides",
+    "recommended": "Richland Springs",
+    "other_options": [
+      "Walnut Springs",
+      "Apple Springs",
+      "Dripping Springs"
+    ]
+  },
+  {
+    "key": "uil:T",
+    "source_name": "T",
+    "classification": "1A D2",
+    "opponent": "e",
+    "recommended": "T",
+    "other_options": []
+  },
+  {
+    "key": "uil:V",
+    "source_name": "V",
+    "classification": "1A D2",
+    "opponent": "k",
+    "recommended": "V",
+    "other_options": []
+  },
+  {
+    "key": "uil:W",
+    "source_name": "W",
+    "classification": "1A D2",
+    "opponent": "a",
+    "recommended": "W",
+    "other_options": []
+  },
+  {
+    "key": "uil:W (cid:26)",
+    "source_name": "W (cid:26)",
+    "classification": "1A D2",
+    "opponent": "Blackwell",
+    "recommended": "W (cid:26)",
+    "other_options": []
+  },
+  {
+    "key": "uil:W (cid:27)",
+    "source_name": "W (cid:27)",
+    "classification": "1A D2",
+    "opponent": "V",
+    "recommended": "W (cid:27)",
+    "other_options": []
+  },
+  {
+    "key": "uil:Wellman-Union",
+    "source_name": "Wellman-Union",
+    "classification": "1A D2",
+    "opponent": "A",
+    "recommended": "Wellman-Union",
+    "other_options": []
+  },
+  {
+    "key": "uil:a",
+    "source_name": "a",
+    "classification": "1A D2",
+    "opponent": "W",
+    "recommended": "a",
+    "other_options": []
+  },
+  {
+    "key": "uil:d",
+    "source_name": "d",
+    "classification": "1A D2",
+    "opponent": "i",
+    "recommended": "d",
+    "other_options": []
+  },
+  {
+    "key": "uil:e",
+    "source_name": "e",
+    "classification": "1A D2",
+    "opponent": "e",
+    "recommended": "e",
+    "other_options": []
+  },
+  {
+    "key": "uil:ey",
+    "source_name": "ey",
+    "classification": "1A D2",
+    "opponent": "V",
+    "recommended": "ey",
+    "other_options": []
+  },
+  {
+    "key": "uil:f",
+    "source_name": "f",
+    "classification": "1A D2",
+    "opponent": "r",
+    "recommended": "f",
+    "other_options": []
+  },
+  {
+    "key": "uil:h",
+    "source_name": "h",
+    "classification": "1A D2",
+    "opponent": "r",
+    "recommended": "h",
+    "other_options": []
+  },
+  {
+    "key": "uil:i",
+    "source_name": "i",
+    "classification": "1A D2",
+    "opponent": "m",
+    "recommended": "i",
+    "other_options": []
+  },
+  {
+    "key": "uil:j",
+    "source_name": "j",
+    "classification": "1A D2",
+    "opponent": "a",
+    "recommended": "j",
+    "other_options": []
+  },
+  {
+    "key": "uil:k",
+    "source_name": "k",
+    "classification": "1A D2",
+    "opponent": "(cid:53)(cid:3)(cid:26)",
+    "recommended": "k",
+    "other_options": []
+  },
+  {
+    "key": "uil:l",
+    "source_name": "l",
+    "classification": "1A D2",
+    "opponent": "p",
+    "recommended": "l",
+    "other_options": []
+  },
+  {
+    "key": "uil:m",
+    "source_name": "m",
+    "classification": "1A D2",
+    "opponent": "i",
+    "recommended": "m",
+    "other_options": []
+  },
+  {
+    "key": "uil:n",
+    "source_name": "n",
+    "classification": "1A D2",
+    "opponent": "M",
+    "recommended": "n",
+    "other_options": []
+  },
+  {
+    "key": "uil:o",
+    "source_name": "o",
+    "classification": "1A D2",
+    "opponent": "r",
+    "recommended": "o",
+    "other_options": []
+  },
+  {
+    "key": "uil:p",
+    "source_name": "p",
+    "classification": "1A D2",
+    "opponent": "l",
+    "recommended": "p",
+    "other_options": []
+  },
+  {
+    "key": "uil:r",
+    "source_name": "r",
+    "classification": "1A D2",
+    "opponent": "h",
+    "recommended": "r",
+    "other_options": []
+  },
+  {
+    "key": "uil:s",
+    "source_name": "s",
+    "classification": "1A D2",
+    "opponent": "t",
+    "recommended": "s",
+    "other_options": []
+  },
+  {
+    "key": "uil:t",
+    "source_name": "t",
+    "classification": "1A D2",
+    "opponent": "s",
+    "recommended": "t",
+    "other_options": []
+  },
+  {
+    "key": "uil:u",
+    "source_name": "u",
+    "classification": "1A D2",
+    "opponent": "G",
+    "recommended": "u",
+    "other_options": []
+  },
+  {
+    "key": "uil:w",
+    "source_name": "w",
+    "classification": "1A D2",
+    "opponent": "Wellman-Union",
+    "recommended": "w",
+    "other_options": []
+  },
+  {
+    "key": "uil:y",
+    "source_name": "y",
+    "classification": "1A D2",
+    "opponent": "Ladonia Fannindel",
+    "recommended": "y",
+    "other_options": []
+  }
+]

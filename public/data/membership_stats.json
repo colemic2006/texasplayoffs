@@ -1,7 +1,6 @@
 {
  "season": 2026,
  "season_weeks": [
-  1,
   2,
   3,
   4,
@@ -23,7 +22,7 @@
  ],
  "totals": {
   "members": 6107,
-  "season_games": 692,
+  "season_games": 340,
   "hist_games": 6076,
   "late_games": 678
  },
@@ -49,7 +48,7 @@
  "chapters": {
   "ABI": {
    "members": 131,
-   "season_games": 43,
+   "season_games": 26,
    "hist_games": 338,
    "late_games": 30,
    "schools": 41,
@@ -57,7 +56,7 @@
   },
   "AMA": {
    "members": 139,
-   "season_games": 11,
+   "season_games": 4,
    "hist_games": 136,
    "late_games": 14,
    "schools": 45,
@@ -65,7 +64,7 @@
   },
   "AUS": {
    "members": 473,
-   "season_games": 35,
+   "season_games": 13,
    "hist_games": 355,
    "late_games": 35,
    "schools": 74,
@@ -73,7 +72,7 @@
   },
   "CTX": {
    "members": 136,
-   "season_games": 5,
+   "season_games": 2,
    "hist_games": 99,
    "late_games": 10,
    "schools": 34,
@@ -81,7 +80,7 @@
   },
   "CSC": {
    "members": 164,
-   "season_games": 22,
+   "season_games": 13,
    "hist_games": 266,
    "late_games": 31,
    "schools": 25,
@@ -89,7 +88,7 @@
   },
   "COM": {
    "members": 62,
-   "season_games": 5,
+   "season_games": 0,
    "hist_games": 35,
    "late_games": 0,
    "schools": 19,
@@ -97,7 +96,7 @@
   },
   "DAL": {
    "members": 712,
-   "season_games": 67,
+   "season_games": 38,
    "hist_games": 496,
    "late_games": 60,
    "schools": 143,
@@ -113,7 +112,7 @@
   },
   "FTW": {
    "members": 594,
-   "season_games": 75,
+   "season_games": 42,
    "hist_games": 673,
    "late_games": 102,
    "schools": 109,
@@ -121,7 +120,7 @@
   },
   "HOU": {
    "members": 1231,
-   "season_games": 139,
+   "season_games": 77,
    "hist_games": 1293,
    "late_games": 167,
    "schools": 188,
@@ -129,7 +128,7 @@
   },
   "NTX": {
    "members": 103,
-   "season_games": 8,
+   "season_games": 2,
    "hist_games": 106,
    "late_games": 9,
    "schools": 34,
@@ -137,7 +136,7 @@
   },
   "PVC": {
    "members": 43,
-   "season_games": 2,
+   "season_games": 0,
    "hist_games": 50,
    "late_games": 2,
    "schools": 18,
@@ -145,7 +144,7 @@
   },
   "PBC": {
    "members": 112,
-   "season_games": 23,
+   "season_games": 9,
    "hist_games": 117,
    "late_games": 3,
    "schools": 37,
@@ -153,7 +152,7 @@
   },
   "RGV": {
    "members": 331,
-   "season_games": 13,
+   "season_games": 2,
    "hist_games": 101,
    "late_games": 0,
    "schools": 63,
@@ -161,7 +160,7 @@
   },
   "SAN": {
    "members": 88,
-   "season_games": 17,
+   "season_games": 9,
    "hist_games": 122,
    "late_games": 15,
    "schools": 26,
@@ -169,7 +168,7 @@
   },
   "SAT": {
    "members": 510,
-   "season_games": 76,
+   "season_games": 30,
    "hist_games": 504,
    "late_games": 51,
    "schools": 117,
@@ -177,7 +176,7 @@
   },
   "SPC": {
    "members": 221,
-   "season_games": 51,
+   "season_games": 26,
    "hist_games": 420,
    "late_games": 33,
    "schools": 70,
@@ -185,7 +184,7 @@
   },
   "STX": {
    "members": 202,
-   "season_games": 8,
+   "season_games": 1,
    "hist_games": 74,
    "late_games": 1,
    "schools": 40,
@@ -193,7 +192,7 @@
   },
   "BEA": {
    "members": 91,
-   "season_games": 1,
+   "season_games": 0,
    "hist_games": 10,
    "late_games": 1,
    "schools": 19,
@@ -201,7 +200,7 @@
   },
   "SFA": {
    "members": 85,
-   "season_games": 5,
+   "season_games": 1,
    "hist_games": 66,
    "late_games": 3,
    "schools": 26,
@@ -209,7 +208,7 @@
   },
   "TYL": {
    "members": 348,
-   "season_games": 62,
+   "season_games": 32,
    "hist_games": 543,
    "late_games": 88,
    "schools": 88,
@@ -217,7 +216,7 @@
   },
   "WAC": {
    "members": 141,
-   "season_games": 24,
+   "season_games": 13,
    "hist_games": 248,
    "late_games": 23,
    "schools": 40,

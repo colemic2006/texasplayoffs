@@ -14187,21 +14187,17 @@
     "district": 14,
     "place": 1
    },
-   "Bluff Dale": {
-    "district": 11,
-    "place": 2
-   },
-   "Borden County": {
-    "district": 5,
-    "place": 1
-   },
-   "Boys Ranch": {
+   "Boys (?)": {
     "district": 1,
     "place": 1
    },
-   "Campbell": {
-    "district": 12,
-    "place": 1
+   "Boys Ranch": {
+    "district": 2,
+    "place": 2
+   },
+   "Campbell (?)": {
+    "district": 11,
+    "place": 2
    },
    "Chester": {
     "district": 13,
@@ -14215,17 +14211,13 @@
     "district": 10,
     "place": 1
    },
+   "Grady (?)": {
+    "district": 5,
+    "place": 1
+   },
    "Happy": {
     "district": 3,
     "place": 1
-   },
-   "Hermleigh": {
-    "district": 4,
-    "place": 2
-   },
-   "Highland": {
-    "district": 7,
-    "place": 2
    },
    "Jayton": {
     "district": 4,
@@ -14235,19 +14227,15 @@
     "district": 15,
     "place": 2
    },
-   "Klondike": {
-    "district": 5,
+   "K (?)": {
+    "district": 3,
     "place": 2
    },
    "Knippa": {
     "district": 16,
     "place": 2
    },
-   "Kress": {
-    "district": 3,
-    "place": 2
-   },
-   "Lenorah Grady": {
+   "Lenorah (?)": {
     "district": 6,
     "place": 2
    },
@@ -14259,18 +14247,6 @@
     "district": 16,
     "place": 1
    },
-   "Menard": {
-    "district": 8,
-    "place": 1
-   },
-   "Milford": {
-    "district": 11,
-    "place": 1
-   },
-   "Nazareth": {
-    "district": 2,
-    "place": 2
-   },
    "Newcastle": {
     "district": 9,
     "place": 1
@@ -14278,18 +14254,6 @@
    "Oglesby": {
     "district": 15,
     "place": 1
-   },
-   "Rankin": {
-    "district": 6,
-    "place": 1
-   },
-   "Robert Lee": {
-    "district": 7,
-    "place": 1
-   },
-   "Saint Jo": {
-    "district": 12,
-    "place": 2
    },
    "Union Hill": {
     "district": 13,
@@ -14299,12 +14263,20 @@
     "district": 9,
     "place": 2
    },
-   "Water Valley": {
-    "district": 8,
-    "place": 2
-   },
    "Whiteface": {
     "district": 2,
+    "place": 1
+   },
+   "h (?)": {
+    "district": 4,
+    "place": 2
+   },
+   "o (?)": {
+    "district": 12,
+    "place": 2
+   },
+   "r (?)": {
+    "district": 11,
     "place": 1
    }
   },
@@ -14325,29 +14297,9 @@
     "district": 9,
     "place": 2
    },
-   "Blackwell": {
-    "district": 7,
-    "place": 1
-   },
    "Calvert": {
     "district": 15,
     "place": 2
-   },
-   "Cherokee": {
-    "district": 8,
-    "place": 2
-   },
-   "Dell City": {
-    "district": 5,
-    "place": 2
-   },
-   "Fannindel": {
-    "district": 14,
-    "place": 2
-   },
-   "Grandfalls-Royalty": {
-    "district": 6,
-    "place": 1
    },
    "Gustine": {
     "district": 12,
@@ -14357,7 +14309,7 @@
     "district": 10,
     "place": 1
    },
-   "Hart": {
+   "Hart (?)": {
     "district": 3,
     "place": 1
    },
@@ -14369,32 +14321,24 @@
     "district": 9,
     "place": 1
    },
-   "Lefors": {
-    "district": 1,
+   "M (?)": {
+    "district": 4,
     "place": 2
    },
    "Marfa": {
     "district": 5,
     "place": 1
    },
-   "McLean": {
-    "district": 1,
-    "place": 1
-   },
-   "Meadow": {
-    "district": 4,
-    "place": 2
-   },
-   "Motley County": {
+   "Matador (?)": {
     "district": 2,
     "place": 1
    },
+   "Motley (?)": {
+    "district": 1,
+    "place": 2
+   },
    "Mount Calm": {
     "district": 14,
-    "place": 1
-   },
-   "Richland Springs": {
-    "district": 8,
     "place": 1
    },
    "Rocksprings": {
@@ -14413,18 +14357,6 @@
     "district": 11,
     "place": 1
    },
-   "Three Way": {
-    "district": 13,
-    "place": 1
-   },
-   "Turkey Valley": {
-    "district": 2,
-    "place": 2
-   },
-   "Valera Panther Creek": {
-    "district": 7,
-    "place": 2
-   },
    "Wellman-Union": {
     "district": 4,
     "place": 1
@@ -14435,6 +14367,22 @@
    },
    "Zephyr": {
     "district": 12,
+    "place": 1
+   },
+   "e (?)": {
+    "district": 14,
+    "place": 2
+   },
+   "n (?)": {
+    "district": 1,
+    "place": 1
+   },
+   "t (?)": {
+    "district": 2,
+    "place": 2
+   },
+   "y (?)": {
+    "district": 13,
     "place": 1
    }
   },
